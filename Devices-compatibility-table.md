@@ -7,4 +7,4 @@ Brunch users can report their devices compatibility on this wiki page.
 | Microsoft Surface Go | Brunch r80 k4.19 | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
 | Microsoft Surface Pro 5 (2017) | Brunch r80 k4.19 | Working | Cameras are not supported | |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 | Working | Microphone doesn't work | Booted without any additional steps |
-| HP ENVY x360 15-bp108ng | Brunch r80 k4.19 | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot |  |
+| HP ENVY x360 15-bp108ng | Brunch r80 k4.19 | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot | Booted without any additional steps |
