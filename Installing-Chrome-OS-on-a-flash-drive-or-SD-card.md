@@ -4,14 +4,14 @@ In this page you will learn how to install Chrome OS on flash drive/SD card.
 
 [Installing with Windows](https://github.com/sebanc/brunch/wiki/Installing-Chrome-OS-on-a-flash-drive-or-SD-card#install-chrome-os-from-windows)
 
-## Install Chrome OS from Linux (the easiest way)
+## Install Chrome OS from Linux (the easiest and recommended way)
 
 ### Requirements
 
 - root(sudo) access.
 - `pv`, `tar` and `cgpt` packages/binaries(run `sudo apt install 'package'`(without quotes) if don't have one).
 
-### Install Chrome OS on a USB flash drive / SD card
+### Install process
 
 1. Download a Chrome OS recovery image (rammus recommended) and extract it.
 2. Download the Brunch release corresponding to the Chrome OS recovery image version you have downloaded (from the GitHub release section). Example: `chromeos80_recovery` and `brunch_r80`
@@ -36,7 +36,7 @@ The GRUB menu should appear, select Chrome OS and after a few minutes (the Brunc
 
 - Administrator access.
 
-### Install Chrome OS on a USB flash drive / SD card
+### Install process
 
 1. Download a recovery image (rammus recommended) and extract it.
 2. Download the Brunch release corresponding to the Chrome OS recovery version you have downloaded (from the GitHub release section).
