@@ -1,6 +1,6 @@
 In this page you will learn how to install Chrome OS on flash drive/SD card.
 
-[Installing with Linux (recommended)](https://github.com/sebanc/brunch/wiki/Installing-Chrome-OS-on-a-flash-drive-or-SD-card#install-chrome-os-on-a-usb-flash-drive--sd-card)
+[Installing with Linux (recommended)](https://github.com/sebanc/brunch/wiki/Installing-Chrome-OS-on-a-flash-drive-or-SD-card#install-chrome-os-from-linux-the-easiest-and-recommended-way)
 
 [Installing with Windows](https://github.com/sebanc/brunch/wiki/Installing-Chrome-OS-on-a-flash-drive-or-SD-card#install-chrome-os-from-windows)
 
