@@ -1,6 +1,8 @@
 
 Brunch users can report their devices compatibility on this wiki page.
 
+## Devices:
+
 | Device | Brunch version | Status | Known issues | Notes |
 | ------ | -------------- | ------ | ------------ | ----- |
 | ASUS C302 | Brunch r80 k4.19 | Working | | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
@@ -8,3 +10,9 @@ Brunch users can report their devices compatibility on this wiki page.
 | Microsoft Surface Pro 5 (2017) | Brunch r80 k4.19 | Working | Cameras are not supported | |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 v2| Working | Built-in microphone + three-finger gestures doesn't work | Booted without any additional steps |
 | HP ENVY x360 15-bp108ng | Brunch r80 k4.19 | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot | Booted without any additional steps |
+
+## Hardware configurations:
+
+| CPU | GPU | Drive model | Status | Known issues | Notes |
+| ------ | -------------- | ------ | ------------ | ----- | ------ |
+| Intel Core i5 6300U | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
