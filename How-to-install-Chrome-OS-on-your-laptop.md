@@ -1,4 +1,4 @@
-Hello, and welcome to Apertu... ahem, ahem... Sorry, not that text. Ah, here it is.
+Hello, and welcome to Aperture Sc... ahem, ahem... Sorry, not that text. Ah, here it is.
 
 # Welcome to guide of installing Chrome OS on your PC/Laptop(laptop recommended) using Brunch framework!
 
