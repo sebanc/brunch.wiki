@@ -1,4 +1,6 @@
-# [Go home](https://github.com/sebanc/brunch/wiki)
+#  Pages of Brunch Wiki
+
+[Go home](https://github.com/sebanc/brunch/wiki)
 
 Learn how to install Chrome OS: [read](https://github.com/sebanc/brunch/wiki/How-to-install-Chrome-OS-on-your-laptop)
 
