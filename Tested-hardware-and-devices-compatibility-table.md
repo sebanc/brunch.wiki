@@ -12,3 +12,4 @@ Brunch users can report their devices compatibility on this wiki page.
 | HP ENVY x360 15-bp108ng | Brunch r80 k4.19 | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
 | Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | Working | | "Stoney Ridge" AMD A6 9220c Radion R5 graphics using 'grunt' recovery |
 | Intel Core i5 6300U | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
+| Dell XPS 13 9365 | Brunch r81 K4.19 | Working | Some flickering in Android apps, tablet mode doesn't work | None | None |
