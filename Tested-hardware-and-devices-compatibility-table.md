@@ -13,6 +13,8 @@ Brunch users can report their devices compatibility on this wiki page.
 | Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | Working | | "Stoney Ridge" AMD A6 9220c Radion R5 graphics using 'grunt' recovery |
 | Dell XPS 13 9365 | Brunch r81 K4.19 | Working | Some flickering in Android apps, automatic tablet mode doesn't work | None | None |
 
+## Hardware configurations
+
 | CPU | GPU | Drive | Status | Known issues | Notes |
 | ------ | -------------- | ------ | ----- | ------------ | ----- |
 | Intel Core i5 6300U | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
