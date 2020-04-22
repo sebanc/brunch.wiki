@@ -1,5 +1,6 @@
 
 Brunch users can report their devices compatibility on this wiki page.
+Note: Chrome OS can be installed ONLY on Intel CPU and GPU, if you try to install Chrome OS on those platforms you will stuck at Chrome logo at boot.
 
 ## Devices:
 
