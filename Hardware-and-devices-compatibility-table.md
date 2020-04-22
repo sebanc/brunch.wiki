@@ -22,4 +22,4 @@ Note: Chrome OS can be installed ONLY on Intel CPU and GPU, if you try to instal
 | ------ | -------------- | ------ | ----- | ------------ | ----- |
 | Intel Core i5 6300U | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
 | Intel Core i5 6200U | Intel HD Graphics 520 | Samsung SSD | Working | None | None |
-| Intel Core i7 8750H | Intel UHD Graphics 630 / nVidia GTX 1070 Max-Q (Ununsed) | Samsung 960 EVO | Working | None | None |
+| Intel Core i7 8750H | Intel UHD Graphics 630 | Samsung 960 EVO | Working | None | None |
