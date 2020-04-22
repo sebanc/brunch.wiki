@@ -11,7 +11,7 @@ Note: Chrome OS can be installed ONLY on Intel CPU and GPU, if you try to instal
 | Microsoft Surface Pro 5 (2017) | Brunch r80 k4.19 | Working | Cameras are not supported | |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 v2| Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
 | HP ENVY x360 15-bp108ng | Brunch r80 k4.19 | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
-| Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | Working | | "Stoney Ridge" AMD A6 9220c Radion R5 graphics using 'grunt' recovery |
+| Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | Working | | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
 | Dell XPS 13 9365 | Brunch r81 K4.19 | Working | Some flickering in Android apps, automatic tablet mode doesn't work | None | None |
 
 ## Hardware configurations
