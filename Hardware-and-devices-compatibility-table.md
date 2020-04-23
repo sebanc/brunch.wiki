@@ -14,6 +14,7 @@ Note: Chrome OS can be installed ONLY on Intel CPU and GPU, if you try to instal
 | Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | rammus | Working | | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
 | Dell XPS 13 9365 | Brunch r81 K4.19 | Working | Some flickering in Android apps, automatic tablet mode doesn't work | None | None |
 | Lenovo ThinkPad Yoga 260 | Brunch r81 K4.19 | eve | Working | None | None |
+| Lenovo ThinkPad T440p | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
 | Razer Blade Advanced 2018 | Brunch r81 K4.19 | rammus | Working | Suspend requires extra kernel parameters | Add the following parameters: "button.lid_init_state=open" and "module_blacklist=i2c_nvidia_gpu" |
 
 ## Hardware configurations
