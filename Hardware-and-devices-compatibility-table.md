@@ -11,6 +11,7 @@ Assess, amongst other things, the following on each device to test for known iss
 6. Is wifi working?
 7. Is the camera working?
 8. Is microphone working?
+9. Does trackpad and gestures work?
 
 ## Devices:
 
