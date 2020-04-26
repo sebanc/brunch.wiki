@@ -19,7 +19,7 @@ Assess, amongst other things, the following on each device to test for known iss
 | ASUS C302 | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
 | Samsung Chromebox | Brunch r80 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> |
 | Microsoft Surface Go | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
-| Microsoft Surface Pro 5 (2017) | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | |
+| Microsoft Surface Pro 5 (2017) | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | None |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
 | HP ENVY x360 15-bp108ng | Brunch r80 k4.19 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
 | Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | rammus | Working | | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
