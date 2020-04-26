@@ -2,6 +2,16 @@
 Brunch users can report their devices compatibility on this wiki page.
 Note: Chrome OS can be installed ONLY on Intel CPU and GPU, if you try to install Chrome OS on those platforms you will stuck at Chrome logo at boot.
 
+Assess, amongst other things, the following on each device to test for known issues:
+1. Do android apps run?
+2. Is Linux container install option available?
+3. Does Linux container install?
+4. Does Linux terminal run?
+5. Is bluetooth working?
+6. Is wifi working?
+7. Is the camera working?
+8. Is microphone working?
+
 ## Devices:
 
 | Device | Brunch version | Recovery | Status | Known issues | Notes |
