@@ -29,7 +29,7 @@ Assess, amongst other things, the following on each device to test for known iss
 | Lenovo ThinkPad T440p | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
 | Razer Blade Advanced 2018 | Brunch r81 K4.19 | rammus | Working | Suspend requires extra kernel parameters | Add the following parameters: "button.lid_init_state=open" and "module_blacklist=i2c_nvidia_gpu" |
 | Intel Nuc 7i7 | Brunch r80 K4.19 | fizz | Working | None | None |
-
+| HP Pavillion x360 14m-dh0003dx | Brunch r81 K4.19 | rammus | Working | Built in Wi-Fi not working | None |
 ## Hardware configurations
 
 | CPU | GPU | Drive | Status | Known issues | Notes |
