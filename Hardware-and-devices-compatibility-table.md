@@ -23,7 +23,7 @@ Assess, amongst other things, the following on each device to test for known iss
 | Microsoft Surface Pro 5 (2017) | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | None |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
 | HP ENVY x360 15-bp108ng | Brunch r80 k4.19 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
-| Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | rammus | Working | | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
+| Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | grunt | Working | None | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
 | Dell XPS 13 9365 | Brunch r81 K4.19 | Working | Some flickering in Android apps, automatic tablet mode doesn't work | None | None |
 | Lenovo ThinkPad Yoga 260 | Brunch r81 K4.19 | eve | Working | None | None |
 | Lenovo ThinkPad T440p | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
