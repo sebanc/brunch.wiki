@@ -1,1 +1,0 @@
-This page was emigrated to official Brunch website. Here is [link](https://sites.google.com/view/brunch-project/wiki/framework-options).
