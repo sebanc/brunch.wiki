@@ -1,1 +1,0 @@
-This page was emigrated to official website of Brunch. The [link](https://sites.google.com/view/brunch-project/wiki/how-to-install-chrome-os-on-your-laptop).
