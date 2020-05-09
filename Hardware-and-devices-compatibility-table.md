@@ -13,12 +13,14 @@ Assess, amongst other things, the following on each device to test for known iss
 8. Is microphone working?
 9. Does trackpad and gestures work?
 
+NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): ChromeOS does not stream the video of Netflix and Google Play Movies ANDROID apps to external displays. If you are using a laptop or pc box that is connected to an external display, that external display will only play a black screen with audio when playing ANDROID apps like Netflix and Google Play Movies. This is only for the ANDROID apps, the web apps work fine.
+
 ## Devices:
 
 | Device | Brunch version | Recovery | Status | Known issues | Notes |
 | ------ | -------------- | --------- | ------ | ------------ | ----- |
 | ASUS C302 | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
-| Samsung Chromebox | Brunch r80 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> <p>- General chromebox limitations with Netflix and Play Movies ANDROID apps having a black screen with audio</p> |
+| Samsung Chromebox | Brunch r81 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> |
 | Microsoft Surface Go | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
 | Microsoft Surface Pro 5 (2017) | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | None |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
@@ -28,7 +30,7 @@ Assess, amongst other things, the following on each device to test for known iss
 | Lenovo ThinkPad Yoga 260 | Brunch r81 K4.19 | eve | Working | None | None |
 | Lenovo ThinkPad T440p | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
 | Razer Blade Advanced 2018 | Brunch r81 K4.19 | rammus | Working | Suspend requires extra kernel parameters | Add the following parameters: "button.lid_init_state=open" and "module_blacklist=i2c_nvidia_gpu" |
-| Intel Nuc 7i7 | Brunch r80 K4.19 | fizz | Working | None | None |
+| Intel Nuc 7th gen | Brunch r81 K4.19 | fizz | Working | None | None |
 | HP Pavillion x360 14m-dh0003dx | Brunch r81 K4.19 | rammus | Working | Built in Wi-Fi not working | None |
 ## Hardware configurations
 
