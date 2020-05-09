@@ -18,7 +18,7 @@ Assess, amongst other things, the following on each device to test for known iss
 | Device | Brunch version | Recovery | Status | Known issues | Notes |
 | ------ | -------------- | --------- | ------ | ------------ | ----- |
 | ASUS C302 | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
-| Samsung Chromebox | Brunch r80 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> |
+| Samsung Chromebox | Brunch r80 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> <p>- General chromebox limitations with Netflix and Play Movies ANDROID apps having a black screen with audio</p> |
 | Microsoft Surface Go | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
 | Microsoft Surface Pro 5 (2017) | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | None |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
