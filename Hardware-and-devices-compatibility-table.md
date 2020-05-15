@@ -39,4 +39,4 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): ChromeOS does 
 | Intel Core i5 6300U | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
 | Intel Core i5 6200U | Intel HD Graphics 520 | Samsung SSD | Working | None | None |
 | Intel Core i7 8750H | Intel UHD Graphics 630 | Samsung 960 EVO NVMe SSD | Working | None | None |
-| Intel Core i3 3110M | Intel HD Graphics 4000 | Any modern hardrive | Working | None | None |
+| Intel Core i3 3110M | Intel HD Graphics 4000 | Any modern hardrive or SSD | Working | None | None |
