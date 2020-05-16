@@ -20,7 +20,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): ChromeOS does 
 | Device | Brunch version | Recovery | Status | Known issues | Notes |
 | ------ | -------------- | --------- | ------ | ------------ | ----- |
 | ASUS C302 | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
-| ASUS s400ca i5 | Brunch r80 k4.19 | rammus | Working | None | None |
+| ASUS s400ca | Brunch r80 k4.19 | rammus | Working | None | None |
 | Samsung Chromebox | Brunch r81 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> |
 | Microsoft Surface Go | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
 | Microsoft Surface Pro 5 (2017) | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | None |
