@@ -32,6 +32,8 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): ChromeOS does 
 | Razer Blade Advanced 2018 | Brunch r81 K4.19 | rammus | Working | Suspend requires extra kernel parameters | Add the following parameters: "button.lid_init_state=open" and "module_blacklist=i2c_nvidia_gpu" |
 | Intel Nuc 7th gen | Brunch r81 K4.19 | fizz | Working | None | None |
 | HP Pavillion x360 14m-dh0003dx | Brunch r81 K4.19 | rammus | Working | Built in Wi-Fi not working | None |
+| Packard Bell EasyNote TS11HR | Brunch r81 K4.19 | sammus | Working | None | Reqires modified UEFI BIOS |
+| Acer Aspire 5742G | Brunch r81 K4.19 | sammus | Working | None | Reqires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
 ## Hardware configurations
 
 | CPU | GPU | Drive | Status | Known issues | Notes |
