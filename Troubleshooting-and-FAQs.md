@@ -1,5 +1,6 @@
 # Welcome
 This page of the wiki is where you can find answers to problems you may face when or while you setup Brunch
+
 Regularly maintained by WindowsXP95
 
 # Troubleshooting
@@ -12,7 +13,7 @@ To be added
 
 A:You can grab one at this link:[CrOS Updates Server](https://cros-updates-serving.appspot.com/)
 
-**Q: How do i enable native updates?**
+**Q: How do I enable native updates?**
 
 A: First, enter crosh and then type "shell". From there enter the following code into the terminal: 
 `sudo edit-grub-config` then press enter. You should see Gnu Nano on the top of the screen. Move your cursor then add:
@@ -21,3 +22,28 @@ A: First, enter crosh and then type "shell". From there enter the following code
 **Q: How do i fix a login issue?**
 
 A: Due to the way Chrome/Chromium OS operates with security, it needs TPM (Trusted Platform Module) in order to login. It's also what keeps Chrome OS safe. This is include in Brunch, however, it may not work for your computer. So what you need to do is shutdown your computer and enter the BIOS/UEFI setup utility (The Fn key may depend on the OEM to enter the setup utility. A quick Google search should help). Next, find the Security page and find the Enable TPM option and save. (Most computers and laptops made around 2008 and higher should have this option. If it doesn't, you may be out of luck).
+
+**Q: Is my device supported**
+
+A: Check here [Device Compatiblity](https://github.com/sebanc/brunch/wiki/Hardware-and-devices-compatibility-table)
+
+**Q: Is AMD or ARM processes supported?**
+
+A: As this is a common question upon newcomers, the simple answer is no. However, AMD support is available, but it's to be confirmed. So stay tuned ;)
+
+**Q: The CrOS recovery page links are down or I cant find them?**
+
+A: If either of those are problems your facing here are direct downloads to them. All are at r80. Rammus is highly recommended as the best results. Note these are recovery confirmed to be compatible with Brunch
+
+[Rammus] (https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_rammus_recovery_stable-channel_mp-v2.bin.zip)
+[Sammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_samus_recovery_stable-channel_mp-v3.bin.zip
+
+[Grunt](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_grunt_recovery_stable-channel_mp-v5.bin.zip)
+
+[Eve](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_eve_recovery_stable-channel_mp-v2.bin.zip)
+
+[Nami](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_nami_recovery_stable-channel_mp-v5.bin.zip)
+
+[Nocturne](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_nocturne_recovery_stable-channel_mp.bin.zip)
+
+[Octopus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_octopus_recovery_stable-channel_mp-v15.bin.zip)
