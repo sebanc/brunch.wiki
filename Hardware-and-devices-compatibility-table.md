@@ -27,7 +27,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): ChromeOS does 
 | Dell Latitude E6440 | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
 | HP ENVY x360 15-bp108ng | Brunch r80 k4.19 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
-| HP Pavillion x360 14m-dh0003dx | Brunch r81 K4.19 | rammus | Working | Built in Wi-Fi not working | None |
+| HP Pavillion x360 14m-dh0003dx | Brunch r81 K4.19 | rammus | Working | None | None |
 | Intel Nuc 7th gen | Brunch r81 K4.19 | fizz | Working | None | None |
 | Lenovo ThinkPad Yoga 260 | Brunch r81 K4.19 | eve | Working | None | None |
 | Lenovo ThinkPad T440p | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
