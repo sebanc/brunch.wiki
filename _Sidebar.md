@@ -1,4 +1,4 @@
-#  Pages of Brunch Wiki
+# Brunch Wiki Directory
 
 [Brunch Wiki Home](https://github.com/sebanc/brunch/wiki)
 
