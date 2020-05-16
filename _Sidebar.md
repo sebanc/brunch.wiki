@@ -2,6 +2,8 @@
 
 [Go home](https://github.com/sebanc/brunch/wiki)
 
-Compatibility table: [read](https://github.com/sebanc/brunch/wiki/Tested-hardware-and-devices-compatibility-table)
+[Device Compatibility](https://github.com/sebanc/brunch/wiki/Tested-hardware-and-devices-compatibility-table)
 
 [Website](https://sites.google.com/view/brunch-project/home)
+
+[Troubleshooting & FAQs](https://github.com/sebanc/brunch/wiki/Troubleshooting-and-FAQs)
