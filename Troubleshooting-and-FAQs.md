@@ -36,6 +36,7 @@ A: As this is a common question upon newcomers, the simple answer is no. However
 A: If either of those are problems your facing here are direct downloads to them. All are at r80. Rammus is highly recommended as the best results. Note these are recovery confirmed to be compatible with Brunch
 
 [Rammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_rammus_recovery_stable-channel_mp-v2.bin.zip)
+
 [Sammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_samus_recovery_stable-channel_mp-v3.bin.zip)
 
 [Grunt](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_grunt_recovery_stable-channel_mp-v5.bin.zip)
