@@ -29,11 +29,11 @@ A: Check here [Device Compatiblity](https://github.com/sebanc/brunch/wiki/Hardwa
 
 **Q: Is AMD or ARM processes supported?**
 
-A: As this is a common question upon newcomers, the simple answer is no. However, AMD support is available, but it's to be confirmed. So stay tuned ;)
+A: As this is a common question upon newcomers, the simple answer is no. However, AMD support is available inside Brunch, but it's to be confirmed to be working. So stay tuned ;)
 
 **Q: The CrOS recovery page links are down or I cant find them?**
 
-A: If either of those are problems your facing here are direct downloads to them. All are at r80. Rammus is highly recommended as the best results. Note these are recovery confirmed to be compatible with Brunch
+A: If either of those are problems your facing here are direct downloads to them. All the links are set at r80. Rammus is highly recommended as the best results. Note these are recovery confirmed to be compatible with Brunch
 
 [Rammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_rammus_recovery_stable-channel_mp-v2.bin.zip) (Highly Recommend for best results) (Intel ONLY)
 
