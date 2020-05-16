@@ -3,11 +3,17 @@ This page of the wiki is where you can find answers to problems you may face whe
 
 Regularly maintained by WindowsXP95
 
-# Troubleshooting
+# ![](https://github.com/WindowsXP95/brunch/blob/master/trouble.png) **Troubleshooting**
+Things to be added
 
-To be added
 
-# Frequently asked questions
+
+
+# ![](https://github.com/WindowsXP95/brunch/blob/master/help-2.png) **Frequently asked questions**
+
+
+
+
 
 **Q: Where can i get a Chrome OS recovery image from?**
 
