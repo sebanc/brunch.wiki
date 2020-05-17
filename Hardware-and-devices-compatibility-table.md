@@ -29,13 +29,14 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): ChromeOS does 
 | HP ENVY x360 15-bp108ng | Brunch r80 k4.19 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
 | HP Pavillion x360 14m-dh0003dx | Brunch r81 K4.19 | rammus | Working | None | None |
 | Intel Nuc 7th gen | Brunch r81 K4.19 | fizz | Working | None | None |
+| Lenovo Miix 510 | Brunch r81 k4.19 | rammus | Working | Both cameras not detected. Stylus not supported. | None |
 | Lenovo ThinkPad Yoga 260 | Brunch r81 K4.19 | eve | Working | None | None |
 | Lenovo ThinkPad T440p | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
 | Microsoft Surface Go | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
 | Packard Bell EasyNote TS11HR | Brunch r81 K4.19 | samus | Working | None | Reqires modified UEFI BIOS |
 | Razer Blade Advanced 2018 | Brunch r81 K4.19 | rammus | Working | Suspend requires extra kernel parameters | Add the following parameters: "button.lid_init_state=open" and "module_blacklist=i2c_nvidia_gpu" |
 | Samsung Chromebox | Brunch r81 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> |
-| Lenovo Miix 510 | Brunch r81 k4.19 | rammus | Working | Both cameras not detected | None |
+
 ## Hardware configurations
 
 | CPU | GPU | Drive | Status | Known issues | Notes |
