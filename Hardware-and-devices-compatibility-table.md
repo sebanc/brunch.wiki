@@ -1,9 +1,9 @@
 
 Brunch users can report their devices compatibility on this wiki page.
-Note: Chrome OS can be installed ONLY on Intel CPU and GPU, if you try to install Chrome OS on those platforms you will stuck at Chrome logo at boot.
+Note: Chrome OS can be installed ONLY on Intel CPU and GPU, if you try to install Chrome OS on those platforms you will stuck at Chrome logo at boot. AMD is still in its beta stages
 
 Assess, amongst other things, the following on each device to test for known issues:
-1. Do android apps run?
+1. Does the Android Subsystem (Android apps) run?
 2. Is Linux container install option available?
 3. Does Linux container install?
 4. Does Linux terminal run?
@@ -39,10 +39,10 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): ChromeOS does 
 
 ## Hardware configurations
 
-| CPU | GPU | Drive | Status | Known issues | Notes |
-| ------ | -------------- | ------ | ----- | ------------ | ----- |
-| Intel Core i7 8750H | Intel UHD Graphics 630 | Samsung 960 EVO NVMe SSD | Working | None | None |
-| Intel Core i5 6300U | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
-| Intel Core i5 6200U | Intel HD Graphics 520 | Samsung SSD | Working | None | None |
-| Intel Core i7 4610M | Intel HD Graphics 4600 | Any modern hardrive or SSD | Working | None | None |
-| Intel Core i3 3110M | Intel HD Graphics 4000 | Any modern hardrive or SSD | Working | None | None |
+| CPU | Generation | GPU | Drives | Status | Known issues | Notes |
+| ------ | -------------- | ------- | ------ | ----- | ------------ | ----- |
+| Intel Core i7 8750H | 8th Gen | Intel UHD Graphics 630 | Samsung 960 EVO NVMe SSD | Working | None | None |
+| Intel Core i5 6300U | 6th Gen |Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
+| Intel Core i5 6200U | 6th Gen |Intel HD Graphics 520 | Samsung SSD | Working | None | None |
+| Intel Core i7 4610M | 4th Gen |Intel HD Graphics 4600 | Any modern hardrive or SSD | Working | None | None |
+| Intel Core i3 3110M | 3rd Gen |Intel HD Graphics 4000 | Any modern hardrive or SSD | Working | None | None |
