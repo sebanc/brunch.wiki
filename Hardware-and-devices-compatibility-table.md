@@ -26,7 +26,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): ChromeOS does 
 | Dell Latitude E5430 | Brunch r81 K4.19 v4| rammus| Working | None|"Runs smoothly,but i recommend you update the BIOS/UEFI Firmware first and enable TPM security for the best results|
 | Dell Latitude E6440 | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
-| HP ENVY x360 15-bp108ng | Brunch r80 k4.19 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
+| HP ENVY x360 15-bp108ng | Brunch r81 k4.19 v4 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
 | HP Pavillion x360 14m-dh0003dx | Brunch r81 K4.19 | rammus | Working | None | None |
 | Intel Nuc 7th gen | Brunch r81 K4.19 | fizz | Working | None | None |
 | Lenovo Miix 510 | Brunch r81 k4.19 | rammus | Working | Both cameras not detected. Stylus not supported. | None |
