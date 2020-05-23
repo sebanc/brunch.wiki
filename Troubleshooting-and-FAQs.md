@@ -19,7 +19,11 @@ Fix: Check if your PC supports UEFI
 Fix: Enable native updates in the `grub.gfg` file. You can find more details in the FAQs section below
 
 **Problem: How do i report a bug**
-Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/nGGRUefYosrwrb5dA)
+
+Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/y4xvT8kZQWgr4scF9)
+
+
+**Chrome OS related issues can be found at the [Chromebook Help Page](https://support.google.com/chromebook/?hl=en#topic=9790276) by Google**
 
 # ![](https://github.com/WindowsXP95/brunch/blob/master/help-2.png) **Frequently asked questions**
 
