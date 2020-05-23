@@ -4,10 +4,22 @@ This page of the wiki is where you can find answers to problems you may face whe
 Regularly maintained by WindowsXP95
 
 # ![](https://github.com/WindowsXP95/brunch/blob/master/trouble.png) **Troubleshooting**
-Things to be added
+**Problem: Im left with a black screen after i boot my Brunch image**
+
+Fix: Make sure you used the right image for your pc
 
 
+**Problem: My PC won't boot the image on my USB**
 
+Fix: Check if your PC supports UEFI
+
+
+**Problem: Im not receiving updates for Chrome OS**
+
+Fix: Enable native updates in the `grub.gfg` file. You can find more details in the FAQs section below
+
+**Problem: How do i report a bug**
+Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/nGGRUefYosrwrb5dA)
 
 # ![](https://github.com/WindowsXP95/brunch/blob/master/help-2.png) **Frequently asked questions**
 
