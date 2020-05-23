@@ -51,7 +51,7 @@ A: Check here [Device Compatiblity](https://github.com/sebanc/brunch/wiki/Hardwa
 
 **Q: Is AMD or ARM processes supported?**
 
-A: As this is a common question upon newcomers, the simple answer is no. However, AMD support is available inside Brunch, but it's to be confirmed to be working. So stay tuned ;)
+A: As this is a common question upon newcomers, the simple answer is no. However, AMD support is available inside Brunch, but it's to be confirmed if its actually working. So stay tuned ;)
 
 **Q: The CrOS recovery page links are down or I cant find them?**
 
