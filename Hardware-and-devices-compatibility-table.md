@@ -7,13 +7,13 @@ Assess, amongst other things, the following on each device to test for known iss
 2. Is Linux container install option available?
 3. Does Linux container install?
 4. Does Linux terminal run?
-5. Is bluetooth working?
-6. Is wifi working?
+5. Is Bluetooth working?
+6. Is WiFi working?
 7. Is the camera working?
 8. Is microphone working?
 9. Does trackpad and gestures work?
 
-NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): ChromeOS does not stream the video of Netflix and Google Play Movies ANDROID apps to external displays. If you are using a laptop or pc box that is connected to an external display, that external display will only play a black screen with audio when playing ANDROID apps like Netflix and Google Play Movies. This is only for the ANDROID apps, the web apps work fine.
+NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does not stream the video of Netflix and Google Play Movies ANDROID apps to external displays. If you are using a laptop or PC box that is connected to an external display, that external display will only play a black screen with audio when playing ANDROID apps like Netflix and Google Play Movies. This is only for the ANDROID apps, the web apps work fine.
 
 ## Devices:
 
@@ -23,7 +23,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): ChromeOS does 
 | ASUS C302 | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
 | ASUS s400ca | Brunch r80 k4.19 | rammus | Working | None | None |
 | Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | grunt | Working | None | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
-| Dell Latitude E5430 | Brunch r81 K4.19 v4| rammus| Working | None|"Runs smoothly,but i recommend you update the BIOS/UEFI Firmware first and enable TPM security for the best results|
+| Dell Latitude E5430 | Brunch r81 K4.19 v4| rammus| Working | Enable TPM security in BIOS|
 | Dell Latitude E6440 | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
 | HP ENVY x360 15-bp108ng | Brunch r81 k4.19 v4 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
