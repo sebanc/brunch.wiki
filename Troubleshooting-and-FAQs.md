@@ -9,7 +9,7 @@ Regularly maintained by WindowsXP95
 Fix: Make sure you used the right image for your pc
 
 
-**Problem: My PC won't boot the image on my USB**
+**Problem: My PC won't boot the image from my USB**
 
 Fix: Check if your PC supports UEFI
 
