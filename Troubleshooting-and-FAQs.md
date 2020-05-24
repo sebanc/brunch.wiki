@@ -28,8 +28,9 @@ Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/y4xvT8kZQ
 # ![](https://github.com/WindowsXP95/brunch/blob/master/help-2.png) **Frequently asked questions**
 
 
+**Q: Is 32bit computers supported by Brunch? **
 
-
+A: No, stating at Chrome OS r75, Google dropped support for the 32bit (x86) architecture. This was in favor for the 64bit (x86_64) architecture still being relevant, plus Chrome OS is pretty much advancing almost everyday at this point.
 
 **Q: Where can i get a Chrome OS recovery image from?**
 
@@ -49,7 +50,7 @@ A: Due to the way Chrome/Chromium OS operates with security, it needs TPM (Trust
 
 A: Check here [Device Compatiblity](https://github.com/sebanc/brunch/wiki/Hardware-and-devices-compatibility-table)
 
-**Q: Is AMD or ARM processes supported?**
+**Q: Is AMD or ARM processors supported?**
 
 A: As this is a common question upon newcomers, the simple answer is no. However, AMD support is available inside Brunch, but it's to be confirmed if its actually working. So stay tuned ;)
 
