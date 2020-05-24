@@ -18,6 +18,10 @@ Fix: Check if your PC supports UEFI (Update: Future versions of Brunch may come 
 
 Fix: Enable native updates in the `grub.gfg` file. You can find more details in the FAQs section below
 
+**Problem: The Linux (Beta) option is nowhere to be seen on my Settings page**
+
+Fix: You will have to enable Virtualization in the BIOS
+
 **Problem: Hey, I found some bugs that need to be sqaushed!**
 
 Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/y4xvT8kZQWgr4scF9) or visit the issue page. Which ever works for you.
