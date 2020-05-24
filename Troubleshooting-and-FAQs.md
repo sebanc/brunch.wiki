@@ -11,7 +11,7 @@ Fix: Make sure you used the right image for your PC
 
 **Problem: My PC won't boot the image from my USB**
 
-Fix: Check if your PC supports UEFI
+Fix: Check if your PC supports UEFI (Update: Future versions of Brunch may come with MBR/BIOS support. Keep Watching)
 
 
 **Problem: Im not receiving updates for Chrome OS**
@@ -34,7 +34,7 @@ A: No, stating at Chrome OS r75, Google dropped support for the 32bit (x86) arch
 
 **Q: Where can i get a Chrome OS recovery image from?**
 
-A:You can grab one at this link:[CrOS Updates Server](https://cros-updates-serving.appspot.com/)
+A:You can grab one at the [CrOS Update Server](https://cros-updates-serving.appspot.com/)
 
 **Q: How do I enable native updates?**
 
