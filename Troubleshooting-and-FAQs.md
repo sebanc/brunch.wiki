@@ -6,7 +6,7 @@ Regularly maintained by WindowsXP95
 # ![](https://github.com/WindowsXP95/brunch/blob/master/trouble.png) **Troubleshooting**
 **Problem: Im left with a black screen after i boot my Brunch image**
 
-Fix: Make sure you used the right image for your pc
+Fix: Make sure you used the right image for your PC
 
 
 **Problem: My PC won't boot the image from my USB**
@@ -23,7 +23,7 @@ Fix: Enable native updates in the `grub.gfg` file. You can find more details in 
 Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/y4xvT8kZQWgr4scF9) or visit the issue page. Which ever works for you.
 
 
-**Chrome OS related issues can be found at the [Chromebook Help Page](https://support.google.com/chromebook/?hl=en#topic=9790276) by Google**
+**Chrome OS related issues and fixes can be found at the [Chromebook Help Page](https://support.google.com/chromebook/?hl=en#topic=9790276) by Google**
 
 # ![](https://github.com/WindowsXP95/brunch/blob/master/help-2.png) **Frequently asked questions**
 
