@@ -26,8 +26,7 @@ Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/y4xvT8kZQ
 **Chrome OS related issues and fixes can be found at the [Chromebook Help Page](https://support.google.com/chromebook/?hl=en#topic=9790276) by Google**
 
 # ![](https://github.com/WindowsXP95/brunch/blob/master/help-2.png) **Frequently asked questions**
-
-**Q: The Linux (Beta) option is nowhere to be seen on my Settings page
+**Q: The Linux (Beta) option is nowhere to be seen on my Settings page**
 
 A: You will have to enable Virtualization in the BIOS
 
