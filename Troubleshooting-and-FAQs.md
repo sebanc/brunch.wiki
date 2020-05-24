@@ -27,8 +27,11 @@ Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/y4xvT8kZQ
 
 # ![](https://github.com/WindowsXP95/brunch/blob/master/help-2.png) **Frequently asked questions**
 
+**Q: The Linux (Beta) option is nowhere to be seen on my Settings page
 
-**Q: Is 32bit computers supported by Brunch? **
+A: You will have to enable Virtualization in the BIOS
+
+**Q: Is 32bit computers supported by Brunch?**
 
 A: No, stating at Chrome OS r75, Google dropped support for the 32bit (x86) architecture. This was in favor for the 64bit (x86_64) architecture still being relevant, plus Chrome OS is pretty much advancing almost everyday at this point.
 
