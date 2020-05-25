@@ -23,8 +23,9 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | ASUS C302 | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
 | ASUS s400ca | Brunch r80 k4.19 | rammus | Working | None | None |
 | Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | grunt | Working | None | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
-| Dell Latitude E5430 | Brunch r81 K4.19 v4| rammus sammus nami| Working | None |Enable TPM security in BIOS|
+| Dell Latitude E5430 | Brunch r81 K4.19 v4| rammus sammus nami| Working | None | Enable TPM security in BIOS |
 | Dell Latitude E6440 | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
+| HP 15 | Brunch r81 K4.19 v4 | nami | Working | None | OOB working |
 | HP EliteBook 840 G3 | Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
 | HP ENVY x360 15-bp108ng | Brunch r81 k4.19 v4 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
 | HP Pavillion x360 14m-dh0003dx | Brunch r81 K4.19 | rammus | Working | None | None |
@@ -42,7 +43,8 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | CPU | Generation | GPU | Drives | Status | Known issues | Notes |
 | ------ | -------------- | ------- | ------ | ----- | ------------ | ----- |
 | Intel Core i7 8750H | 8th Gen | Intel UHD Graphics 630 | Samsung 960 EVO NVMe SSD | Working | None | None |
-| Intel Core i5 6300U | 6th Gen |Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
-| Intel Core i5 6200U | 6th Gen |Intel HD Graphics 520 | Samsung SSD | Working | None | None |
-| Intel Core i7 4610M | 4th Gen |Intel HD Graphics 4600 | Any modern hardrive or SSD | Working | None | None |
-| Intel Core i3 3110M | 3rd Gen |Intel HD Graphics 4000 | Any modern hardrive or SSD | Working | None | None |
+| Intel Mobile Pentium N3540 | 7th Gen | Intel HD Graphics (Bay Trail) | Any modern hardrive or SSD | Working | None | None |
+| Intel Core i5 6300U | 6th Gen | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
+| Intel Core i5 6200U | 6th Gen | Intel HD Graphics 520 | Samsung SSD | Working | None | None |
+| Intel Core i7 4610M | 4th Gen | Intel HD Graphics 4600 | Any modern hardrive or SSD | Working | None | None |
+| Intel Core i3 3110M | 3rd Gen | Intel HD Graphics 4000 | Any modern hardrive or SSD | Working | None | None |
