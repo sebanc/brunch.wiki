@@ -55,7 +55,7 @@ A: Check here [Device Compatiblity](https://github.com/sebanc/brunch/wiki/Hardwa
 
 **Q: Is AMD or ARM processors supported?**
 
-A: As this is a common question upon newcomers, the simple answer is no. However, AMD support is available inside Brunch, but it's to be confirmed if its actually working. So stay tuned ;)
+A: Yes, AMD APUs A4/A5/A6 and with there respective GPUs is now supported by the latest Brunch Release. However, ARM is still not supported.
 
 **Q: The CrOS recovery page links are down or I cant find them?**
 
