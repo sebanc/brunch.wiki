@@ -1,8 +1,8 @@
 
 Brunch users can report their devices compatibility on this wiki page.
-Note: Chrome OS can be installed ONLY on Intel CPU and GPU, if you try to install Chrome OS on those platforms you will stuck at Chrome logo at boot. AMD is still in its beta stages
+Note: ChromeOS can be installed on Intel CPU and GPU and certain AMD APUs (Check the Troubleshooting and FAQs page for more detailed), if you try to install ChromeOS on any other than these platforms, you will stuck at Chrome logo at boot. 
 
-Assess, amongst other things, the following on each device to test for known issues:
+Assess, among other things, the following on each device to test for known issues:
 1. Does the Android Subsystem (Android apps) run?
 2. Is Linux container install option available?
 3. Does Linux container install?
