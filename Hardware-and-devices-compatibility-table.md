@@ -17,26 +17,26 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 
 ## Devices:
 
-| Device | Brunch version | Recovery | Status | Known issues | Notes |
-| ------ | -------------- | --------- | ------ | ------------ | ----- |
-| Acer Aspire 5742G | Brunch r81 K4.19 | samus | Working | None | Reqires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
-| ASUS C302 | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
-| ASUS s400ca | Brunch r80 k4.19 | rammus | Working | None | None |
-| Dell Inspiron 11 3185 2 in 1 | Brunch r80 k4.19 v2 | grunt | Working | None | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
-| Dell Latitude E5430 | Brunch r81 K4.19 v4| rammus sammus nami| Working | None | Enable TPM security in BIOS |
-| Dell Latitude E6440 | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
-| HP 15 | Brunch r81 K4.19 v4 | nami | Working | None | OOB working |
-| HP EliteBook 840 G3 | Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
-| HP ENVY x360 15-bp108ng | Brunch r81 k4.19 v4 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
-| HP Pavillion x360 14m-dh0003dx | Brunch r81 K4.19 | rammus | Working | None | None |
-| Intel Nuc 7th gen | Brunch r81 K4.19 | fizz | Working | None | None |
-| Lenovo Miix 510 | Brunch r81 k4.19 | rammus | Working | Both cameras not detected. Stylus not supported. | None |
-| Lenovo ThinkPad Yoga 260 | Brunch r81 K4.19 | eve | Working | None | None |
-| Lenovo ThinkPad T440p | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
-| Microsoft Surface Go | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
-| Packard Bell EasyNote TS11HR | Brunch r81 K4.19 | samus | Working | None | Reqires modified UEFI BIOS |
-| Razer Blade Advanced 2018 | Brunch r81 K4.19 | rammus | Working | Suspend requires extra kernel parameters | Add the following parameters: "button.lid_init_state=open" and "module_blacklist=i2c_nvidia_gpu" |
-| Samsung Chromebox | Brunch r81 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> |
+| Device | Type | Brunch version | Recovery | Status | Known issues | Notes |
+| ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
+| Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Reqires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
+| ASUS C302 | Chromebook | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
+| ASUS s400ca | Netbook | Brunch r80 k4.19 | rammus | Working | None | None |
+| Dell Inspiron 11 3185 2 in 1 | 2-in-1 | Brunch r80 k4.19 v2 | grunt | Working | None | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
+| Dell Latitude E5430 | Netbook | Brunch r81 K4.19 v4| rammus sammus nami| Working | None | Enable TPM security in BIOS |
+| Dell Latitude E6440 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
+| HP 15 | Brunch r81 K4.19 v4 | Netbook | nami | Working | None | OOB working |
+| HP EliteBook 840 G3 |Netbook| Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
+| HP ENVY x360 15-bp108ng |Netbook| Brunch r81 k4.19 v4 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
+| HP Pavillion x360 14m-dh0003dx |Netbook| Brunch r81 K4.19 | rammus | Working | None | None |
+| Intel Nuc 7th gen |Single Board Computer| Brunch r81 K4.19 | fizz | Working | None | None |
+| Lenovo Miix 510 |2-in-1| Brunch r81 k4.19 | rammus | Working | Both cameras not detected. Stylus not supported. | None |
+| Lenovo ThinkPad Yoga 260 | Netbook | Brunch r81 K4.19 | eve | Working | None | None |
+| Lenovo ThinkPad T440p | Netbook | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
+| Microsoft Surface Go | Tablet | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
+| Packard Bell EasyNote TS11HR | Netbook | Brunch r81 K4.19 | samus | Working | None | Reqires modified UEFI BIOS |
+| Razer Blade Advanced 2018 | Netbook | Brunch r81 K4.19 | rammus | Working | Suspend requires extra kernel parameters | Add the following parameters: "button.lid_init_state=open" and "module_blacklist=i2c_nvidia_gpu" |
+| Samsung Chromebox | Chromebox | Brunch r81 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> |
 
 ## Hardware configurations
 
