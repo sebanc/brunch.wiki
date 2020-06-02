@@ -28,7 +28,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | HP 15 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | OOB working |
 | HP EliteBook 840 G3 |Netbook| Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
 | HP ENVY x360 15-bp108ng |Netbook| Brunch r81 k4.19 v4 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
-| HP Pavillion x360 14m-dh0003dx |Netbook| Brunch r81 K4.19 | rammus | Working | None | None |
+| HP Pavillion x360 14m-dh0003dx |Netbook| Brunch r81 K4.19 | rammus | Working | None | options=rtl8821ce |
 | Intel Nuc 7th gen |Single Board Computer| Brunch r81 K4.19 | fizz | Working | None | None |
 | Lenovo Miix 510 |2-in-1| Brunch r81 k4.19 | rammus | Working | Both cameras not detected. Stylus not supported. | None |
 | Lenovo ThinkPad Yoga 260 | Netbook | Brunch r81 K4.19 | eve | Working | None | None |
