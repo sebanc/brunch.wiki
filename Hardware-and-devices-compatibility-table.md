@@ -38,6 +38,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Razer Blade Advanced 2018 | Netbook | Brunch r81 K4.19 | rammus | Working | Suspend requires extra kernel parameters | Add the following parameters: "button.lid_init_state=open" and "module_blacklist=i2c_nvidia_gpu" |
 | Samsung Chromebox | Chromebox | Brunch r81 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> |
 | HP Chromebook 11 G4 | Chromebook | Brunch r83 k4.19 | rammus | Working | Video doesn't play, linux terminal doesn't load | <p>- Needs MrChromebox UEFI firmware</p> |
+| Apple Mac Mini (end 2012) | Mini mac | Brunch r81 k4.19 | rammus | Working | None | <p> needs option for GRUB config and to enable BCM WL/WiFi </p> `cros_secure cros_debug loop.max_part=16 img_part=$img_part img_path=$img_path options=broadcom_wl`|
 
 ## Hardware configurations
 
