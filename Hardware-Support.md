@@ -9,7 +9,8 @@ Currently, Brunch supports various Intel Core Processors (that are modern atleas
 ### Intel
 
 * Intel Core (Starting from the first gen and up)
-* Intel Pentium (More recent ones only)
+* Intel Pentium (Recent ones only)
+* Intel Celeron (Recent ones only)
 * Intel Atom 
 
 ### AMD
