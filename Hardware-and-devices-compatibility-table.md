@@ -40,7 +40,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | HP Chromebook 11 G4 | Chromebook | Brunch r83 k4.19 | rammus | Working | Video doesn't play, linux terminal doesn't load | <p>- Needs MrChromebox UEFI firmware</p> |
 | Apple Mac Mini (end 2012) | Macintosh | Brunch r81 k4.19 | rammus | Working | None | <p> needs option for GRUB config and to enable BCM WL/WiFi </p> `cros_secure cros_debug loop.max_part=16 img_part=$img_part img_path=$img_path options=broadcom_wl`|
 | Lenovo Ideapad D330 | 2-in-1 | Brunch r83 k4.19 | reed | Working | <p> 1. auto-rotation does not work </p> <p> 2. bluetooth is not working correctly (e.g. detects some devices but not others) </p> <p> 3. when booting without having a keyboard connected at boot, the virtual keyboard does not come up to be able to login to the device </p> <p> 4. when the device goes to sleep, it is not possible to wake it up again without a hard reboot. </p> | None |
-| Dell Rugged 5420 | Netbook | Brunch r81 k4.19 | nami fizz rammus | Working | Some driver problems | None |
+| Dell Rugged 5420 | Netbook | Brunch r81 k4.19 | nami rammus fizz | Working | Some driver problems | None |
 ## Hardware configurations
 
 | CPU | Generation | GPU | Drives | Status | Known issues | Notes |
