@@ -1,10 +1,12 @@
 # Welcome to the Brunch wiki!
 ![](https://github.com/WindowsXP95/brunch/blob/master/brunch.png)
 
-A nice chunk of the Wiki has emigrated or moved to the official Brunch website. Look for new pages on it. [link](https://sites.google.com/view/brunch-project). 
+If you are a newcomer, you may want to [start here](https://github.com/sebanc/brunch/wiki/Getting-Started)
 
-However, there will be pages made to describe issues and what not
+If your experiencing problems, then go [here](https://github.com/sebanc/brunch/wiki/Troubleshooting-and-FAQs)
 
 
-Check this tested device compatibility list: [click here](https://github.com/sebanc/brunch/wiki/Hardware-and-devices-compatibility-table)
+
+
+Check here for a device compatibility list: [click here](https://github.com/sebanc/brunch/wiki/Hardware-and-devices-compatibility-table)
 
