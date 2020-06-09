@@ -2,6 +2,8 @@
 Brunch users can report their devices compatibility on this wiki page.
 Note: ChromeOS can be installed on Intel CPU and GPU and certain AMD APUs (Check the Troubleshooting and FAQs page for more detailed info), if you try to install ChromeOS on any other than these platforms, you will be stuck at ChromeOS logo at boot. 
 
+IMPORTANT: Before posting your info for your PC, make sure you ACTUALLY tested it on your hardware.
+
 Assess, among other things, the following on each device to test for known issues:
 1. Does the Android Subsystem (Android apps) run?
 2. Is Linux container install option available?
@@ -46,7 +48,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | CPU | Generation | GPU | Drives | Status | Known issues | Notes |
 | ------ | -------------- | ------- | ------ | ----- | ------------ | ----- |
 | Intel Core i7 8750H | 8th Gen | Intel UHD Graphics 630 | Samsung 960 EVO NVMe SSD | Working | None | None |
-| Intel Core i5 8359U | 8th Gen | Intel UHD Graphics 620 AMD Radeon RX540 | Samsung SSD SM981/PM981 | Working | None |
+| Intel Core i5 8359U | 8th Gen | Intel UHD Graphics 620 AMD Radeon RX540 | Samsung SSD SM981/PM981 | Working | None | None |
 | Intel Mobile Pentium N3540 | 7th Gen | Intel HD Graphics (Bay Trail) | Any modern hardrive or SSD | Working | None | None |
 | Intel Core i5 6300U | 6th Gen | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
 | Intel Core i5 6200U | 6th Gen | Intel HD Graphics 520 | Samsung SSD | Working | None | None |
