@@ -8,38 +8,6 @@ Regularly maintained by WindowsXP95
 
 Fix: Make sure you used the right image for your PC
 
-
-
-
-
-1) The instructions are difficult to follow as I am not familiar with Linux commands.
-
-I cannot not go much deeper into details here for now but I will try to clarify the install process once I see the main pain points. Nevertheless, ChromeOS is based on Linux and it would probably be interesting for you to read online resources on Linux basics before attempting this.
-
-2) My computer will not boot the created USB flash drive / SD card whereas it normally can (and I have correctly followed the instructions).
-
-Some devices (notably Surface Go) will not boot a valid USB flash drive / SD card with secure boot on even if the shim binary is signed. For those devices, you will need to disable secure boot in your bios settings and use the legacy EFI bootloader by adding the "-l" parameter when running the chromeos-install.sh script.
-
-3) The first boot and the ones after a framework change or an update are incredibly long.
-
-Unfortunately, the Brunch framework has to rebuild itself by copying the original rootfs, modules and firmware files after each significant change. The time this process takes depends mostly on your USB flash drive / SD card write speed. You may try with one that has better write speed or use the dual boot method to install it on your HDD.
-
-4) ChromeOS reboots randomly.
-
-This can in theory be due to a lot of things. However, the most likely reason is that your USB flash drive / SD card is too slow. You may try with one that has better write speed or use the dual boot method to install it on your HDD.
-
-5) Some apps do not appear on the playstore (Netflix...)
-
-In order to have access to the ChromeOS shell, ChromeOS is started in developer mode by default. If you have a stable enough system, you can remove "cros_debug" from the GRUB kernel command line (see "Modify the GRUB bootloader" section) and then do a Powerwash (ChromeOS mechanism which will wipe all your data partition) to disable developer mode.
-
-6) Some apps on the Playstore show as incompatible with my device.
-
-Some Playstore apps are not compatible with genuine Chromebooks so it is probably normal.
-
-
-
-
-
 **Problem: My PC won't boot the image from my USB**
 
 Fix: Check if your PC supports UEFI (Update: Future versions of Brunch may come with MBR/BIOS support. Keep Watching)
