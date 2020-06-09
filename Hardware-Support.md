@@ -1,4 +1,5 @@
 # Introduction
+NOTE: This page is under construction!!!
 
 Before you start to setup Brunch, it recommended you research your PCs specs. This wiki page should help you researching and configuring Brunch.
 
