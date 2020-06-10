@@ -1,5 +1,4 @@
 # Introduction
-NOTE: This page is under construction!!!
 
 Before you start to setup Brunch, it recommended you research your PCs specs. This wiki page should help you researching and configuring Brunch.
 
@@ -21,10 +20,12 @@ Currently, Brunch supports various Intel Core Processors (that are modern atleas
 * AMD A6
 
 ## Wireless
+
 Most wireless cards are supported by Brunch 
 (more is to be written here)
 
 ## Firmware
+
 Your PCs firmware is very important. It helps the PC turn on and work with hardware. The reason this little paragraph is here is because it plays an important role on how Brunch will work with your PC.
 
 Brunch currently supports MBR (Legacy) and UEFI. We will mainly be talking about the UEFI firmware as this  is mainly supported by default. Here are some things you'll want to enable if you want certain features to work. Some is mandatory.
@@ -38,9 +39,9 @@ These are the only two for now until there are other options need later down the
 
 When choosing a Chrome OS recovery img, you want to find one made for your generation of processor. Here is a list of the best and recommended combination.
 
-| Processor |  Recovery | 
-| ------ | -------------- | 
-| Intel Atom (Baytrail) | banjo |
-| Intel Core (4th gen and above) | rammus |
-| Intel Core (4th gen and below) | sammus |
-| AMD A4/A5/A6 | grunt |
+| Processor |  Recovery | Status |
+| ------ | -------------- | ------- |
+| Intel Atom (Baytrail) | banjo | Testing |
+| Intel Core (4th gen and above) | rammus | Working |
+| Intel Core (4th gen and below) | sammus | Working |
+| AMD A4/A5/A6 | grunt | Working |
