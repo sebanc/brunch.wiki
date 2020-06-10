@@ -11,3 +11,5 @@
 [Official Website](https://sites.google.com/view/brunch-project/home)
 
 [Troubleshooting & FAQs](https://github.com/sebanc/brunch/wiki/Troubleshooting-and-FAQs)
+
+[Hardware Support](https://github.com/sebanc/brunch/wiki/Hardware-Support)
