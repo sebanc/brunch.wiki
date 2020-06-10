@@ -2,6 +2,8 @@
 
 [Brunch Wiki Home](https://github.com/sebanc/brunch/wiki)
 
+[Getting Started](https://github.com/sebanc/brunch/wiki/Getting-Started)
+
 [How to Build Brunch](https://github.com/sebanc/brunch/wiki/How-to-Build-Brunch)
 
 [Device Compatibility](https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility)
