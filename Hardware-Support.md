@@ -12,7 +12,7 @@ Currently, Brunch supports various Intel Core Processors (that are modern atleas
 * Intel Core (Starting from the first gen and up)
 * Intel Pentium (Recent ones only)
 * Intel Celeron (Recent ones only)
-* Intel Atom 
+* Intel Atom (Baytrail and up)
 
 ### AMD
 
@@ -35,4 +35,12 @@ Brunch currently supports MBR (Legacy) and UEFI. We will mainly be talking about
 These are the only two for now until there are other options need later down the line.
 
 ## Others
-More to come
+
+When choosing a Chrome OS recovery img, you want to find one made for your generation of processor. Here is a list of the best and recommended combination.
+
+| Processor |  Recovery | 
+| ------ | -------------- | 
+| Intel Atom (Baytrail) | banjo |
+| Intel Core (4th gen and above) | rammus |
+| Intel Core (4th gen and below) | sammus |
+| AMD A4/A5/A6 | grunt |
