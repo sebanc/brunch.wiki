@@ -45,8 +45,8 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Lenovo Ideapad D330 | 2-in-1 | Brunch r83 k4.19 | reed | Working | <p> 1. auto-rotation does not work </p> <p> 2. bluetooth is not working correctly (e.g. detects some devices but not others) </p> <p> 3. when booting without having a keyboard connected at boot, the virtual keyboard does not come up to be able to login to the device </p> <p> 4. when the device goes to sleep, it is not possible to wake it up again without a hard reboot. </p> | None |
 | Dell Rugged 5420 | Netbook | Brunch r81 k4.19 | nami rammus fizz | Working | Some driver problems | None |
 ## Non-Working Devices & Failed Installs
-| Device Name | Model | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
-| ------ | -------- |-------------- | --------- | ----- |
+| Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
+| ------ | -------- | ------ | ------- | -------------- | --------- | ----- |
 | Device Name | Model | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
 
 ## Hardware configurations
