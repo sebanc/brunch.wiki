@@ -14,4 +14,4 @@ To learn more about what hardware to use with Brunch, click [here](https://githu
 Check here for a device compatibility list: [click here](https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility)
 
 
-## New: There is now an official Discord server for Brunch!, Come and join it for even more help and support. Click [here](https://discord.gg/fTJTaQ) # (dead link)
+## New: There is now an official Discord server for Brunch!, Come and join it for even more help and support. Click [here](https://discord.gg/fTJTaQ) (dead link)
