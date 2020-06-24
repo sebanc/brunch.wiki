@@ -1,4 +1,4 @@
-
+=
 Brunch users can report their devices compatibility on this wiki page.
 Note: ChromeOS can be installed on Intel CPU and GPU and certain AMD APUs (Check the Troubleshooting and FAQs page for more detailed info), if you try to install ChromeOS on any other than these platforms, you will be stuck at ChromeOS logo at boot. 
 
@@ -46,6 +46,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Dell Rugged 5420 | Netbook | Brunch r81 k4.19 | nami rammus fizz | Working | Some driver problems | None |
 | Lenovo z50-70 i5 4th gen model | Netbook | Brunch r81 k4.19 | Rammus | Working | No Microphone, Some touchpad issues (see Notes) | requires: options=alt_touchpad_config |
 | Dell Inspiron 3543 i3-5005u model | Notebook | Brunch r83 k4.19 | Rammus r83 | Working | No wifi/Bluetooth | None |
+| Lenovo Ideapad S145-15IWL | Laptop | Brunch r81 k4.19 | Rammus r81 | Working | Battery not detected | requires : options=rtl8821ce
 
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
