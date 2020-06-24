@@ -51,7 +51,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
 | ------ | -------- | ------ | ------- | -------------- | --------- | ----- |
-| Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
+| Lenovo Thinkpad | x140e | AMD A4 5000| Radeon | Latest | grunt | Possible incompatible instruction set|
 
 ## Hardware configurations
 
