@@ -30,6 +30,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Dell Venue 11 Pro T07 | 2-in-1 | Brunch r81 K4.19 v4 | samus | Working | Power button does not turn off screen | Crostini install option appears, but not yet tested. |
 | HP 15 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | OOB working |
 | HP EliteBook 840 G3 |Netbook| Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
+| HP Elite x2 1012 G1 |2-in-1| Brunch r83 k4.19 | rammus | Working | Three-finger gestures don't work | For better tablet mode detection: options=hid_tablet_mode.044e.120d (device id may depend on your travel keyboard model) |
 | HP ENVY x360 15-bp108ng |Netbook| Brunch r81 k4.19 v4 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
 | HP Pavillion x360 14m-dh0003dx |Netbook| Brunch r81 K4.19 | rammus | Working | None | options=rtl8821ce |
 | Intel Nuc 7th gen |Single Board Computer| Brunch r81 K4.19 | fizz | Working | None | None |
@@ -62,5 +63,6 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Intel Mobile Pentium N3540 | 7th Gen | Intel HD Graphics (Bay Trail) | Any modern hardrive or SSD | Working | None | None |
 | Intel Core i5 6300U | 6th Gen | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
 | Intel Core i5 6200U | 6th Gen | Intel HD Graphics 520 | Samsung SSD | Working | None | None |
+| Intel Core m5 6y54 | 6th Gen | Intel HD Graphics 515 | Samsung SSD | Working | None | None |
 | Intel Core i7 4610M | 4th Gen | Intel HD Graphics 4600 | Any modern hardrive or SSD | Working | None | None |
 | Intel Core i3 3110M | 3rd Gen | Intel HD Graphics 4000 | Any modern hardrive or SSD | Working | None | None |
