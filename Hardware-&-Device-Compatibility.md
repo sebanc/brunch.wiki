@@ -28,7 +28,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Dell Latitude E5430 | Netbook | Brunch r81 K4.19 v4| rammus sammus nami| Working | None | Enable TPM security in BIOS |
 | Dell Latitude E6440 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
 | Dell Venue 11 Pro T07 | 2-in-1 | Brunch r81 K4.19 v4 | samus | Working | Power button does not turn off screen | Crostini install option appears, but not yet tested. |
-| Dell XPS 13 9350 | Laptop | Brunch r83 K4.19 | nami | Working | - Internal microphone not working [#56](https://github.com/sebanc/brunch/issues/56)<br/> - Touchscreen mapped to wrong monitor in multimonitor [#319](https://github.com/sebanc/brunch/issues/319) | - Need acpi_power_button option enabled |
+| Dell XPS 13 9350 | Laptop | Brunch r83 K4.19 | nami | Working | - Internal microphone not working [#56](https://github.com/sebanc/brunch/issues/56)<br/> - Touchscreen mapped to wrong monitor in multimonitor [#319](https://github.com/sebanc/brunch/issues/319) | - GPU acceleration in crostini works<br/> - Need acpi_power_button option enabled |
 | HP 15 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | OOB working |
 | HP EliteBook 840 G3 |Netbook| Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
 | HP Elite x2 1012 G1 |2-in-1| Brunch r83 k4.19 | rammus | Working | Three-finger gestures don't work | For better tablet mode detection: options=hid_tablet_mode.044e.120d (device id may depend on your travel keyboard model, see [#154](https://github.com/sebanc/brunch/issues/154) ) |
