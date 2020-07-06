@@ -24,6 +24,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Reqires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
 | ASUS C302 | Chromebook | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
 | ASUS s400ca | Netbook | Brunch r80 k4.19 | rammus | Working | None | None |
+| ASUS x441ba | Netbook | Brunch r83 k4.19 | grunt | Working | Bluetooth discoverability can only be enabled manually in crosh | Boots, runs fine without additional configuration (Its AMD A6-9225 apu is nearly identical to grunt's). I add enforce_hyperthreading=1 and remove noswap to the kernel line for modest performance improvement. Full desktop linux environments via crouton only renders well if a second monitor is plugged into the VGA port. Android runs as poorly as it does on my HP 11 G5 Chromebook; I disable the entire subsystem via policy otherwise it's a background resource drain even if left unused.|
 | Dell Inspiron 11 3185 2 in 1 | 2-in-1 | Brunch r80 k4.19 v2 | grunt | Working | None | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
 | Dell Latitude E5430 | Netbook | Brunch r81 K4.19 v4| rammus sammus nami| Working | None | Enable TPM security in BIOS |
 | Dell Latitude E6440 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
