@@ -42,5 +42,5 @@ When choosing a Chrome OS recovery img, you want to find one made for your gener
 | ------ | -------------- | ------- |
 | Intel Atom (Baytrail) | banjo | Testing |
 | Intel Core (4th gen and above) | rammus | Working |
-| Intel Core (4th gen and below) | sammus | Working |
+| Intel Core (3rd gen and below) | sammus | Working |
 | AMD A4/A5/A6 | grunt | Working |
