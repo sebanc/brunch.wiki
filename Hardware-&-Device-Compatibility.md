@@ -2,7 +2,7 @@
 Brunch users can report their devices compatibility on this wiki page.
 Note: ChromeOS can be installed on Intel CPU and GPU and certain AMD APUs (Check the Troubleshooting and FAQs page for more detailed info), if you try to install ChromeOS on any other than these platforms, you will be stuck at ChromeOS logo at boot. 
 
-IMPORTANT: Before posting your info for your PC, make sure you ACTUALLY tested it on your hardware.
+IMPORTANT: Before posting your info for your PC, make sure you ACTUALLY tested it on your hardware. 
 
 Assess, among other things, the following on each device to test for known issues:
 1. Does the Android Subsystem (Android apps) run?
@@ -13,7 +13,8 @@ Assess, among other things, the following on each device to test for known issue
 6. Is WiFi working?
 7. Is the camera working?
 8. Is microphone working?
-9. Does trackpad and gestures work?
+9. Does the touchscreen (if your device has one) work
+10. Does trackpad and gestures work?
 
 NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does not stream the video of Netflix and Google Play Movies ANDROID apps to external displays. If you are using a laptop or PC box that is connected to an external display, that external display will only play a black screen with audio when playing ANDROID apps like Netflix and Google Play Movies. This is only for the ANDROID apps, the web apps work fine.
 
