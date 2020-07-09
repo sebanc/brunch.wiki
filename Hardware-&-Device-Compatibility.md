@@ -52,6 +52,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Lenovo z50-70 i5 4th gen model | Netbook | Brunch r81 k4.19 | Rammus | Working | No Microphone, Some touchpad issues (see Notes) | requires: options=alt_touchpad_config |
 | Dell Inspiron 3543 i3-5005u model | Notebook | Brunch r83 k4.19 | Rammus r83 | Working | No wifi/Bluetooth | None |
 | Lenovo Ideapad S145-15IWL | Laptop | Brunch r81 k4.19 | Rammus r81 | Working | Battery not detected | requires : options=rtl8821ce
+| Acer C710 (parrot)| Chromebook | r83 k4.19 20200708 | Samus r83 | Working | None | requires : mr.chromebox UEFI firmware
 
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
@@ -70,3 +71,4 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Intel Core m5 6y54 | 6th Gen | Intel HD Graphics 515 | Samsung SSD | Working | None | None |
 | Intel Core i7 4610M | 4th Gen | Intel HD Graphics 4600 | Any modern hardrive or SSD | Working | None | None |
 | Intel Core i3 3110M | 3rd Gen | Intel HD Graphics 4000 | Any modern hardrive or SSD | Working | None | None |
+| Intel Celeron 847 | 2nd Gen | Intel HD Graphics (Sandy Bridge) | 7mm M.2 hardrive or SSD | Working | None | None |
