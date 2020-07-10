@@ -13,6 +13,7 @@ Currently, Brunch supports various Intel Core Processors (that are modern atleas
 * Intel Atom (Baytrail and up)
 
 ### AMD
+Note that Stoneyridge is only supported at the moment
 
 * AMD A4
 * AMD A5
