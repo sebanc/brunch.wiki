@@ -2,11 +2,11 @@
 ![](https://github.com/WindowsXP95/brunch/blob/master/brunch.png)
 
 
-If you are a newcomer, you may want to [start here](https://github.com/sebanc/brunch/wiki/Getting-Started)
+## If you are a newcomer, you may want to [start here](https://github.com/sebanc/brunch/wiki/Getting-Started)
 
-If your experiencing problems before or after setup, then go [here](https://github.com/sebanc/brunch/wiki/Troubleshooting-and-FAQs)
+## If your experiencing problems before or after setup, then go [here](https://github.com/sebanc/brunch/wiki/Troubleshooting-and-FAQs)
 
-To learn more about what hardware to use with Brunch, click [here](https://github.com/sebanc/brunch/wiki/Hardware-Support)
+## To learn more about what hardware to use with Brunch, click [here](https://github.com/sebanc/brunch/wiki/Hardware-Support)
 
 
 
