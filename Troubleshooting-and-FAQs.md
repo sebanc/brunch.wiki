@@ -68,7 +68,7 @@ All the links are set at the current version, which is `r83`.
 
 [Grunt](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_grunt_recovery_stable-channel_mp-v5.bin.zip) (AMD ONLY)
 
-## Others:
+### Others recovery images:
 [Eve](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_eve_recovery_stable-channel_mp-v2.bin.zip)
 
 [Nami](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_nami_recovery_stable-channel_mp-v5.bin.zip)
