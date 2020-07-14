@@ -60,18 +60,19 @@ A: Yes, AMD APUs A4/A5/A6 and with there respective GPUs is now supported by the
 
 A: If either of those are problems your facing here are direct downloads to them. Rammus is highly recommended as the best results. Note these are recovery confirmed to be compatible with Brunch
 
-All the links are set at the current version, which is `r80`.
+All the links are set at the current version, which is `r83`.
 
-[Rammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_rammus_recovery_stable-channel_mp-v2.bin.zip) (Highly Recommend for best results) (Intel ONLY)
+[Rammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_rammus_recovery_stable-channel_mp-v2.bin.zip) (Highly Recommend for best results) (Intel ONLY)
 
-[Sammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_samus_recovery_stable-channel_mp-v3.bin.zip) (Recommended for 3rd Gen Intel Devices)
+[Sammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_samus_recovery_stable-channel_mp-v3.bin.zip) (Recommended for 3rd Gen Intel Devices)
 
-[Grunt](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_grunt_recovery_stable-channel_mp-v5.bin.zip) (AMD ONLY)
+[Grunt](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_grunt_recovery_stable-channel_mp-v5.bin.zip) (AMD ONLY)
 
-[Eve](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_eve_recovery_stable-channel_mp-v2.bin.zip)
+## Others:
+[Eve](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_eve_recovery_stable-channel_mp-v2.bin.zip)
 
-[Nami](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_nami_recovery_stable-channel_mp-v5.bin.zip)
+[Nami](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_nami_recovery_stable-channel_mp-v5.bin.zip)
 
-[Nocturne](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_nocturne_recovery_stable-channel_mp.bin.zip)
+[Nocturne](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_nocturne_recovery_stable-channel_mp.bin.zip)
 
-[Octopus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_12739.111.0_octopus_recovery_stable-channel_mp-v15.bin.zip)
+[Octopus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_octopus_recovery_stable-channel_mp-v17.bin.zip)
