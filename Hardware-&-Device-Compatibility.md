@@ -1,4 +1,3 @@
-=
 Brunch users can report their devices compatibility on this wiki page.
 Note: ChromeOS can be installed on Intel CPU and GPU and certain AMD APUs (Check the Troubleshooting and FAQs page for more detailed info), if you try to install ChromeOS on any other than these platforms, you will be stuck at ChromeOS logo at boot. 
 
