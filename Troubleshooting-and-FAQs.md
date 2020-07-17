@@ -50,7 +50,7 @@ A: Due to the way Chrome/Chromium OS operates with security, it needs TPM (Trust
 
 **Q: Is my device supported**
 
-A: Check here [Device Compatiblity](https://github.com/sebanc/brunch/wiki/Devices-Compatibilty)
+A: Check here [Device Compatiblity](https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility)
 
 **Q: Is AMD or ARM processors supported?**
 
