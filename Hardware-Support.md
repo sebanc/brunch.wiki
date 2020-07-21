@@ -21,8 +21,11 @@ Note that Stoneyridge is only supported at the moment
 
 ## Wireless
 
-Most wireless cards are supported by Brunch 
-(more is to be written here)
+Most wireless cards are supported by Brunch, though support is based on linux drivers. Some cards may require adding a framework option to the grub entry to load the necessary modules. Details on how to do this are available in the master branch readme.
+* Broadcom Wireless cards may require "options=broadcom_wl"
+* Intel Wireless cards may require "options=iwlwifi_backport"
+* RealTek Wireless rtl8188eu will require "options=rtl8188eu"
+* RealTek Wireless rtl8821ce will require "options=rtl8821ce"
 
 ## Firmware
 
@@ -43,5 +46,5 @@ When choosing a Chrome OS recovery img, you want to find one made for your gener
 | ------ | -------------- | ------- |
 | Intel Atom (Baytrail) | banjo | Testing |
 | Intel Core (4th gen and above) | rammus | Working |
-| Intel Core (3rd gen and below) | sammus | Working |
+| Intel Core (3rd gen and below) | samus | Working |
 | AMD A4/A5/A6 | grunt | Working |
