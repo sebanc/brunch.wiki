@@ -58,9 +58,10 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | ------ | -------- | ------ | ------- | -------------- | --------- | ----- |
 | Lenovo Thinkpad | x140e | AMD A4 5000| Radeon | Latest | grunt | Possible incompatible instruction set|
 
-## Devices in testing
-| Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries |
-| ------ | -------- | ------ | ------- | -------------- | --------- | 
+## Devices in Testing
+| Device Name | Type | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Notes |
+| ------ | -------- | ------ | ------- | -------------- | --------- | ------ |
+| Samsung Chromebook 4+ | Chromebook | Intel Celeron N4000 | Intel UHD Graphics (Gemini Lake) | N/A | N/A | N/A |
 
 ## Hardware configurations
 
