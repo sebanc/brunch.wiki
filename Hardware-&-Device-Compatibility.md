@@ -28,7 +28,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Dell Inspiron 11 3185 2 in 1 | 2-in-1 | Brunch r80 k4.19 v2 | grunt | Working | None | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
 | Dell Latitude E5430 | Netbook | Brunch r81 K4.19 v4| rammus sammus nami| Working | None | Enable TPM security in BIOS |
 | Dell Latitude E6440 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
-| Dell Venue 11 Pro T07 | 2-in-1 | Brunch r81 K4.19 v4 | samus | Working | Power button does not turn off screen | Everything seems to work out of the box except the power button. |
+| Dell Venue 11 Pro T07 | 2-in-1 | Brunch r81 K4.19 v4 | samus | Working | Power button does not turn off screen | Play store takes like 3 minutes and presents several "Google Play Store has stopped" screens on first run. Hit wait and it works fine after the first run. |
 | Dell XPS 13 9350 | Laptop | Brunch r83 K4.19 | nami | Working | - Internal microphone not working [#56](https://github.com/sebanc/brunch/issues/56)<br/> - Touchscreen mapped to wrong monitor in multimonitor [#319](https://github.com/sebanc/brunch/issues/319) | - GPU acceleration in crostini works<br/> - Need acpi_power_button option enabled |
 | HP 15 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | OOB working |
 | HP EliteBook 840 G3 |Netbook| Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
