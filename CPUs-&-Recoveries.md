@@ -8,8 +8,11 @@ First things first, Brunch will not work on every processor out there. Chrome OS
 The following processors are not currently supported by Brunch, and it's unlikely that any support will come for these CPUs:
 * All ARM processors. This includes rockchip and mediatek
 * All Intel Netburst variants.
-* Any Intel Pentium or Celeron variant made BEFORE 2008.
+* Any Intel Pentium or Celeron variant made BEFORE 2009.
 * All Intel Core Solo and Core Duo variants, including Core 2 Duo.
+
+This includes all variants of the following: 
+* Yonah, Merom, Penryn, Conroe, Allendale, Wolfdale, Kentsfield and Yorkfield
 
 This is not an inclusive list; There may be other unsupported processors that aren't listed here, but this does cover a majority of them. If your CPU is ANY of the above, Brunch WILL NOT work on your system.
 
@@ -18,12 +21,12 @@ AMD processors fall under this category. Currently very few AMD processors are s
 * https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility
 
 ## Working Processors
-Working processors are split into two groups based on their compatibility. The first group includes the first 3 generations of modern Intel processors and all of their variants, including some Pentium and Celeron. The following should use "Samus" as the recovery image:
+Working processors are split into two groups based on their compatibility. The first group includes the first 3 generations of modern Intel processors and all of their variants, including some Pentium and Celeron. The following should use "Samus" or "Lulu" as the recovery image:
 * Nehalem
 * Sandy Bridge
 * Ivy Bridge
 
-Any modern Intel made during or after generation 4 and all of their variants, including some Pentium and Celeron, should use "Rammus" as the recovery. If you have issues with your camera, you can try "Fizz" instead. This includes the following microarchitectures:
+Any modern Intel made during or after generation 4 and all of their variants, including some Pentium and Celeron, should use "Rammus" as the recovery. If you have issues with your camera, you can try "Fizz" or "Reef" instead. This includes the following microarchitectures:
 * Haswell
 * Broadwell
 * Skylake
@@ -43,5 +46,5 @@ As mentioned above, most modern Intel processors are split into generations. If 
 If your CPU is a Pentium or Celeron made AFTER 2008, it may be compatible with Brunch, however it is not as easy to determine which generation device you have. You can often find the answer by searching for your model's full name in a search engine like google. Typically the first result will be the Intel detail page and will list the microarchitecture in the Code Name or Device Details. 
 
 ## Intel Atom
-If your CPU is an Atom processor, it's a bit harder to determine compatibility. It is currently known that the earlier generations of Atom Processors are NOT compatible, and that CPUs made with Bay Trail and later should be compatible with "Rammus" or "Banjo". Whether your device works or not, please consider adding it to the compatibility table.
+If your CPU is an Atom processor, it's a bit harder to determine compatibility. It is currently known that the earlier generations of Atom Processors are NOT compatible (including Pinetail and Cedartrail) and that CPUs made with Bay Trail and later should be compatible with "Rammus" or "Banjo". Whether your device works or not, please consider adding it to the compatibility table.
 * https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility
