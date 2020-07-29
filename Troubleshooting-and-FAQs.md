@@ -21,6 +21,13 @@ Fix: Enable native updates in the `grub.gfg` file. You can find more details in 
 
 Fix: You will have to enable Virtualization in the BIOS
 
+**Problem: The microphone is not working.
+
+Fix: Here is a fix: sudo mkdir /var/brunch/bootscripts
+echo 'amixer -c0 set "Internal Mic" toggle' | sudo tee /var/brunch/bootscripts/sound.sh
+echo 'amixer -c0 set "Capture" 40%' | sudo tee -a /var/brunch/bootscripts/sound.sh
+sudo chmod 0755 /var/brunch/bootscripts/sound.sh
+
 **Problem: Hey, I found some bugs that need to be sqaushed!**
 
 Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/y4xvT8kZQWgr4scF9) or visit the issue page. Which ever works for you.
