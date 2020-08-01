@@ -38,7 +38,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Intel Nuc 7th gen |Single Board Computer| Brunch r81 K4.19 | fizz | Working | None | None |
 | Lenovo E10-30 |Netbook| Brunch r83 k4.19 | rammus | Working | No bluetooth, WiFi and sound | `options=broadcom_wl,broadcom_wl` |
 | Lenovo Miix 510 |2-in-1| Brunch r81 k4.19 | rammus | Working | Both cameras not detected. Stylus not supported. | None |
-| Lenovo ThinkPad Yoga 260 | Netbook | Brunch r81 K4.19 | eve | Working | None | None |
+| Lenovo ThinkPad Yoga 260 | Netbook | Brunch r83 stable v4 | eve | Working | auto rotate somehow not working. was working on r81, 80 image | None |
 | Lenovo ThinkPad T440p | Netbook | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
 | Lenovo ThinkPad X220 | Netbook | Brunch r83 K4.19 | samus | Working | three-fingers and more gestures not supported | None |
 | Microsoft Surface Go | Tablet | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
