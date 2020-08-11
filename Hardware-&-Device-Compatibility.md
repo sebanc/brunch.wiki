@@ -35,6 +35,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | HP Elite x2 1012 G1 |2-in-1| Brunch r83 k4.19 | rammus | Working | Three-finger gestures don't work | For better tablet mode detection: options=hid_tablet_mode.044e.120d (device id may depend on your travel keyboard model, see [#154](https://github.com/sebanc/brunch/issues/154) ) |
 | HP ENVY x360 15-bp108ng |Netbook| Brunch r81 k4.19 v4 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
 | HP Pavillion x360 14m-dh0003dx |Netbook| Brunch r81 K4.19 | rammus | Working | None | options=rtl8821ce |
+| Intel Nuc 5th gen |Single Board Computer| Brunch r83 K4.19 | rammus | Working | None | None |
 | Intel Nuc 7th gen |Single Board Computer| Brunch r81 K4.19 | fizz | Working | None | None |
 | Lenovo E10-30 |Netbook| Brunch r83 k4.19 | rammus | Working | No bluetooth, WiFi and sound | `options=broadcom_wl,broadcom_wl` |
 | Lenovo Miix 510 |2-in-1| Brunch r81 k4.19 | rammus | Working | Both cameras not detected. Stylus not supported. | None |
