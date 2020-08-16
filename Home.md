@@ -14,4 +14,5 @@
 Check here for a device compatibility list: [click here](https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility)
 
 
-## Brunch Discord server: https://discord.gg/x2EgK2M
+### Discord server: https://discord.gg/x2EgK2M
+### Telegram group: https://t.me/chromeosforpc
