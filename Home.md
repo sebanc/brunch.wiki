@@ -14,4 +14,4 @@
 Check here for a device compatibility list: [click here](https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility)
 
 
-## Brunch now has its own section in the official r/ChromeOS Discord server: https://discord.gg/T7AMQUM
+## Brunch Discord server: https://discord.gg/x2EgK2M
