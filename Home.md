@@ -1,12 +1,12 @@
-# Welcome to the Brunch wiki!
+## Welcome to the Brunch wiki!
 ![](https://github.com/WindowsXP95/brunch/blob/master/brunch.png)
 
-### If you are a newcomer, you may want to start [here](https://github.com/sebanc/brunch/wiki/Getting-Started)  
-
+### If you are a newcomer, you may want to start [here](https://github.com/sebanc/brunch/wiki/Getting-Started)
+&nbsp;  
 ### If you're experiencing problems before or after setup, start with the FAQ [here](https://github.com/sebanc/brunch/wiki/Troubleshooting-and-FAQs)
-Support is also provided on both Discord and Telegram:
+### Support is also provided on both Discord and Telegram:
 - Discord server: https://discord.gg/x2EgK2M
-- Telegram group: https://t.me/chromeosforpc  
-
+- Telegram group: https://t.me/chromeosforpc
+&nbsp;  
 ### To learn more about what hardware to use with Brunch, click [here](https://github.com/sebanc/brunch/wiki/Hardware-Support)
-You can also check the device compatibility list or report yours [here](https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility)
+### You can also check the device compatibility list or report yours [here](https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility)
