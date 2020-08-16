@@ -1,7 +1,7 @@
 # Welcome to the Brunch wiki!
 ![](https://github.com/WindowsXP95/brunch/blob/master/brunch.png)
 
-### If you are a newcomer, you may want to start [here](https://github.com/sebanc/brunch/wiki/Getting-Started)
+### If you are a newcomer, you may want to start [here](https://github.com/sebanc/brunch/wiki/Getting-Started)  
   
 ### If you're experiencing problems before or after setup, start with the FAQ [here](https://github.com/sebanc/brunch/wiki/Troubleshooting-and-FAQs)
 ### Support is also provided on both Discord and Telegram:
