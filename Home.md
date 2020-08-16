@@ -11,4 +11,4 @@
 
 ### To learn more about what hardware to use with Brunch, click [here](https://github.com/sebanc/brunch/wiki/Hardware-Support)
 
-You can also check the device compatibility list or report yours [here](https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility)
+### You can also check the device compatibility list or report yours [here](https://github.com/sebanc/brunch/wiki/Hardware-&-Device-Compatibility)
