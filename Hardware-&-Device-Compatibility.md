@@ -70,15 +70,18 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 
 | CPU | Generation | GPU | Drives | Status | Known issues | Notes |
 | ------ | -------------- | ------- | ------ | ----- | ------------ | ----- |
+
 | Intel Core i7 8750H | 8th Gen | Intel UHD Graphics 630 | Samsung 960 EVO NVMe SSD | Working | None | None |
 | Intel Core i5 8359U | 8th Gen | Intel UHD Graphics 620 AMD Radeon RX540 | Samsung SSD SM981/PM981 | Working | None | None |
 | Intel Core i5 8500 | 8th Gen | Intel UHD Graphics 630 | WD black 256GB NVMe SSD | Working | None | None |
+| Intel Pentium Silver N5000 | 8th Gen | Intel UHD Graphics 605 | 256GB m.2 SSD | Working | None | None |
 | Intel Core i5 7500 | 7th Gen | Intel UHD Graphics 630 | Integral 256GB SATA SSD | Working | None | None |
 | Intel Core i7 7700k | 7th Gen | Intel UHD Graphics 630 | Integral 256GB SATA SSD | Working | None | None |
 | Intel Mobile Pentium N3540 | 7th Gen | Intel HD Graphics (Bay Trail) | Any modern hardrive or SSD | Working | None | None |
 | Intel Core i5 6300U | 6th Gen | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
 | Intel Core i5 6200U | 6th Gen | Intel HD Graphics 520 | Samsung SSD | Working | None | None |
-| Intel Core m5 6y54 | 6th Gen | Intel HD Graphics 515 | Samsung SSD | Working | None | None |
+| Intel Core m5 6Y54 | 6th Gen | Intel HD Graphics 515 | Samsung SSD | Working | None | None |
+| Intel Core i7 4710HQ | 4th Gen | Intel HD Graphics 4600 | WD 1TB HDD | Working | None | None |
 | Intel Core i7 4610M | 4th Gen | Intel HD Graphics 4600 | Any modern hardrive or SSD | Working | None | None |
 | Intel Core i3 3110M | 3rd Gen | Intel HD Graphics 4000 | Any modern hardrive or SSD | Working | None | None |
 | Intel Celeron G550 | 2nd Gen | Intel HD Graphics (Sandy Bridge) | Seagate 500GB HDD | Working | None | None |
