@@ -81,4 +81,5 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Intel Core m5 6y54 | 6th Gen | Intel HD Graphics 515 | Samsung SSD | Working | None | None |
 | Intel Core i7 4610M | 4th Gen | Intel HD Graphics 4600 | Any modern hardrive or SSD | Working | None | None |
 | Intel Core i3 3110M | 3rd Gen | Intel HD Graphics 4000 | Any modern hardrive or SSD | Working | None | None |
+| Intel Celeron G550 | 2nd Gen | Intel HD Graphics (Sandy Bridge) | Seagate 500GB HDD | Working | None | None |
 | Intel Celeron 847 | 2nd Gen | Intel HD Graphics (Sandy Bridge) | 7mm M.2 hardrive or SSD | Working | None | None |
