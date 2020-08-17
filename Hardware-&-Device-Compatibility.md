@@ -70,7 +70,6 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 
 | CPU | Generation | GPU | Drives | Status | Known issues | Notes |
 | ------ | -------------- | ------- | ------ | ----- | ------------ | ----- |
-
 | Intel Core i7 8750H | 8th Gen | Intel UHD Graphics 630 | Samsung 960 EVO NVMe SSD | Working | None | None |
 | Intel Core i5 8359U | 8th Gen | Intel UHD Graphics 620 AMD Radeon RX540 | Samsung SSD SM981/PM981 | Working | None | None |
 | Intel Core i5 8500 | 8th Gen | Intel UHD Graphics 630 | WD black 256GB NVMe SSD | Working | None | None |
