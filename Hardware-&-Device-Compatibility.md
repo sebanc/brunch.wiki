@@ -57,11 +57,11 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Lenovo Ideapad S145-15IWL | Laptop | Brunch r81 k4.19 | Rammus r81 | Working | Battery not detected | requires : options=rtl8821ce
 | Acer C710 (parrot)| Chromebook | r83 k4.19 20200708 | Samus r83 | Working | None | requires : mr.chromebox UEFI firmware
 | HP Stream Laptop 14-ax0xx | Laptop/Netbook | r83 k4.19 20200708 | Rammus r83 | Working | None | may show "Your system is repairing itself" screen while rootfs is rebuilding |
-| LG Gram 15z960 i3 | Laptop | Brunch r83 k4.19 | rammus | All Working | No Issues | Apps Run, Linux Runs |
-| Huawei Matebook X Pro i5| Laptop | Brunch r83 k4.19 | rammus | All Working | No Issues | Apps Run, Linux Runs |
-| Huawei Matebook X Pro i7 Nvidia GFX| Laptop | Brunch r83 k4.19 | rammus | All Working | No Issues | Apps Run, Linux Runs |
+| LG Gram 15z960 i3-6100u | Laptop | Brunch r83 k4.19 | rammus | All Working | No Issues | Apps Run, Linux Runs |
+| 2018 Huawei Matebook X Pro i5| Laptop | Brunch r83 k4.19 | rammus | All Working | No Issues | Apps Run, Linux Runs |
+| 2018 Huawei Matebook X Pro i7 Nvidia GFX| Laptop | Brunch r83 k4.19 | rammus | All Working | No Issues | Apps Run, Linux Runs |
 | Microsoft Surface Laptop Gen1- m3| Laptop | Brunch r83 k4.19 | rammus | All Working | No Issues | Apps Run, Linux Runs |
-
+| Vizio CT15-A1 i5 Ivy Bridge| Laptop | Brunch r83 k4.19 | lulu | No Track pad : Option=alt_touchpad_config2 works| Apps Run, Linux Runs |
 
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
