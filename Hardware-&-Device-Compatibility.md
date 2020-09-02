@@ -66,7 +66,8 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
 | ------ | -------- | ------ | ------- | -------------- | --------- | ----- |
-| Lenovo Thinkpad | x140e | AMD A4 5000| Radeon | Latest | grunt | Possible incompatible instruction set|
+| Lenovo ThinkPad | x140e | AMD A4 5000| Radeon | Latest | grunt | Possible incompatible instruction set|
+| Lenovo ThinkPad | T400 | Intel Core 2 Duo | Intel Integrated Graphics 4500MHD | r83 k4.19 | samus | Invalid opcode traps for dumpe2fs; possibly other issues |
 
 ## Devices in Testing
 | Device Name | Type | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Notes |
