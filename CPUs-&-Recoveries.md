@@ -35,8 +35,7 @@ Any modern Intel made during or after generation 4 and all of their variants, in
 * Amber Lake
 * Whiskey Lake
 * Cannon Lake
-* Ice Lake
-* Comet Lake
+9th 10th and 11th Gen processors are mostly untested at the moment and are likely unsupported by the current kernel
 
 # Determining Generations
 ## Intel Core series (i3, i5, i7 and i9)
