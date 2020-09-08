@@ -35,6 +35,7 @@ Any modern Intel made during or after generation 4 and all of their variants, in
 * Amber Lake
 * Whiskey Lake
 * Cannon Lake
+
 9th 10th and 11th Gen processors are mostly untested at the moment and are likely unsupported by the current kernel
 
 # Determining Generations
