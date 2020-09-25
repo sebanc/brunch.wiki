@@ -63,6 +63,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Microsoft Surface Laptop Gen1- m3| Laptop | Brunch r83 k4.19 | rammus | All Working | No Issues | Apps Run, Linux Runs |
 | Vizio CT15-A1 i5 Ivy Bridge| Laptop | Brunch r83 k4.19 | lulu | No Track pad : Option=alt_touchpad_config2 works| Apps Run, Linux Runs |
 | HP Stream 14| Laptop | Brunch r83 k4.19 | octopus | All Working | No Issues | Apps Run, NO linux |
+| Samsung Ativ Book 9 12 Core M 5Y31 8GB| Laptop | Brunch r83 k4.19 | Rammus |
 
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
