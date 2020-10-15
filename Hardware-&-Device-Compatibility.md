@@ -21,15 +21,15 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 
 | Device | Type | Brunch version | Recovery | Status | Known issues | Notes |
 | ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
-| Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Reqires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
+| Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
 | ASUS C302 | Chromebook | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
 | ASUS s400ca | Netbook | Brunch r80 k4.19 | rammus | Working | None | None |
-| ASUS x441ba | Netbook | Brunch r83 k4.19 | grunt | Working | Bluetooth discoverability can only be enabled manually in crosh | Boots, runs fine without additional configuration (Its AMD A6-9225 apu is nearly identical to grunt's). Full desktop linux environments via crouton only display usably if a second monitor is plugged into the VGA port. Android Subsytem is a resources hog, even when unused so I disable it via admin policy.
+| ASUS x441ba | Netbook | Brunch r83 k4.19 | grunt | Working | Bluetooth discoverability can only be enabled manually in crosh | Boots, runs fine without additional configuration (Its AMD A6-9225 apu is nearly identical to grunt's). Full desktop linux environments via crouton only display usably if a second monitor is plugged into the VGA port. Android Subsystem is a resources hog, even when unused so I disable it via admin policy.
 | Dell Inspiron 11 3185 2 in 1 | 2-in-1 | Brunch r80 k4.19 v2 | grunt | Working | None | "Stoney Ridge" AMD A6 9220c Radeon R5 graphics using 'grunt' recovery |
 | Dell Latitude E5430 | Netbook | Brunch r81 K4.19 v4| rammus sammus nami| Working | None | Enable TPM security in BIOS |
 | Dell Latitude E6440 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
 | Dell Venue 11 Pro T07 | 2-in-1 | Brunch r81 K4.19 v4 | samus | Working | Power button does not turn off screen | All items on the checklist work out of the box. Play store takes like 3 minutes and presents several "Google Play Store has stopped" screens on first run. Hit wait and it works fine after the first run. |
-| Dell XPS 13 9350 | Laptop | Brunch r83 K4.19 | nami | Working | - Internal microphone not working [#56](https://github.com/sebanc/brunch/issues/56)<br/> - Touchscreen mapped to wrong monitor in multimonitor [#319](https://github.com/sebanc/brunch/issues/319) | - GPU acceleration in crostini works<br/> - Need acpi_power_button option enabled |
+| Dell XPS 13 9350 | Laptop | Brunch r83 K4.19 | nami | Working | - Internal microphone not working [#56](https://github.com/sebanc/brunch/issues/56)<br/> - Touchscreen mapped to wrong monitor in multi-monitor [#319](https://github.com/sebanc/brunch/issues/319) | - GPU acceleration in crostini works<br/> - Need acpi_power_button option enabled |
 | HP 15 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | OOB working |
 | HP EliteBook 840 G3 |Netbook| Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
 | HP Elite x2 1012 G1 |2-in-1| Brunch r83 k4.19 | rammus | Working | Three-finger gestures don't work | For better tablet mode detection: options=hid_tablet_mode.044e.120d (device id may depend on your travel keyboard model, see [#154](https://github.com/sebanc/brunch/issues/154) ) |
@@ -42,10 +42,11 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Lenovo ThinkPad Yoga 260 | Netbook | Brunch r83 stable v4 | eve | Working | auto rotate somehow not working. was working on r81, 80 image. some videos not showing picture | Enable acpi_power_button, alt_touchpad_config, advanced_als and enforce_hyperthreading=1 |
 | Lenovo ThinkPad T440p | Netbook | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
 | Lenovo ThinkPad T460p | Laptop | Brunch r83 K4.19 | rammus | Working | None | Add the following parameters: "module_blacklist=nouveau" |
+| Lenovo ThinkPad T480s | Laptop | Brunch Brunch r83 k4.19 stable 20200708 | rammus | Working | None (for the moment) | None |
 | Lenovo ThinkPad X220 | Netbook | Brunch r83 K4.19 | samus | Working | three-fingers and more gestures not supported | None |
 | Lenovo Y50-70 | Laptop | Brunch r83 k4.19 | rammus | Working | Bluetooth and mic are not supported | None |
 | Microsoft Surface Go | Tablet | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
-| Packard Bell EasyNote TS11HR | Netbook | Brunch r81 K4.19 | samus | Working | None | Reqires modified UEFI BIOS |
+| Packard Bell EasyNote TS11HR | Netbook | Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS |
 | Razer Blade Advanced 2018 | Netbook | Brunch r81 K4.19 | rammus | Working | Suspend requires extra kernel parameters | Add the following parameters: "button.lid_init_state=open" and "module_blacklist=i2c_nvidia_gpu" |
 | Samsung Chromebox | Chromebox | Brunch r81 k4.19 | fizz | Working | None | <p>- Needs MrChromebox UEFI firmware</p> |
 | HP Chromebook 11 G4 | Chromebook | Brunch r83 k4.19 | rammus | Working | Video doesn't play, linux terminal doesn't load | <p>- Needs MrChromebox UEFI firmware</p> |
