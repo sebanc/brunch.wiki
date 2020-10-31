@@ -21,6 +21,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 
 | Device | Type | Brunch version | Recovery | Status | Known issues | Notes |
 | ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
+| MacBook Air 2014 | Laptop | Brunch r86 k4.19 | rammus | Working | In-built camera does not work. | Used options=broadcom_wl to enable the built-in WiFi card |
 | Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
 | ASUS C302 | Chromebook | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
 | ASUS s400ca | Netbook | Brunch r80 k4.19 | rammus | Working | None | None |
