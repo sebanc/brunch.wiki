@@ -1,4 +1,5 @@
 # Install Chrome OS from Linux (the easiest and recommended way)
+
 Requirements
 - root(`sudo`) access.
 
@@ -23,7 +24,8 @@ Reboot your computer and boot from the USB flash drive / SD card (refer to your 
 
 The GRUB menu should appear, select Chrome OS and after a few minutes (the Brunch framework is building itself on the first boot), you should be greeted by Chrome OS startup screen. You can now start using Chrome OS.
 
-Install Chrome OS from Windows
+#Install Chrome OS from Windows
+
 Requirements
 - Administrator access.
 
