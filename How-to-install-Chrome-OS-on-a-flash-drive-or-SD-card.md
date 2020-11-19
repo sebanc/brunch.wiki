@@ -1,1 +1,1 @@
-Its empty, no tutorial here, pls fix it.
+The April 2019 (the last working tutorial) is available here: <https://github.com/sebanc/brunch/wiki/How-to-install-Chrome-OS-on-a-flash-drive-or-SD-card/77a7b4ebc969395b64be2294e1466cdffdfbbbb6>
