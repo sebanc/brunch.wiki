@@ -37,7 +37,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | HP ENVY x360 15-bp108ng |2-in-1| Brunch r81 k4.19 v4 | rammus | Working | Color camera does not work (infrared does) / Touchscreen no longer works after using a pen until a reboot / three-finger gestures don't work  | Booted without any additional steps |
 | HP Pavilion x360 14m-dh0003dx |2-in-1| Brunch r81 K4.19 | rammus | Working | None | options=rtl8821ce |
 | HP Pavilion x360 14-dh1001tu |2-in-1| Brunch r85 k4.19 | eve | Working | Fingerprint scanners, see [#455] | -Bluetooth discoverability can only be enabled manually in crosh  -Booted without any additional steps |
-|HP ProBook 650 G1| Laptop | r83 stable v4 | rammus | Working | Shutdown command from within ChomeOS reboots laptop. All other functions work. | None |
+|HP ProBook 650 G1| Laptop | r83 stable v4 | rammus | Working | Shutdown reboots laptop instead of shutdown. Three-Finger gestures don't work. | None |
 | Intel Nuc 5th gen |Single Board Computer| Brunch r83 K4.19 | rammus | Working | None | None |
 | Intel Nuc 7th gen |Single Board Computer| Brunch r81 K4.19 | fizz | Working | None | None |
 | Lenovo E10-30 |Netbook| Brunch r83 k4.19 | rammus | Working | No bluetooth, WiFi and sound | `options=broadcom_wl,baytrail_chromebook` |
