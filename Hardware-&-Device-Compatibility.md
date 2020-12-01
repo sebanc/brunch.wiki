@@ -31,6 +31,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Dell Latitude E6440 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | Enable TPM security in BIOS |
 | Dell Venue 11 Pro T07 | 2-in-1 | Brunch r81 K4.19 v4 | samus | Working | Power button does not turn off screen | All items on the checklist work out of the box. Play store takes like 3 minutes and presents several "Google Play Store has stopped" screens on first run. Hit wait and it works fine after the first run. |
 | Dell XPS 13 9350 | Laptop | Brunch r83 K4.19 | nami | Working | - Internal microphone not working [#56](https://github.com/sebanc/brunch/issues/56)<br/> - Touchscreen mapped to wrong monitor in multi-monitor [#319](https://github.com/sebanc/brunch/issues/319) | - GPU acceleration in crostini works<br/> - Need acpi_power_button option enabled |
+| Dell xps 15 9560 (4k) | Laptop | Brunch r86 k4.19 | Rammus r86 | Working | Working | Added `enforce_hyperthreading=1 options="internal_mic_fix,acpi_power_button,advanced_als,s3_suspend"` to the boot options |
 | HP 15 | Netbook | Brunch r81 K4.19 v4 | nami | Working | None | OOB working |
 | HP EliteBook 840 G3 |Netbook| Brunch r80 k4.19 v2| rammus | Working | Built-in microphone + three-finger gestures don't work | Booted without any additional steps |
 | HP Elite x2 1012 G1 |2-in-1| Brunch r83 k4.19 | rammus | Working | Three-finger gestures don't work | For better tablet mode detection: options=hid_tablet_mode.044e.120d (device id may depend on your travel keyboard model, see [#154](https://github.com/sebanc/brunch/issues/154) ) |
@@ -91,6 +92,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Intel Pentium Silver N5000 | 8th Gen | Intel UHD Graphics 605 | 256GB m.2 SSD | Working | None | None |
 | Intel Core i5 7500 | 7th Gen | Intel UHD Graphics 630 | Integral 256GB SATA SSD | Working | None | None |
 | Intel Core i7 7700k | 7th Gen | Intel UHD Graphics 630 | Integral 256GB SATA SSD | Working | None | None |
+| Intel Core i7 7700hq | 7th Gen | Intel UHD Graphics 630 | Integral 512GB NVME SSD | Working | None | None |
 | Intel Mobile Pentium N3540 | 7th Gen | Intel HD Graphics (Bay Trail) | Any modern hardrive or SSD | Working | None | None |
 | Intel Core i5 6300U | 6th Gen | Intel UHD Graphics 620 | SanDisk SSD | Working | None | None |
 | Intel Core i5 6200U | 6th Gen | Intel HD Graphics 520 | Samsung SSD | Working | None | None |
