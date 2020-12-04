@@ -70,6 +70,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | HP Stream 14| Laptop | Brunch r83 k4.19 | octopus | All Working | No Issues | Apps Run, NO linux |
 | Samsung Ativ Book 9 12 Core M 5Y31 8GB| Laptop | Brunch r83 k4.19 | Rammus |
 | Lenovo Thinkpad T480 | Laptop | Brunch r83 k4.19 | rammus | Working | None | None |
+| Lenovo Thinkpad T440s | Laptop | Brunch r86 k5.4 | rammus | Working | None | None |
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
 | ------ | -------- | ------ | ------- | -------------- | --------- | ----- |
