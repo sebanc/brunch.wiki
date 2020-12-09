@@ -48,6 +48,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Lenovo ThinkPad T460p | Laptop | Brunch r83 K4.19 | rammus | Working | None | Add the following parameters: "module_blacklist=nouveau" |
 | Lenovo ThinkPad T480s | Laptop | Brunch r83 k4.19 stable 20200708 | rammus | Working | None (for the moment) | None |
 | Lenovo ThinkPad X220 | Netbook | Brunch r83 K4.19 | samus | Working | three-fingers and more gestures not supported | None |
+| Lenovo ThinkPad X270 | Laptop | Brunch r86 K4.19 | rammus | Working | None | Enable acpi_power_button |
 | Lenovo Y50-70 | Laptop | Brunch r83 k4.19 | rammus | Working | Bluetooth and mic are not supported | None |
 | Microsoft Surface Go | Tablet | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
 | Packard Bell EasyNote TS11HR | Netbook | Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS |
