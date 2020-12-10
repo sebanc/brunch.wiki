@@ -48,7 +48,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Lenovo ThinkPad T460p | Laptop | Brunch r83 K4.19 | rammus | Working | None | Add the following parameters: "module_blacklist=nouveau" |
 | Lenovo ThinkPad T480s | Laptop | Brunch r83 k4.19 stable 20200708 | rammus | Working | None (for the moment) | None |
 | Lenovo ThinkPad X220 | Netbook | Brunch r83 K4.19 | samus | Working | three-fingers and more gestures not supported | None |
-| Lenovo ThinkPad X270 | Laptop | Brunch r86 K5.4 | rammus | Working | Headphones jack muted / Workaround: Shutdown OS and boot with headphones inserted | `options=acpi_power_button` |
+| Lenovo ThinkPad X270 | Laptop | Brunch r86 K5.4 | rammus | Working | Working | <p>**Headphone jack muted fix:** In `/etc/modprobe.d/alsa.conf` add <br>`options snd_hda_intel index=0 model=headset-mic`</p> <p>**To fix power button and get some gestures** in GRUB add `psmouse.synaptics_intertouch=1 options=acpi_power_button`</p> |
 | Lenovo Y50-70 | Laptop | Brunch r83 k4.19 | rammus | Working | Bluetooth and mic are not supported | None |
 | Microsoft Surface Go | Tablet | Brunch r80 k4.19 | rammus | Working | Cameras are not supported | Use "-l" option (legacy UEFI) at chromeos-install.sh step |
 | Packard Bell EasyNote TS11HR | Netbook | Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS |
