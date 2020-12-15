@@ -23,7 +23,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
 | MacBook Air 2014 | Laptop | Brunch r86 k4.19 | rammus | Working | In-built camera does not work. | Used options=broadcom_wl to enable the built-in WiFi card |
 | Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
-| Acer Spin 5 SP513-54N (2020) | Netbook| Brunch r86 k5.4 | rammus | Working | A little power-hungly | Add "i8042.nopnp=1 pci=nocrs" to enable Touchpad/Touch screeen/Stylus |
+| Acer Spin 5 SP513-54N (2020) | Laptop| Brunch r86 k5.4 | rammus | Working | A little power-hungly | Add "i8042.nopnp=1 pci=nocrs" to enable Touchpad/Touch screeen/Stylus |
 | ASUS C302 | Chromebook | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
 | ASUS s400ca | Netbook | Brunch r80 k4.19 | rammus | Working | None | None |
 | ASUS x441ba | Netbook | Brunch r83 k4.19 | grunt | Working | Bluetooth discoverability can only be enabled manually in crosh | Boots, runs fine without additional configuration (Its AMD A6-9225 apu is nearly identical to grunt's). Full desktop linux environments via crouton only display usably if a second monitor is plugged into the VGA port. Android Subsystem is a resources hog, even when unused so I disable it via admin policy.
