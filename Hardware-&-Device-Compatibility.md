@@ -21,7 +21,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 
 | Device | Type | Brunch version | Recovery | Status | Known issues | Notes |
 | ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
-| Surface  Pro 6 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.||
+| Surface  Pro 6 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
 | MacBook Air 2014 | Laptop | Brunch r86 k4.19 | rammus | Working | In-built camera does not work. | Used options=broadcom_wl to enable the built-in WiFi card |
 | Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
 | Acer Spin 5 SP513-54N (2020) | Laptop| Brunch r86 k5.4 | rammus | Working | A little power-hungly | Add "i8042.nopnp=1 pci=nocrs" to enable Touchpad/Touch screeen/Stylus |
