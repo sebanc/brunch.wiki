@@ -23,6 +23,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
 | Surface  Pro 6 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
 | MacBook Air 2014 | Laptop | Brunch r86 k4.19 | rammus | Working | In-built camera does not work. | Used options=broadcom_wl to enable the built-in WiFi card |
+| Acer Aspire S3-951 | Laptop | Brunch r87 K5.4 | samus | Working | Power button does not turn off screen<br/>Camera not working | <p>Wi-Fi and Bluetooth have not been tested, because the module was replaced with Intel Wireless AC7260</p>Add `options=acpi_power_button` to enable Power menu |
 | Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
 | Acer Spin 5 SP513-54N (2020) | Laptop| Brunch r86 k5.4 | rammus | Working | A little power-hungly | Add "i8042.nopnp=1 pci=nocrs" to enable Touchpad/Touch screeen/Stylus |
 | ASUS C302 | Chromebook | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
@@ -107,5 +108,6 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Intel Core i7 4710HQ | 4th Gen | Intel HD Graphics 4600 | WD 1TB HDD | Working | None | None |
 | Intel Core i7 4610M | 4th Gen | Intel HD Graphics 4600 | Any modern hardrive or SSD | Working | None | None |
 | Intel Core i3 3110M | 3rd Gen | Intel HD Graphics 4000 | Any modern hardrive or SSD | Working | None | None |
+| Intel Core i5 2467M | 2rd Gen | Intel HD Graphics 3000 | Any modern hardrive or SSD | Working | None | None |
 | Intel Celeron G550 | 2nd Gen | Intel HD Graphics (Sandy Bridge) | Seagate 500GB HDD | Working | None | None |
 | Intel Celeron 847 | 2nd Gen | Intel HD Graphics (Sandy Bridge) | 7mm M.2 hardrive or SSD | Working | None | None |
