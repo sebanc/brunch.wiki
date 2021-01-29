@@ -53,7 +53,7 @@ me@klausMacBook ~ % diskutil list
 ==Tweaks==
 ===Wifi===
 Since my wifi was not working stable I copied the following driver blacklist from CloudReady where it was working very stable. 
-</pre>
+<pre>
 localhost /etc/modprobe.d # pwd
 /etc/modprobe.d
 localhost /etc/modprobe.d # cat broadcom_wl.conf 
