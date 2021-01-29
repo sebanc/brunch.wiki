@@ -38,5 +38,5 @@ Device             Start       End   Sectors   Size Type
 /dev/nvme0n1p11        8      2055      2048     8M unknown
 /dev/nvme0n1p12   301571    309762      8192    32M EFI System
 /dev/nvme0n1p13 33127168  33207807     80640   315M EFI System
-/dev/nvme0n1p14 33207808 234423120 201215313 767.6G unknown
+/dev/nvme0n1p14 33207808 234423120 201215313 767.6G APFS container
 ```
