@@ -1,3 +1,5 @@
+==Installation==
+
 After having installed ChromeOS on an USB stick you might plan to install it on your hard drive.
 There are some pitfalls which might prevent you from having success having MacOS Big Sur installed same time.
 
@@ -46,4 +48,20 @@ me@klausMacBook ~ % diskutil list
    4:                APFS Volume â¨VMâ©                      1.1 GB     disk1s4
    5:                APFS Volume â¨Macintosh HDâ©            15.0 GB    disk1s5
    6:              APFS Snapshot â¨com.apple.os.update-...â© 15.0 GB    disk1s5s1
+</pre>
+
+==Tweaks==
+===Wifi===
+Since my wifi was not working stable I copied the following driver blacklist from CloudReady where it was working very stable. 
+</pre>
+localhost /etc/modprobe.d # pwd
+/etc/modprobe.d
+localhost /etc/modprobe.d # cat broadcom_wl.conf 
+blacklist b43
+blacklist b43legacy
+blacklist b44
+blacklist bcma
+blacklist brcm80211
+blacklist brcmsmac
+blacklist ssb
 </pre>
