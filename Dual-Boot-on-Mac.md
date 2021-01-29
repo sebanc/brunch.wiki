@@ -4,7 +4,7 @@ sudo efibootmgr --create --disk /dev/nvme0n1 --part 12 --label "ChromeOS" --load
 ```
 Afterwards not only ChromeOS is added, but it's also the default operating system to boot 🙂!
 ```
-
+crosh> shell
 chronos@localhost / $ sudo su -
 localhost ~ # efibootmgr 
 BootCurrent: 0000
