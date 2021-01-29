@@ -16,7 +16,7 @@ The following procedure worked for me:
 # now brunch boot is not working any more. Repairing the boot partition was not enough. Therefore we copy over the ChromeOS partition contents again, but preventing the repartitioning.
 ## chromeos-install.mypatch  -dst /dev/nvme0n1 (HDD wipe) 
 ## the patch means you have to comment the execution of  write_base_table().
-
+# now you can activate dual boot by following this procedure [[Dual-Boot-on-Mac]]
 
 In the end my partition table looked like this:
 <pre>
