@@ -23,7 +23,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
 | Surface  Pro 6 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
 | MacBook Air 2014 | Laptop | Brunch r86 k4.19 | rammus | Working | In-built camera does not work. | Used options=broadcom_wl to enable the built-in WiFi card |
-| MacBook Air mid 2013 | Laptop | Brunch r86 k4.19 | rammus | Working | In-built camera does not work. | Used options: psmouse.synaptics_intertouch=1 options=broadcom_wl, enable_updates enforce_hyperthreading=1 |
+| MacBook Air mid 2013 | Laptop | Brunch r87 k5.4 | rammus | Working | In-built camera does not work. | Used options: psmouse.synaptics_intertouch=1 options=broadcom_wl,enable_updates enforce_hyperthreading=1 |
 | Acer Aspire S3-951 | Laptop | Brunch r87 K5.4 | samus | Working | Power button does not turn off screen<br/>Camera not working | <p>Wi-Fi and Bluetooth have not been tested, because the module was replaced with Intel Wireless AC7260</p>Add `options=acpi_power_button` to enable Power menu |
 | Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
 | Acer Spin 5 SP513-54N (2020) | Laptop| Brunch r86 k5.4 | rammus | Working | A little power-hungly | Add "i8042.nopnp=1 pci=nocrs" to enable Touchpad/Touch screeen/Stylus |
