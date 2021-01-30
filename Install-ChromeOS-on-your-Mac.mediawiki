@@ -70,3 +70,7 @@ blacklist ssb
 </pre>
 ===DualBoot===
 Yow can activate dual boot by following this procedure [[Dual-Boot-on-Mac]]
+===iSight/Facetime===
+Since the camera is not working it needs some investigation why this is the case.
+lspci -v shows that the Kernel driver in use is bdc-pci which is wrong and needs to be blocked
+The right driver would be https://github.com/patjak/bcwc_pcie/wiki which is not installed with brunch currently. 
