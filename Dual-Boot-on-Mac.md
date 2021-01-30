@@ -1,4 +1,6 @@
-Adding ChromeOS as a additional entry in NVRAM of the Mac is possible by the following statement:
+Brunch is supporting efibootmgr out of the box. No need to use Grub or rEFInd for the Mac.
+
+Adding ChromeOS as a additional entry in NVRAM of the Mac is possible by executing the following statement within ChromOS shell:
 ```
 sudo efibootmgr --create --disk /dev/nvme0n1 --part 12 --label "ChromeOS" --loader \\EFI\\boot\\bootx64.efi 
 ```
@@ -19,8 +21,6 @@ The partition scheme on my current SSD looks like this:
 ```
 Disk /dev/nvme0n1: 894.3 GiB, 960197124096 bytes, 234423126 sectors
 Units: sectors of 1 * 4096 = 4096 bytes
-Sector size (logical/physical): 4096 bytes / 4096 bytes
-I/O size (minimum/optimal): 4096 bytes / 4096 bytes
 Disklabel type: gpt
 Disk identifier: 5E9004DF-5B09-224D-AFB3-24FDD6D92162
 
