@@ -68,5 +68,5 @@ blacklist brcm80211
 blacklist brcmsmac
 blacklist ssb
 </pre>
-==DualBoot==
+===DualBoot===
 Yow can activate dual boot by following this procedure [[Dual-Boot-on-Mac]]
