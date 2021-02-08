@@ -1,3 +1,4 @@
+
 Brunch users can report their devices compatibility on this wiki page.
 Note: ChromeOS can be installed on Intel CPU and GPU and certain AMD APUs (Check the Troubleshooting and FAQs page for more detailed info), if you try to install ChromeOS on any other than these platforms, you will be stuck at ChromeOS logo at boot. 
 
@@ -79,6 +80,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Lenovo Thinkpad T480 | Laptop | Brunch r83 k4.19 | rammus | Working | None | None |
 | Lenovo Thinkpad T440s | Laptop | Brunch r86 k5.4 | rammus | Working | None | None |
 | GPD P2 Max | Laptop | Brunch r86 k5.4 | rammus | Working | Bluetooth discoverability / scanning / pairing can only be done in crosh | To scan / pair bluetooth devices, type `bt_console` in crosh (Ctrl + Alt + T) |
+| HP Stream 11-y010wm | Laptop | Brunch r88 20210131 | rammus | Working | None | Boot options: `psmouse.synaptics_intertouch=1 options=acpi_power_button` Linux & Android apps run, Wifi+BT works (Tested with AirPods)
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
 | ------ | -------- | ------ | ------- | -------------- | --------- | ----- |
