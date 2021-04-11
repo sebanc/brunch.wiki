@@ -33,4 +33,5 @@ When choosing a Chrome OS recovery img, you want to find one made for your gener
 | ------ | -------------- | ------- |
 | Intel Core (3rd gen and below) | samus | Working |
 | Intel Core (4th gen and above) / Atom / Celeron | rammus | Working |
-| AMD A4/A5/A6 | grunt | Working |
+| AMD Stoney Ridge | grunt | Working |
+| AMD Rizen | zork | Working |
