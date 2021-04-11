@@ -13,19 +13,7 @@ Currently, Brunch supports various Intel Core Processors (that are modern atleas
 * Intel Atom (Baytrail and up)
 
 ### AMD
-Note that Stoneyridge is only supported at the moment
-
-* AMD A4
-* AMD A5
-* AMD A6
-
-## Wireless
-
-Most wireless cards are supported by Brunch, though support is based on linux drivers. Some cards may require adding a framework option to the grub entry to load the necessary modules. Details on how to do this are available in the master branch readme.
-* Broadcom Wireless cards may require "options=broadcom_wl"
-* Intel Wireless cards may require "options=iwlwifi_backport"
-* RealTek Wireless rtl8188eu will require "options=rtl8188eu"
-* RealTek Wireless rtl8821ce will require "options=rtl8821ce"
+Only Stoneyridge and Rizen models are supported 
 
 ## Firmware
 
@@ -33,8 +21,7 @@ Your PCs firmware is very important. It helps the PC turn on and work with hardw
 
 Brunch currently supports MBR (Legacy) and UEFI. We will mainly be talking about the UEFI firmware as this  is mainly supported by default. Here are some things you'll want to enable if you want certain features to work. Some is mandatory.
 
-* Virtualization - This need to be enabled if you want to use Linux on Chrome OS. This applies to using the built-in qemu emulator
-* TPM/PTT Security - This one is mandatory for some devices (mainly Dell ones) that have a TPM/PTT chip built in to there PC. This fixes the login issue that occurs when you try to login.
+* Virtualization - This need to be enabled if you want to use "Linux (Beta)" feature on Chrome OS.
 
 These are the only two for now until there are other options need later down the line.
 
@@ -44,7 +31,6 @@ When choosing a Chrome OS recovery img, you want to find one made for your gener
 
 | Processor |  Recovery | Status |
 | ------ | -------------- | ------- |
-| Intel Atom (Baytrail) | banjo | Testing |
-| Intel Core (4th gen and above) | rammus | Working |
 | Intel Core (3rd gen and below) | samus | Working |
+| Intel Core (4th gen and above) / Atom / Celeron | rammus | Working |
 | AMD A4/A5/A6 | grunt | Working |
