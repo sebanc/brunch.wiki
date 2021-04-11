@@ -3,11 +3,15 @@ This page is not intended to replace the information on the Hardware support pag
 * https://github.com/sebanc/brunch/wiki/Hardware-Support
 
 # Cheat Sheet
-Grunt - AMD Stoney or Bristol Ridge
-Zork - AMD Ryzen
-Samus - Intel Nehalem, Sandy Bridge, and Ivy Bridge
-Rammus - Everything else (Gen 4 and newer) 
-Core 2 Duo and older cpus are not supported
+* Grunt - AMD Stoney or Bristol Ridge
+
+* Zork - AMD Ryzen
+
+* Samus - Intel Nehalem, Sandy Bridge, and Ivy Bridge
+
+* Rammus - Everything else (Gen 4 and newer) 
+
+Core 2 Duo and older cpus are not supported, 
 ARM Processors are not supported 
 
 ## Unsupported Processors
