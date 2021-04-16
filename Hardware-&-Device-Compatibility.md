@@ -51,6 +51,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Lenovo E10-30 |Netbook| Brunch r83 k4.19 | rammus | Working | No bluetooth, WiFi and sound | `options=broadcom_wl,baytrail_chromebook` |
 | Lenovo Miix 510 |2-in-1| Brunch r81 k4.19 | rammus | Working | Both cameras not detected. Stylus not supported. | None |
 | Lenovo ThinkPad Yoga 260 | Netbook | Brunch r83 stable v4 | eve | Working | auto rotate somehow not working. was working on r81, 80 image. some videos not showing picture | Enable acpi_power_button, alt_touchpad_config, advanced_als and enforce_hyperthreading=1 |
+| Lenovo ThinkPad T14 AMD Gen 1 | Laptop | Brunch r80 K5.10 | zork | Working | no webcam nor mic | None |
 | Lenovo ThinkPad T440p | Netbook | Brunch r80 K4.19 | fizz | Working | Linux apps not available | None |
 | Lenovo ThinkPad T440p | Laptop | Brunch r80 K4.19 | rammus | Working | None | None |
 | Lenovo ThinkPad T460p | Laptop | Brunch r83 K4.19 | rammus | Working | None | Add the following parameters: "module_blacklist=nouveau" |
