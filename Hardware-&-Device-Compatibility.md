@@ -22,6 +22,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 
 | Device | Type | Brunch version | Recovery | Status | Known issues | Notes |
 | ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
+| Dell&nbsp;Chromebook&nbsp;13&nbsp;(7310) | Chromebook | Brunch&nbsp;r90&nbsp;20210526 Kernel&nbsp;5.10.37 | rammus 90.0.4430.218 13816.82.0 | Working | None | Using UEFI:coreboot v:MrChromebox-4.13 | 
 | Surface  Pro 6 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
 | MacBook Air 2014 | Laptop | Brunch r86 k4.19 | rammus | Working | In-built camera does not work. | Used options=broadcom_wl to enable the built-in WiFi card |
 | MacBook Air mid 2013 | Laptop | Brunch r87 k5.4 | rammus | Working | In-built camera does not work. | Used options: psmouse.synaptics_intertouch=1 options=broadcom_wl,enable_updates,acpi_power_button enforce_hyperthreading=1 |
@@ -100,6 +101,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 
 | CPU | Generation | GPU | Drives | Status | Known issues | Notes |
 | ------ | -------------- | ------- | ------ | ----- | ------------ | ----- |
+| Intel Core i5-5300U | 5th Gen | Intel HD Graphics 5500 | ZTC-SM201-256G 42mm&nbsp;M.2&nbsp;NGFF&nbsp;6G&nbsp;SSD | Working | None | None |
 | Intel Core i7 8750H | 8th Gen | Intel UHD Graphics 630 | Samsung 960 EVO NVMe SSD | Working | None | None |
 | Intel Core i5 8359U | 8th Gen | Intel UHD Graphics 620 AMD Radeon RX540 | Samsung SSD SM981/PM981 | Working | None | None |
 | Intel Core i5 8500 | 8th Gen | Intel UHD Graphics 630 | WD black 256GB NVMe SSD | Working | None | None |
