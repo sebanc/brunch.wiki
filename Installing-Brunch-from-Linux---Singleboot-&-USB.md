@@ -48,7 +48,7 @@ Once completed, you will have 4 new files from the brunch archive, and a recover
 ![Screenshot of: Commands ran in the terminal and the extracted files.](https://github.com/WesBosch/brunch-toolkit-assets/blob/main/tutorials/Screenshot_2021-06-01_22-46-43.png?raw=true)
 
 ## Special instructions for Legacy devices **only**
-This step is only needed for legacy boot devices that do not support uefi mode booting. If you PC supports uefi mode booting, _skip this step!_
+This step is only needed for legacy boot devices that do not support uefi mode booting. If your PC supports uefi mode booting, _skip this step!_
 * If you need it, this is when you should download the [MBR patch](https://github.com/sebanc/brunch/raw/master/mbr_support.tar.gz) from the main branch and extract it with `tar`.
   * This file will overwrite some of the files you've already extracted, this is supposed to happen.
 
