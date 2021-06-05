@@ -1,6 +1,6 @@
 **Hello**!
 Dear, Dearer, Dearest ladies and gentleman of curious world who want to try Chrome OS on their laptop running UEFI or BIOS Legacy 64 bit (X64) .It definitely runs a lot faster than windows even with low RAM.
-
+(Special thanks @simplyrajatgupta)
 
 So let's start
 
