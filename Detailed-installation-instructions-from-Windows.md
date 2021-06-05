@@ -1,6 +1,8 @@
 **Hello**!
 Dear, Dearer, Dearest ladies and gentleman of curious world who want to try Chrome OS on their laptop running UEFI or BIOS Legacy 64 bit (X64) .It definitely runs a lot faster than windows even with low RAM.
-(Special thanks @simplyrajatgupta)
+(Special thanks to @simplyrajatgupta)
+
+**Note**:MBR/BIOS support is limited because legacy BIOS does not natively support dual booting. That's why this method may not work for you.
 
 So let's start
 
