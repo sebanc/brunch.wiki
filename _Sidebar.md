@@ -14,3 +14,5 @@
 
 [Brunch Wiki Home](https://github.com/sebanc/brunch/wiki)
 
+[Brunch Bootsplash Preview](https://github.com/sebanc/brunch/wiki/Brunch-Bootsplash-Previews)
+
