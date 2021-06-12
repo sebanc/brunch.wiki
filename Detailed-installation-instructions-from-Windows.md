@@ -1,8 +1,10 @@
 **Hello**!
 Dear, Dearer, Dearest ladies and gentleman of curious world who want to try Chrome OS on their laptop running UEFI or BIOS Legacy 64 bit (X64) .It definitely runs a lot faster than windows even with low RAM.
-(Special thanks to @simplyrajatgupta)
 
-**Note**:MBR/BIOS support is limited because legacy BIOS does not natively support dual booting. That's why this method may not work for you.
+NOTE:- Dual booting is not natively supported with BIOS/MBR devices. If you want to try Chrome OS via full disk install, then view **For BIOS/MBR Devices**
+
+[Find whether your PC supports UEFI or MBR/BIOS](https://itsfoss.com/check-uefi-or-bios/)
+
 
 So let's start
 
@@ -24,13 +26,19 @@ Currently:
 
 **File 4**(Optional). Download and install [Grub2Win](https://sourceforge.net/projects/grub2win/) If you want to dual boot with windows.
 
-## **Procedure**
+**File 5**(Only for BIOS/MBR devices)  Download and extract mbr_support.tar.gz in your Chrome OS folder.(You can find it on homepage)
 
+![Screenshot from 2021-06-12 19-59-13](https://user-images.githubusercontent.com/69226625/121779390-ffbe1380-cbb8-11eb-8b28-35e0b78507d6.png)
+
+# For UEFI devices.
+
+## **Procedure**
+ 
 1. create a new folder "Chrome OS" and extract file no 3 there.
 
-2. extract file no 2 in the same folder and rename it as `recovery.bin`. 
+2. extract file no. 2 in the same folder and rename it as `recovery.bin`. 
 
-3. Now, folder Chrome OS should contain these files
+3. Now, folder Chrome OS should contain these files.
 
 ![Screenshot from 2021-06-02 17-42-49](https://user-images.githubusercontent.com/69226625/120478059-12bb3180-c3ca-11eb-88e8-207a12e56cb2.png)
 
@@ -52,6 +60,7 @@ Currently:
 **Ok jokes aside** lets continue
 
 10. Make sure you are connected to internet. press **Ctrl+Alt+t**
+
 11. Paste the following code in terminal
 
 > `sudo apt update`
@@ -140,47 +149,14 @@ ChromeOS disk image created.
 
 *NOTE*:- If you got "Not enough space" error, then just reduce the size by 1 and try again.
 
-### From now on, things get different for UEFI and Legacy BIOS
 
-**How to identify UEFI or Legacy BIOS**
-- Open Gpared again and select **view** on top bar.
-- check **Device Information**
-- You will see Device Information section. See Partition Table:
-
-![Screenshot from 2021-06-03 07-29-43](https://user-images.githubusercontent.com/69226625/120575918-88151980-c43f-11eb-992c-0a54cf5f6057.png)
-
-
-If it is **gpt** then see **For  UEFI**.
-
-If it is **mbr** then see **For Legacy BIOS**.
-
-## For UEFI
-
-1. Copy these lines. Your configuration will be different than mine.
+1. Copy the lines which appear after disk image creation. Your configuration will be different than mine.
 
 ![Screenshot from 2021-06-03 07-55-18](https://user-images.githubusercontent.com/69226625/120577108-7896d000-c441-11eb-97b3-4a83bcca8159.png)
 
 2. Create a new text file in Chrome OS folder and paste them.
 
 Now It's time to say goodbye to linux. Restart your PC and log in to Windows.
-
-## For Legacy BIOS/MBR
-
-1. Close terminal and open Chrome OS folder using files app.
-
-2. Create a new text file and paste following lines there
-
->img_part=**APPLE**
-	img_path=/chromeos.img
-	search --no-floppy --set=root --file $img_path
-	loopback loop $img_path
-	linux (loop,7)/kernel boot=local noresume noswap loglevel=7 disablevmx=off \
-		cros_secure cros_debug options= loop.max_part=16 img_part=$img_part img_path=$img_path
-	initrd (loop,7)/lib/firmware/amd-ucode.img (loop,7)/lib/firmware/intel-ucode.img (loop,7)/initramfs.img
-
-3. Don't forget to replace APPLE with your path.
-
-Now It's time to say goodbye to linux. Restart your PC and log in to Windows.  [while restarting take out the USB]
 
 ## Setup Grub2Win
 
@@ -216,15 +192,31 @@ This one is my example
 
 10. Save the file and exit notepad.
 
+11. Click "Apply" and "OK" 
 
+**Note**:- Never press cancel or exit by cross button after exiting notepad. If you do, changes will not be saved.
 
-8. Now, Restart your PC. You should see Grub2win.
+12. Now, Restart your PC. You should see Grub2win.
 
-9. Select Chrome OS (with keyboard)(mouse doesn't work)
+13. Select Chrome OS (with keyboard)(mouse doesn't work)
 
-10. Get some Pepsi and show your swag with chrome os. 
+14. Get some Pepsi and show your swag with chrome os. 
 
 ![2021_05_31 2_26 PM Office Lens.jpg](https://user-images.githubusercontent.com/61715833/120168445-7869bb00-c21c-11eb-8c95-007795e65f91.jpg)
+
+# For BIOS/MBR devices
+
+1. Follow guide mentioned above upto step 11 in "Procedure" section of "For UEFI".
+
+2. Extract mbr_support.tar.gz in Chrome OS folder (overwriting files when requested).
+
+3. right click on an empty area and select **open in terminal**
+
+4. Enter this command
+ 
+ `sudo bash chromeos-install.sh -src recovery.bin -dst chromeos.img`
+
+5. Done. Simply restart your pc and wait. Chrome OS will be ready to use.
 
 Thanks,
 With love ❤️ Team brunch
