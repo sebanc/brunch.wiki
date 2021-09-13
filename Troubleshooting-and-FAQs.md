@@ -15,7 +15,7 @@ Fix: Check if your PC supports UEFI (Update: Future versions of Brunch may come 
 
 **Problem: Im not receiving updates for Chrome OS**
 
-Fix: Enable native updates in the `grub.gfg` file. You can find more details in the FAQs section below
+Fix: Enable native updates in the `grub.cfg` file. You can find more details in the FAQs section below
 
 **Problem: The Linux (Beta) option is nowhere to be seen on my Settings page**
 
@@ -30,7 +30,7 @@ sudo chmod 0755 /var/brunch/bootscripts/sound.sh
 
 **Problem: Hey, I found some bugs that need to be sqaushed!**
 
-Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/y4xvT8kZQWgr4scF9) or visit the issue page. Which ever works for you.
+Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/y4xvT8kZQWgr4scF9) or visit the issue page. Whichever works for you.
 
 
 **Chrome OS related issues and fixes can be found at the [Chromebook Help Page](https://support.google.com/chromebook/?hl=en#topic=9790276) by Google**
@@ -53,7 +53,7 @@ A: First, enter crosh and then type "shell". From there enter the following code
 
 **Q: How do i fix a login issue?**
 
-A: Due to the way Chrome/Chromium OS operates with security, it needs TPM (Trusted Platform Module) in order to login. It's also what keeps Chrome OS safe. This is include in Brunch, however, it may not work for your computer. So what you need to do is shutdown your computer and enter the BIOS/UEFI setup utility (The Fn key may depend on the OEM to enter the setup utility. A quick Google search should help). Next, find the Security page and find the Enable TPM option and save. (Most computers and laptops made around 2008 and higher should have this option. If it doesn't, you may be out of luck).
+A: Due to the way Chrome/Chromium OS operates with security, it needs TPM (Trusted Platform Module) in order to login. It's also what keeps Chrome OS safe. This is included in Brunch, however, it may not work for your computer, so you would need to enter the BIOS/UEFI setup utility (The Fn key may depend on the OEM to enter the setup utility. A quick Google search should help) and enable TPM (some laptops call it "Platform Security Processor" or "Platform Trust Technology", and most computers and laptops made around 2008 and higher should have these options. If it doesn't, you may be out of luck).
 
 **Q: Is my device supported**
 
@@ -61,7 +61,7 @@ A: Check here [Device Compatiblity](https://github.com/sebanc/brunch/wiki/Hardwa
 
 **Q: Is AMD or ARM processors supported?**
 
-A: Yes, AMD APUs A4/A5/A6 and with there respective GPUs is now supported by the latest Brunch Release. However, ARM is still not supported.
+A: Yes, AMD APUs A4/A5/A6 and with their respective GPUs are now supported by the latest Brunch Release. However, ARM is still not supported.
 
 **Q: The CrOS recovery page links are down or I cant find them?**
 
