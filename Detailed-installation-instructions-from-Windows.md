@@ -150,9 +150,7 @@ ChromeOS disk image created.
 *NOTE*:- If you got "Not enough space" error, then just reduce the size by 1 and try again.
 
 
-1. Copy the lines which appear after disk image creation. Your configuration will be different than mine.
-
-![Screenshot from 2021-06-03 07-55-18](https://user-images.githubusercontent.com/69226625/120577108-7896d000-c441-11eb-97b3-4a83bcca8159.png)
+1. Copy the text which appears after disk image creation (all the lines between stars).
 
 2. Create a new text file in Chrome OS folder and paste them.
 
