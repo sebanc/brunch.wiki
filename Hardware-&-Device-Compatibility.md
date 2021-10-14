@@ -96,7 +96,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Device Name | Type | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Notes |
 | ------ | -------- | ------ | ------- | -------------- | --------- | ------ |
 | Samsung Chromebook 4+ | Chromebook | Intel Celeron N4000 | Intel UHD Graphics (Gemini Lake) | N/A | N/A | N/A |
-| 2021 Huawei Matebook D15 | Laptop | Intel Core i5 11th gen. | Intel Iris Xe | Brunch 93 | Volteer 91 and 93 | Camera not tested
+| 2021 Huawei Matebook D15 | Laptop | Intel Core i5 11th gen. | Intel Iris Xe | Brunch 93 | Volteer 91 and 93 | Camera not tested; we won't advise running Brunch-ChromeOS off a USB flash disk drive
 
 
 ## Hardware configurations
