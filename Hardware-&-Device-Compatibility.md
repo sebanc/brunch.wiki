@@ -91,6 +91,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Lenovo ThinkPad | x140e | AMD A4 5000| Radeon | Latest | grunt | Possible incompatible instruction set|
 | Lenovo ThinkPad | T400 | Intel Core 2 Duo | Intel Integrated Graphics 4500MHD | r83 k4.19 | samus | Invalid opcode traps for dumpe2fs; possibly other issues |
 | Samsung Notebook | R540 | Intel Core i3-380m | Intel HD Graphics | r85 k4.19 | samus | Stuck at login screen |
+| HP Notebook | 255 G3 | AMD A4 6210 | Radeon R3 | r83 k4.19 | zork | Invalid opcode; boot loops |
 
 ## Devices in Testing
 | Device Name | Type | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Notes |
