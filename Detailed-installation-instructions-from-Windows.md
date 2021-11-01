@@ -175,30 +175,19 @@ Now It's time to say goodbye to linux. Restart your PC and log in to Windows.
 
 6. Now, select **custom code** and enter the name"Chrome OS".
 
-7. Click on "edit custom code"
+7. Click on "Create user section", open the text file we have saved from linux and copy the code in the notepad opened by grub2win.
 
-![Screenshot 2021-06-03 112233](https://user-images.githubusercontent.com/69226625/120635752-75740200-c48a-11eb-96dd-b91145ea56e6.png)
+8. Save the file and exit notepad.
 
-
-8. Go to Chrome OS folder and open the text file we have saved from linux and copy the code.
-
-9. Come back to the notepad opened by grub2win and paste the code.
-
-This one is my example
-![Screenshot 2021-06-03 112432](https://user-images.githubusercontent.com/69226625/120635638-55444300-c48a-11eb-97c4-22f22f430915.png)
-
-
-10. Save the file and exit notepad.
-
-11. Click "Apply" and "OK" 
+9. Click "Apply" and "OK" 
 
 **Note**:- Never press cancel or exit by cross button after exiting notepad. If you do, changes will not be saved.
 
-12. Now, Restart your PC. You should see Grub2win.
+10. Now, Restart your PC. You should see Grub2win.
 
-13. Select Chrome OS (with keyboard)(mouse doesn't work)
+11. Select Chrome OS (with keyboard)(mouse doesn't work)
 
-14. Get some Pepsi and show your swag with chrome os. 
+12. Get some Pepsi and show your swag with chrome os. 
 
 ![2021_05_31 2_26 PM Office Lens.jpg](https://user-images.githubusercontent.com/61715833/120168445-7869bb00-c21c-11eb-8c95-007795e65f91.jpg)
 
