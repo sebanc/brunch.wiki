@@ -7,7 +7,7 @@ This page is not intended to replace the information on the Hardware support pag
 
 * Zork - AMD Ryzen
 
-* Rammus - Most Intel (Gen 1 - 9) 
+* Rammus - Most Intel (Gen 2 - 9) 
 
 * Volteer - Gen 10 and 11 Intel (Kernel 5.10 may be required to boot) 
 
