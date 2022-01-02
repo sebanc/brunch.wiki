@@ -2,7 +2,7 @@
 
 ## Overview
 
-First of all, thanks goes to project Croissant, the swtpm maintainer and the Chromebrew framework for their work which was actively used when creating this project.
+First of all, thanks goes to Project Croissant, the swtpm maintainer and the Chromebrew framework for their work which was actively used when creating this project.
 
 The Brunch framework purpose is to create a generic x86_64 ChromeOS image from an official recovery image. To do so, it uses a 1GB ROOTC partition (containing a custom kernel, an initramfs, the swtpm binaries, userspace patches and config files) and a specific EFI partition to boot from it.
 
@@ -10,19 +10,19 @@ The Brunch framework purpose is to create a generic x86_64 ChromeOS image from a
 
 ## Hardware support and added features
 
-Hardware support is highly dependent on the general Linux kernel hardware compatibility. As such only Linux supported hardware will work and the same specific kernel command line options recommended for your device should be passed through the GRUB bootloader (see "Modify the GRUB bootloader" section).
+Hardware support is highly dependent on the general Linux kernel hardware compatibility. As such only Linux supported hardware will work and the specific kernel command line options recommended for your device should be passed through the GRUB bootloader (see "Modify the GRUB bootloader" section).
 
 Base hardware compatibility:
 - x86_64 computers with UEFI boot support,
-- Intel hardware (CPU and GPU) starting from 1st generation "Nehalem" (refer to https://en.wikipedia.org/wiki/Intel_Core),
-- AMD A4/5/6 hardware (CPU and GPU), only with "grunt" recovery image (older AMD CPU and Ryzen models are not supported),
-- Nvidia graphic cards are also not supported.
+- Intel hardware (CPU and GPU) starting from 1st generation "Nehalem" (2010) (refer to https://en.wikipedia.org/wiki/Intel_Core),
+- AMD A4/5/6 hardware (CPU and GPU), only with "grunt" recovery image, or Ryzen models with "zork" recovery image (Ryzen 4000/5000 need kernel 5.10 enabled) 
+- Nvidia graphics cards are also not supported.
 
-An alternative procedure exist for bios/mbr devices (however note that the dual boot method is not supported). Follow the same procedure as described below but after extracting the brunch release, extract in the same folder the "mbr_suport.tar.gz" package that you will find in this branch (master).
+An alternative procedure exist for BIOS/MBR devices (however note that the dual boot method is not supported). Follow the same procedure as described below but after extracting the brunch release, extract in the same folder the "mbr_suport.tar.gz" package that you will find in this branch (master).
 
 Specific hardware support:
-- sensors: an experimental patch aims to allow intel ISH accelerometer and light sensors through a custom kernel module,
-- Microsoft Surface devices: dedicated kernel patches are included.
+- sensors: an experimental patch aims to allow intel ISH accelerometer and light sensors through a custom kernel module
+- Microsoft Surface devices: dedicated kernel patches are included
 
 Additional features:
 - nano text editor
@@ -39,9 +39,10 @@ Contrarily to the Croissant framework which mostly supports non-unibuilds images
 Currently:
 - "rammus" is the recommended image for devices with 4th generation Intel CPU and newer.
 - "samus" is the recommended image for devices with 3rd generation Intel CPU and older.
-- "grunt" is the image to use if you have supported AMD hardware.
+- "grunt" is the image to use if you have a Stoney Ridge or Bristol Ridge AMD CPU
+- "zork" is the correct image to use if you have a Ryzen CPU
 
-ChromeOS recovery images can be downloaded from here: https://cros-updates-serving.appspot.com/
+ChromeOS recovery images can be downloaded from here: https://cros.tech or https://cros-updates-serving.appspot.com
 
 # Install instructions
 
