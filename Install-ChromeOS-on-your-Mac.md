@@ -1,28 +1,25 @@
-==Installation==
+# Installation
 
-After having installed ChromeOS on an USB stick you might plan to install it on your hard drive.
+After installing ChromeOS on an USB stick you might plan to install it on your hard drive.
 There are some pitfalls which might prevent you from having success having MacOS Big Sur installed same time.
 
 The following procedure worked for me:  
 - Make an up to date backup of your current MacOS with Time Machine
 - Install Brunch/ChromeOS on USB-Stick. If you are satisfied with the USB sticks value provided continue with wiping your hard disk:
-- call chromeos-install -dst /dev/nvme0n1 (HDD wipe). This installs ChormeOS on your hard drive and deletes MacOS. The STATE partition will take all the free space of your hard drive for a moment. 
-- Using Linux you can reduce the size of the STATE partition in order to gain place for MacOS (about 120GB) again. Use Gparted for this step.
-- In GParted you can add a additional small primary partition of type EFI und set the bootable flag. I created it the same size it was originally for MacOS (315MB). Use fat32 as formating option. 
-- In Gparted you now add an additional primary partition of type APFS, which you let unformated. The size of this partition takes all the rest of the hard drive. 
-- now you can boot MacOS Big Sur from USB and format the last partition of type APFS:
-- ''' diskutil apfs createContainer /dev/disk0s14 '''   --> Created new APFS Container i.e disk3
-- '''  diskutil apfs addVolume disk3 APFS 'Macintosh HD' '''
-- now you can recover your MacOS system by selecting new Bis Sur installation into volume 'Macintosh HD' created above. 
-- afterwards you use the migration assistant of the MacOS recovery USB stick to recover MacOS system from Time-Machine.
-- now brunch boot is not working any more. Repairing the boot partition was not enough. Therefore we copy over the ChromeOS partition contents again, but prevent the repartitioning.
-- chromeos-install.mypatch  -dst /dev/nvme0n1 (no HDD wipe)
+- Install ChromeOS on your Mac by entering VT2(Ctrl+Alt+F3) and using the command "chromeos-install -dst /dev/sda" for 2012 and older and "chromeos-install -dst /dev/nvme0n1" for 2012 and 2013 or newer
+- Boot into a GParted Live installation and resize the STATE partition so that about half of your disk is free
+- Create an EFI partition of about 400MB on your new partition
+- now you can boot macOS from a USB installer
+- Open Disk Utility and format the last partition as APFS
+- Now recover from your Time MAchine backup onto the APFS partition
+- Now run chromeos-install.mypatch  -dst /dev/nvme0n1 (2013>) or chromeos-install.mypatch  -dst /dev/sda (2012<)
 - the patch means you have to comment the execution of  write_base_table().
 - now you can boot into ChromeOS as well as into MacOS by requesting the Boot Menu after the chime sound (press left Alt/option key)
+- Recommended to install rEFInd to choose at boot time
 
 In the end my partition table looked like this:
 <pre>
-me@klausMacBook ~ % diskutil list
+me@MacBook ~ % diskutil list
 /dev/disk0 (internal, physical):
    #:                       TYPE NAME                    SIZE       IDENTIFIER
    0:      GUID_partition_scheme                        *960.2 GB   disk0
@@ -53,8 +50,8 @@ me@klausMacBook ~ % diskutil list
    6:              APFS Snapshot ⁨com.apple.os.update-...⁩ 15.0 GB    disk1s5s1
 </pre>
 
-==Tweaks==
-===Wifi===
+ #Tweaks
+### Wifi
 Add *broadcom-wl* to your grub.cfg file. 
 
 If your WiFi works great. If it doesn't work, look below
@@ -74,9 +71,9 @@ blacklist ssb
 ```
 and reboot.
 
-===DualBoot===
+### DualBoot
 Yow can activate dual boot by following this procedure [[Dual-Boot-on-Mac]]
-===iSight/Facetime===
+###iSight/Facetime
 Since the camera is not working since ChromeOs only adopt USB bus connected ones.
 
 By the way: lspci -v shows that the Kernel driver in use is bdc-pci which is wrong and needs to be blocked
