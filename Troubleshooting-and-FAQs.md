@@ -1,8 +1,6 @@
 # Welcome
 This page of the wiki is where you can find answers to problems you may face when or while you setup Brunch
 
-Regularly maintained by WindowsXP95
-
 # ![](https://github.com/WindowsXP95/brunch/blob/master/trouble.png) **Troubleshooting**
 **Problem: I'm left with a black screen after i boot my Brunch image**
 
@@ -53,7 +51,7 @@ A: First, enter crosh and then type "shell". From there enter the following code
 
 **Q: How do i fix a login issue?**
 
-A: Due to the way Chrome/Chromium OS operates with security, it needs TPM (Trusted Platform Module) in order to login. It's also what keeps Chrome OS safe. This is included in Brunch, however, it may not work for your computer, so you would need to enter the BIOS/UEFI setup utility (The Fn key may depend on the OEM to enter the setup utility. A quick Google search should help) and enable TPM (some laptops call it "Platform Security Processor" or "Platform Trust Technology", and most computers and laptops made around 2008 and higher should have these options. If it doesn't, you may be out of luck).
+A: Due to the way Chrome/Chromium OS operates with security, it needs TPM (Trusted Platform Module) in order to login. It's also what keeps Chrome OS safe. This is included in Brunch as a software TPM file, however, it may not work for your computer. To enable hardware TPM, you would need to enter the BIOS/UEFI setup utility (The key may depend on the manufacturer to enter the setup utility. A quick Google search should help) and enable TPM (some laptops call it "Platform Security Processor" or "Platform Trust Technology", and most computers and laptops made around 2008 and higher should have these options. If it doesn't, you may be out of luck). Most PCs that were custom built or that you or a friend built do not have a TPM option unless you buy a physical “TPM module” and put it on the board.
 
 **Q: Is my device supported**
 
