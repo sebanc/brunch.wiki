@@ -55,11 +55,15 @@ me@klausMacBook ~ % diskutil list
 
 ==Tweaks==
 ===Wifi===
-Since my wifi was not working stable I copied the following driver blacklist from CloudReady where it was working very stable. 
-<pre>
-localhost /etc/modprobe.d # pwd
-/etc/modprobe.d
-localhost /etc/modprobe.d # cat broadcom_wl.conf 
+Add *broadcom-wl* to your grub.cfg file. 
+
+If your WiFi works great. If it doesn't work, look below
+
+On some Macs, this blacklist might be needed - type the below and copy/paste:
+
+Type this in terminal: sudo nano -D /ets/modprobe.d/broadcom-wl.conf
+
+```
 blacklist b43
 blacklist b43legacy
 blacklist b44
@@ -67,7 +71,9 @@ blacklist bcma
 blacklist brcm80211
 blacklist brcmsmac
 blacklist ssb
-</pre>
+```
+and reboot.
+
 ===DualBoot===
 Yow can activate dual boot by following this procedure [[Dual-Boot-on-Mac]]
 ===iSight/Facetime===
