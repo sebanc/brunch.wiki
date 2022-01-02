@@ -5,23 +5,23 @@ This page is not intended to replace the information on the Hardware support pag
 # Cheat Sheet
 * Grunt - AMD Stoney or Bristol Ridge
 
-* Zork - AMD Ryzen
+* Zork - AMD Ryzen (Ryzen 4000/5000 may require Kernel 5.10 to boot)
 
 * Rammus - Most Intel (Gen 2 - 9) 
 
-* Volteer - Gen 10 and 11 Intel (Kernel 5.10 may be required to boot) 
+* Volteer - 10th and 11th gen Intel (Kernel 5.10 may be required to boot) 
 
-Core 2 Duo and older cpus are not supported, 
+Core 2 Duo and older CPUs are not supported
 ARM Processors are not supported 
 
 ## Unsupported Processors
 First things first, Brunch will not work on every processor out there. Chrome OS has become much more than just a web browser over the years and is now capable of running multiple containers and apps for other operating systems (Linux and Android, specifically) 
 
-The SSE4_2 instruction set is a hard requirement for Brunch. If your CPU does not have that it will not work. 
+The SSE4.2 instruction set is a hard requirement for Brunch. If your CPU does not have that it will not work. 
 
 The following processors are not currently supported by Brunch, and it's unlikely that any support will come for these CPUs:
-* All ARM processors. This includes rockchip and mediatek
-* All Intel Netburst variants.
+* All ARM processors. This includes Rockchip and Mediatek
+* All Intel Netburst(Pentium 4) variants.
 * All Intel Core Solo and Core Duo variants, including Core 2 Duo.
 
 This includes all variants of the following: 
@@ -34,7 +34,7 @@ Currently very few AMD processors are supported. (Stoney/Bristol Ridge and Ryzen
 
 Anyone using a supported Stoney Ridge or Bristol Ridge processor should use "Grunt" as the recovery image. 
 
-Zork is a newer board with some support for Ryzen cpus. If you have a Ryzen device, this is the recovery you should use. 
+Zork is a newer board with some support for Ryzen CPUs. If you have a Ryzen device, this is the recovery you should use. 
 
 **All other AMD processors are expected to fail.** 
 If you're having trouble booting, use debug mode. If "invalid opcode" is in the text on screen while booting, then your CPU is not supported by the recovery you used. 
