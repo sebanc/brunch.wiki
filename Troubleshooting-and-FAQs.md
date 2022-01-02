@@ -4,16 +4,16 @@ This page of the wiki is where you can find answers to problems you may face whe
 Regularly maintained by WindowsXP95
 
 # ![](https://github.com/WindowsXP95/brunch/blob/master/trouble.png) **Troubleshooting**
-**Problem: Im left with a black screen after i boot my Brunch image**
+**Problem: I'm left with a black screen after i boot my Brunch image**
 
-Fix: Make sure you used the right image for your PC
+Fix: Make sure you used the right recovery image for your PC
 
 **Problem: My PC won't boot the image from my USB**
 
-Fix: Check if your PC supports UEFI (Update: Future versions of Brunch may come with MBR/BIOS support. Keep Watching)
+Fix: Check if your PC supports UEFI. If you use BIOS/MBR, make sure that "mbr_support.tar.gz" was extracted to the Brunch files before installation
 
 
-**Problem: Im not receiving updates for Chrome OS**
+**Problem: I'm not receiving updates for Chrome OS**
 
 Fix: Enable native updates in the `grub.cfg` file. You can find more details in the FAQs section below
 
@@ -37,13 +37,13 @@ Fix: Just fill it out here [Brunch Project Feedback](https://forms.gle/y4xvT8kZQ
 
 # ![](https://github.com/WindowsXP95/brunch/blob/master/help-2.png) **Frequently asked questions**
 
-**Q: Is 32bit computers supported by Brunch?**
+**Q: Are 32bit computers supported by Brunch?**
 
 A: No, stating at Chrome OS r75, Google dropped support for the 32bit (x86) architecture. This was in favor for the 64bit (x86_64) architecture still being relevant, plus Chrome OS is pretty much advancing almost everyday at this point.
 
 **Q: Where can i get a Chrome OS recovery image from?**
 
-A:You can grab one at the [CrOS Update Server](https://cros-updates-serving.appspot.com/)
+A:You can grab one at the [cros.tech](https://cros.tech/)
 
 **Q: How do I enable native updates?**
 
@@ -67,19 +67,21 @@ A: Yes, AMD APUs A4/A5/A6 and with their respective GPUs are now supported by th
 
 A: If either of those are problems your facing here are direct downloads to them. Rammus is highly recommended as the best results. Note these are recovery confirmed to be compatible with Brunch
 
-All the links are set at the current version, which is `r83`.
+All the links are set at the current version, which is `r94`.
 
-[Rammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_rammus_recovery_stable-channel_mp-v2.bin.zip) (4th Gen Intel devices and above)
+[Rammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.74.0_rammus_recovery_stable-channel_mp-v2.bin.zip) (2nd Gen Intel devices and above)
 
-[Sammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_samus_recovery_stable-channel_mp-v3.bin.zip) (3rd Gen Intel devices and below)
+[Volteer](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_volteer_recovery_stable-channel_mp-v8.bin.zip) (10th Gen Intel devices and above)
 
-[Grunt](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_grunt_recovery_stable-channel_mp-v5.bin.zip) (AMD Stoney Ridge ONLY)
+[Grunt](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_grunt_recovery_stable-channel_mp-v6.bin.zip) (AMD Stoney Ridge/Bristol Ridge ONLY)
+
+[Zork](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_zork_recovery_stable-channel_mp-v7.bin.zip) (Ryzen devices)
 
 ### Others recovery images:
-[Eve](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_eve_recovery_stable-channel_mp-v2.bin.zip)
+[Eve](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_eve_recovery_stable-channel_mp-v2.bin.zip)
 
-[Nami](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_nami_recovery_stable-channel_mp-v5.bin.zip)
+[Nami](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_nami_recovery_stable-channel_mp-v5.bin.zip)
 
-[Nocturne](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_nocturne_recovery_stable-channel_mp.bin.zip)
+[Nocturne](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.64.0_nocturne_recovery_stable-channel_mp.bin.zip)
 
-[Octopus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_13020.87.0_octopus_recovery_stable-channel_mp-v17.bin.zip)
+[Octopus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_octopus_recovery_stable-channel_mp-v31.bin.zip)
