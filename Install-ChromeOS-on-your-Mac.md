@@ -4,21 +4,21 @@ After having installed ChromeOS on an USB stick you might plan to install it on 
 There are some pitfalls which might prevent you from having success having MacOS Big Sur installed same time.
 
 The following procedure worked for me:  
-# Make an up to date backup of your current MacOS with Time Machine
-# Install Brunch/ChromeOS on USB-Stick. If you are satisfied with the USB sticks value provided continue with wiping your hard disk:
-# call chromeos-install -dst /dev/nvme0n1 (HDD wipe). This installs ChormeOS on your hard drive and deletes MacOS. The STATE partition will take all the free space of your hard drive for a moment. 
-# Using Linux you can reduce the size of the STATE partition in order to gain place for MacOS (about 120GB) again. Use Gparted for this step.
-# In GParted you can add a additional small primary partition of type EFI und set the bootable flag. I created it the same size it was originally for MacOS (315MB). Use fat32 as formating option. 
-# In Gparted you now add an additional primary partition of type APFS, which you let unformated. The size of this partition takes all the rest of the hard drive. 
-# now you can boot MacOS Big Sur from USB and format the last partition of type APFS:
-## diskutil apfs createContainer /dev/disk0s14   --> Created new APFS Container i.e disk3
-##  diskutil apfs addVolume disk3 APFS 'Macintosh HD' 
-# now you can recover your MacOS system by selecting new Bis Sur installation into volume 'Macintosh HD' created above. 
-# afterwards you use the migration assistant of the MacOS recovery USB stick to recover MacOS system from Time-Machine.
-# now brunch boot is not working any more. Repairing the boot partition was not enough. Therefore we copy over the ChromeOS partition contents again, but prevent the repartitioning.
-## chromeos-install.mypatch  -dst /dev/nvme0n1 (no HDD wipe)
-## the patch means you have to comment the execution of  write_base_table().
-# now you can boot into ChromeOS as well as into MacOS by requesting the Boot Menu after the chime sound (press left Alt/option key)
+- Make an up to date backup of your current MacOS with Time Machine
+- Install Brunch/ChromeOS on USB-Stick. If you are satisfied with the USB sticks value provided continue with wiping your hard disk:
+- call chromeos-install -dst /dev/nvme0n1 (HDD wipe). This installs ChormeOS on your hard drive and deletes MacOS. The STATE partition will take all the free space of your hard drive for a moment. 
+- Using Linux you can reduce the size of the STATE partition in order to gain place for MacOS (about 120GB) again. Use Gparted for this step.
+- In GParted you can add a additional small primary partition of type EFI und set the bootable flag. I created it the same size it was originally for MacOS (315MB). Use fat32 as formating option. 
+- In Gparted you now add an additional primary partition of type APFS, which you let unformated. The size of this partition takes all the rest of the hard drive. 
+- now you can boot MacOS Big Sur from USB and format the last partition of type APFS:
+- ''' diskutil apfs createContainer /dev/disk0s14 '''   --> Created new APFS Container i.e disk3
+- '''  diskutil apfs addVolume disk3 APFS 'Macintosh HD' '''
+- now you can recover your MacOS system by selecting new Bis Sur installation into volume 'Macintosh HD' created above. 
+- afterwards you use the migration assistant of the MacOS recovery USB stick to recover MacOS system from Time-Machine.
+- now brunch boot is not working any more. Repairing the boot partition was not enough. Therefore we copy over the ChromeOS partition contents again, but prevent the repartitioning.
+- chromeos-install.mypatch  -dst /dev/nvme0n1 (no HDD wipe)
+- the patch means you have to comment the execution of  write_base_table().
+- now you can boot into ChromeOS as well as into MacOS by requesting the Boot Menu after the chime sound (press left Alt/option key)
 
 In the end my partition table looked like this:
 <pre>
