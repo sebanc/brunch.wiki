@@ -14,8 +14,9 @@ Hardware support is highly dependent on the general Linux kernel hardware compat
 
 Base hardware compatibility:
 - x86_64 computers with UEFI boot support,
-- Intel hardware (CPU and GPU) starting from 1st generation "Nehalem" (2010) (refer to https://en.wikipedia.org/wiki/Intel_Core),
-- AMD A4/5/6 hardware (CPU and GPU), only with "grunt" recovery image, or Ryzen models with "zork" recovery image (Ryzen 4000/5000 need kernel 5.10 enabled) 
+- Intel hardware (CPU and GPU) starting from 1st generation "Sandy Bridge" (2011) (refer to https://en.wikipedia.org/wiki/Intel_Core)
+- AMD A4/5/6 hardware (CPU and GPU), only with "[grunt](https://cros.tech/device/grunt)" recovery image, 
+- Ryzen 1000 or newer with "[zork](https://cros.tech/device/zork)" recovery image (Ryzen 4000/5000 need kernel 5.10 enabled) 
 - Nvidia graphics cards are also not supported.
 
 An alternative procedure exist for BIOS/MBR devices (however note that the dual boot method is not supported). Follow the same procedure as described below but after extracting the brunch release, extract in the same folder the "mbr_suport.tar.gz" package that you will find in this branch (master).
@@ -37,16 +38,16 @@ Additional features:
 Contrarily to the Croissant framework which mostly supports non-unibuilds images (configuration and access to android apps), Brunch should work with both but will provide better hardware support for unibuild images.
 
 Currently:
-- "rammus" is the recommended image for devices with 4th generation Intel CPU and newer.
-- "samus" is the recommended image for devices with 3rd generation Intel CPU and older.
-- "grunt" is the image to use if you have a Stoney Ridge or Bristol Ridge AMD CPU
-- "zork" is the correct image to use if you have a Ryzen CPU
+- "[rammus](https://cros.tech/device/rammus)" is the recommended image for devices with 2nd generation Intel CPU and newer.
+- "[grunt](https://cros.tech/device/grunt)" is the image to use if you have a Stoney Ridge or Bristol Ridge AMD CPU
+- "[zork](https://cros.tech/device/zork)" is the correct image to use if you have a Ryzen CPU
+- "[volteer](https://cros.tech/device/volteer)" is the correct image to use if you have a 10th or 11th gen Intel CPU
 
-ChromeOS recovery images can be downloaded from here: https://cros.tech or https://cros-updates-serving.appspot.com
+ChromeOS recovery images can be downloaded from here: [https://cros.tech](https://cros.tech) or  [https://cros-updates-serving.appspot.com](https://cros-updates-serving.appspot.com)
 
 # Install instructions
 
-You can install ChromeOS on a USB flash drive / SD card (16GB minimum) or as an image on your hard disk for dual booting (14GB of free space needed).
+You can install ChromeOS on a USB flash drive / SD card (at least 16GB) or as an image on your hard disk for dual booting (14GB of free space needed).
 
 ## Install ChromeOS from Linux (the easiest way)
 
