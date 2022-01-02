@@ -1,5 +1,5 @@
 ## Welcome to the Brunch wiki!
-![](https://github.com/WindowsXP95/brunch/blob/master/brunch.png)
+![](https://github.com/tejasraman/brunch/raw/master/laptop-png-6754.png)
 
 ### If you are a newcomer, you may want to start [here](https://github.com/sebanc/brunch/wiki/Getting-Started)
 &nbsp;  
