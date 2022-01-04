@@ -76,4 +76,4 @@ Since the camera is not working since ChromeOs only adopt USB bus connected ones
 
 By the way: lspci -v shows that the Kernel driver in use is bdc-pci which is wrong and needs to be blocked
 The right driver would be https://github.com/patjak/bcwc_pcie/wiki which is not installed with brunch currently. 
-You could try to run [https://gist.github.com/ukn/a2f85e3420ae7d0f64db2274a9bc106b](this) script to get FaceTime HD camera drivers if your Mac is 2011 or newer
+You could try to run [this](https://gist.github.com/ukn/a2f85e3420ae7d0f64db2274a9bc106b) script to get FaceTime HD camera drivers if your Mac is 2011 or newer
