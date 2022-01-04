@@ -3,9 +3,9 @@
 After installing ChromeOS on an USB stick you might plan to install it on your hard drive.
 There are some pitfalls which might prevent you from having success having MacOS Big Sur installed same time.
 
-The following procedure worked for me:  
+The following procedure should work:  
 - Make an up to date backup of your current MacOS with Time Machine
-- Install Brunch/ChromeOS on USB-Stick. If you are satisfied with the USB sticks value provided continue with wiping your hard disk:
+- Install Brunch/ChromeOS on USB-Stick. If you are satisfied with the experience of using Brunch off a USB stick, continue with wiping your hard disk:
 - Install ChromeOS on your Mac by entering VT2(Ctrl+Alt+F3) and using the command "chromeos-install -dst /dev/sda" for 2012 and older and "chromeos-install -dst /dev/nvme0n1" for 2012 and 2013 or newer
 - Boot into a GParted Live installation and resize the STATE partition so that about half of your disk is free
 - Create an EFI partition of about 400MB on your new partition
@@ -18,8 +18,6 @@ The following procedure worked for me:
 - Recommended to install rEFInd to choose at boot time
 
 In the end my partition table looked like this:
-<pre>
-me@MacBook ~ % diskutil list
 /dev/disk0 (internal, physical):
    #:                       TYPE NAME                    SIZE       IDENTIFIER
    0:      GUID_partition_scheme                        *960.2 GB   disk0
@@ -78,3 +76,4 @@ Since the camera is not working since ChromeOs only adopt USB bus connected ones
 
 By the way: lspci -v shows that the Kernel driver in use is bdc-pci which is wrong and needs to be blocked
 The right driver would be https://github.com/patjak/bcwc_pcie/wiki which is not installed with brunch currently. 
+You could try to run [https://gist.github.com/ukn/a2f85e3420ae7d0f64db2274a9bc106b](this) script to get FaceTime HD camera drivers if your Mac is 2011 or newer
