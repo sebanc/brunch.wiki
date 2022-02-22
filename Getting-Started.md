@@ -14,15 +14,15 @@ Hardware support is highly dependent on the general Linux kernel hardware compat
 
 Base hardware compatibility:
 - x86_64 computers with UEFI boot support,
-- Intel hardware (CPU and GPU) starting from 1st generation "Sandy Bridge" (2011) (refer to https://en.wikipedia.org/wiki/Intel_Core)
-- AMD A4/5/6 hardware (CPU and GPU), only with "[grunt](https://cros.tech/device/grunt)" recovery image, 
+- Intel hardware (CPU and GPU) starting from 2nd generation "Sandy Bridge" (2011) (refer to https://en.wikipedia.org/wiki/Intel_Core)
+- AMD A-Series hardware (CPU and GPU), only with "[grunt](https://cros.tech/device/grunt)" recovery image, 
 - Ryzen 1000 or newer with "[zork](https://cros.tech/device/zork)" recovery image (Ryzen 4000/5000 need kernel 5.10 enabled) 
-- Nvidia graphics cards are also not supported.
+- NVIDIA graphics cards are also not supported.
 
 An alternative procedure exist for BIOS/MBR devices (however note that the dual boot method is not supported). Follow the same procedure as described below but after extracting the brunch release, extract in the same folder the "mbr_suport.tar.gz" package that you will find in this branch (master).
 
 Specific hardware support:
-- sensors: an experimental patch aims to allow intel ISH accelerometer and light sensors through a custom kernel module
+- Sensors: an experimental patch aims to allow Intel ISH accelerometer and light sensors through a custom kernel module
 - Microsoft Surface devices: dedicated kernel patches are included
 
 Additional features:
@@ -43,7 +43,7 @@ Currently:
 - "[zork](https://cros.tech/device/zork)" is the correct image to use if you have a Ryzen CPU
 - "[volteer](https://cros.tech/device/volteer)" is the correct image to use if you have a 10th or 11th gen Intel CPU
 
-ChromeOS recovery images can be downloaded from here: [https://cros.tech](https://cros.tech) or  [https://cros-updates-serving.appspot.com](https://cros-updates-serving.appspot.com)
+ChromeOS recovery images can be downloaded from here: [https://cros.tech](https://cros.tech) or [https://cros-updates-serving.appspot.com](https://cros-updates-serving.appspot.com)
 
 # Install instructions
 
@@ -71,7 +71,7 @@ tar zxvf brunch_< version >.tar.gz
 sudo bash chromeos-install.sh -src < path to the ChromeOS recovery image > -dst < your USB flash drive / SD card device. e.g. /dev/sdX >
 ```
 7. Reboot your computer and boot from the USB flash drive / SD card (refer to your computer manufacturer's online resources).
-8. (Secure Boot only) A blue screen saying "Verfification failed: (15) Access Denied" will appear upon boot and you will have to enroll the secure boot key by selecting "OK->Enroll key from disk->EFI-SYSTEM->brunch.der->Continue". Reboot your computer and boot again from the USB flash drive / SD card.
+8. (Secure Boot only) A blue screen saying "Verfification failed: (15) Access Denied" will appear upon boot and you will have to enroll the secure boot key by selecting "OK -> Enroll key from disk -> EFI-SYSTEM -> brunch.der -> Continue". Reboot your computer and boot again from the USB flash drive / SD card.
 
 The GRUB menu should appear, select ChromeOS and after a few minutes (the Brunch framework is building itself on the first boot), you should be greeted by ChromeOS startup screen. You can now start using ChromeOS.
 
@@ -184,7 +184,7 @@ sudo chromeos-install -dst < your HDD device. e.g. /dev/sdX >
 
 Note: Even if you boot from GRUB on your HDD, if you have a ChromeOS USB flash drive / SD card inserted, the initramfs will boot from it in priority.
 
-The GRUB menu should appear, select ChromeOS and after a few minutes (the Brunch framework is building itself on the first boot), you should be greeted by ChromeOS startup screen. You can now start using ChromeOS.
+The GRUB menu should appear, select ChromeOS and after a few minutes (the Brunch framework is building itself on the first boot), you should be greeted by the ChromeOS startup screen. You can now start using ChromeOS.
 
 # Optional steps
 
@@ -256,12 +256,14 @@ sudo chromeos-update -f < path to the Brunch release archive >
 
 ### From Windows
 
-1. Install notepad++ (https://notepad-plus-plus.org/)
+1. Install Notepad++ (https://notepad-plus-plus.org/)
 2. Look for the EFI partition in the Explorer and browse to the efi/boot folder.
-3. Edit the grub.cfg file with notepad++ (warning: editing this file with standard Notepad or Wordpad will render the file unusable and prevent GRUB from booting due to formatting issues)
+3. Edit the grub.cfg file with Notepad++ (warning: editing this file with standard Notepad or Wordpad will render the file unusable and prevent GRUB from booting due to formatting issues)
 4. Add your specific kernel parameters at the end of the Linux line arguments.
 
-### From Linux
+### From Linux / ChromeOS
+
+ChromeOS users will need to enter the ChromeOS shell by pressing CTRL+ALT+T and then typing `shell`.
 
 1. Create a directory to mount the EFI partition:
 ```
@@ -276,8 +278,3 @@ sudo mount /dev/< partition 12 of ChromeOS device > /tmp/efi_part
 ```
 sudo umount /tmp/efi_part
 ```
-
-### From ChromeOS
-
-Run `sudo edit-grub-config`
-
