@@ -24,6 +24,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
 | Dell&nbsp;Chromebook&nbsp;13&nbsp;(7310) | Chromebook | Brunch&nbsp;r90&nbsp;20210526 Kernel&nbsp;5.10.37 | rammus 90.0.4430.218 13816.82.0 | Working | None | Using UEFI:coreboot v:MrChromebox-4.13 | 
 | Surface  Pro 6 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
+| Surface  3 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
 | MacBook Air 2014 | Laptop | Brunch r86 k4.19 | rammus | Working | In-built camera does not work. | Used options=broadcom_wl to enable the built-in WiFi card |
 | MacBook Air mid 2013 | Laptop | Brunch r87 k5.4 | rammus | Working | In-built camera does not work. | Used options: psmouse.synaptics_intertouch=1 options=broadcom_wl,enable_updates,acpi_power_button enforce_hyperthreading=1 |
 | Acer Aspire S3-951 | Laptop | Brunch r87 K5.4 | samus | Working | Power button does not turn off screen<br/>Camera not working | <p>Wi-Fi and Bluetooth have not been tested, because the module was replaced with Intel Wireless AC7260</p>Add `options=acpi_power_button` to enable Power menu |
