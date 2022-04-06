@@ -22,6 +22,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 
 | Device | Type | Brunch version | Recovery | Status | Known issues | Notes |
 | ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
+| Google Chromebook Pixel (2015) | Chromebook | Brunch r97 | rammus | Working | Super sensitive touchpad | -`option=alt_touchpad_config3` fixes the touchpad<br>- Needs MrChromebox UEFI firmware |
 | Dell&nbsp;Chromebook&nbsp;13&nbsp;(7310) | Chromebook | Brunch&nbsp;r90&nbsp;20210526 Kernel&nbsp;5.10.37 | rammus 90.0.4430.218 13816.82.0 | Working | None | Using UEFI:coreboot v:MrChromebox-4.13 | 
 | Surface  Pro 6 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
 | Surface  3 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
@@ -87,6 +88,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | GPD P2 Max | Laptop | Brunch r86 k5.4 | rammus | Working | Bluetooth discoverability / scanning / pairing can only be done in crosh | To scan / pair bluetooth devices, type `bt_console` in crosh (Ctrl + Alt + T) |
 | HP Stream 11-y010wm | Laptop | Brunch r88 k5.4 | rammus | Working | Upon waking from sleep, capslock light will be on | Boot options: `psmouse.synaptics_intertouch=1 options=acpi_power_button` Linux & Android apps run, Wifi+BT works (Tested with AirPods)
 | Lenovo IdeaPad Flex 14-API | Laptop | Brunch r88 k5.4 | zork | Working | Fingerprint non-functional due to lack of CR50. | Battery life very poor and requires acpi_power_button for power button pop up. |
+
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
 | ------ | -------- | ------ | ------- | -------------- | --------- | ----- |
