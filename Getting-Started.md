@@ -43,7 +43,7 @@ Currently:
 - "[zork](https://cros.tech/device/zork)" is the correct image to use if you have a Ryzen CPU
 - "[volteer](https://cros.tech/device/volteer)" is the correct image to use if you have a 10th or 11th gen Intel CPU
 
-ChromeOS recovery images can be downloaded from here: [https://cros.tech](https://cros.tech) or [https://cros-updates-serving.appspot.com](https://cros-updates-serving.appspot.com)
+ChromeOS recovery images can be downloaded from here: [https://cros.tech](https://cros.tech) or [Google Chromium Dash](https://chromiumdash.appspot.com/serving-builds)
 
 # Install instructions
 
