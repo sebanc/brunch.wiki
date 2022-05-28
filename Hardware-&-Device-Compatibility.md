@@ -22,6 +22,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 
 | Device | Type | Brunch version | Recovery | Status | Known issues | Notes |
 | ------ | -------- |-------------- | --------- | ------ | ------------ | ----- |
+| HP Desktop M01-F0016 | Desktop | Brunch r100 | zork | Working | No power button by default | Use `acpi-power-button` for power, needs 8821ce rivers |
 | Google Chromebook Pixel (2015) | Chromebook | Brunch r97 | rammus | Working | Super sensitive touchpad | -`option=alt_touchpad_config3` fixes the touchpad<br>- Needs MrChromebox UEFI firmware |
 | Dell&nbsp;Chromebook&nbsp;13&nbsp;(7310) | Chromebook | Brunch&nbsp;r90&nbsp;20210526 Kernel&nbsp;5.10.37 | rammus 90.0.4430.218 13816.82.0 | Working | None | Using UEFI:coreboot v:MrChromebox-4.13 | 
 | Surface  Pro 6 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
