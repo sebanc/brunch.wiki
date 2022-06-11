@@ -89,6 +89,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | GPD P2 Max | Laptop | Brunch r86 k5.4 | rammus | Working | Bluetooth discoverability / scanning / pairing can only be done in crosh | To scan / pair bluetooth devices, type `bt_console` in crosh (Ctrl + Alt + T) |
 | HP Stream 11-y010wm | Laptop | Brunch r88 k5.4 | rammus | Working | Upon waking from sleep, capslock light will be on | Boot options: `psmouse.synaptics_intertouch=1 options=acpi_power_button` Linux & Android apps run, Wifi+BT works (Tested with AirPods)
 | Lenovo IdeaPad Flex 14-API | Laptop | Brunch r88 k5.4 | zork | Working | Fingerprint non-functional due to lack of CR50. | Battery life very poor and requires acpi_power_button for power button pop up. |
+| Lenovo IdeaPad Flex5i(82HS00R9US) | 2-in-1 | Brunch r101 | volteer | Working | Can detected fingerprint hardware but it is not supported by Brunch | All the hardwares/softwares excepting fingerprint work well; battery life is pretty decent - last for 8 hours with mild usage (web browsing, vscode connected to server) |
 
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
