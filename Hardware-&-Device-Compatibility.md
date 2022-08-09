@@ -25,13 +25,14 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | HP Desktop M01-F0016 | Desktop | Brunch r100 | zork | Working | No power button by default | Use `acpi-power-button` for power, needs 8821ce rivers |
 | Google Chromebook Pixel (2015) | Chromebook | Brunch r97 | rammus | Working | Super sensitive touchpad | -`option=alt_touchpad_config3` fixes the touchpad<br>- Needs MrChromebox UEFI firmware |
 | Dell&nbsp;Chromebook&nbsp;13&nbsp;(7310) | Chromebook | Brunch&nbsp;r90&nbsp;20210526 Kernel&nbsp;5.10.37 | rammus 90.0.4430.218 13816.82.0 | Working | None | Using UEFI:coreboot v:MrChromebox-4.13 | 
-| Surface  Pro 6 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
-| Surface  3 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.|Used options to unable touch screen and pen input|
+| Surface Pro 6 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.| Used options to enable touch screen and pen input|
+| Surface 3 | Tablet | Brunch r87 k5.4 | rammus | Working | In-built camera does not work.| Used options to enable touch screen and pen input|
+| Surface Pro 4 | Tablet | Brunch r103 k4.19 | rammus | Working | In-built camera does not work. Microphone randomly stops working and requires a reboot. | Touchscreen and pen only work on kernel 4.19, with option "intel-ipts.no_feedback=1". Bluetooth may not work with all devices, for example it doesn't work with an XBox One Controller. | 
 | MacBook Air 2014 | Laptop | Brunch r86 k4.19 | rammus | Working | In-built camera does not work. | Used options=broadcom_wl to enable the built-in WiFi card |
 | MacBook Air mid 2013 | Laptop | Brunch r87 k5.4 | rammus | Working | In-built camera does not work. | Used options: psmouse.synaptics_intertouch=1 options=broadcom_wl,enable_updates,acpi_power_button enforce_hyperthreading=1 |
 | Acer Aspire S3-951 | Laptop | Brunch r87 K5.4 | samus | Working | Power button does not turn off screen<br/>Camera not working | <p>Wi-Fi and Bluetooth have not been tested, because the module was replaced with Intel Wireless AC7260</p>Add `options=acpi_power_button` to enable Power menu |
 | Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
-| Acer Spin 5 SP513-54N (2020) | Laptop| Brunch r86 k5.4 | rammus | Working | A little power-hungly | Add "i8042.nopnp=1 pci=nocrs" to enable Touchpad/Touch screeen/Stylus |
+| Acer Spin 5 SP513-54N (2020) | Laptop| Brunch r86 k5.4 | rammus | Working | A little power-hungry | Add "i8042.nopnp=1 pci=nocrs" to enable Touchpad/Touch screeen/Stylus |
 | ASUS C302 | Chromebook | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
 | ASUS s400ca | Netbook | Brunch r80 k4.19 | rammus | Working | None | None |
 | ASUS x441ba | Netbook | Brunch r83 k4.19 | grunt | Working | Bluetooth discoverability can only be enabled manually in crosh | Boots, runs fine without additional configuration (Its AMD A6-9225 apu is nearly identical to grunt's). Full desktop linux environments via crouton only display usably if a second monitor is plugged into the VGA port. Android Subsystem is a resources hog, even when unused so I disable it via admin policy.
@@ -50,7 +51,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | HP ENVY x360 15-bp108ng |2-in-1| Brunch r87 k5.4 | rammus | Working | Color camera does not work (infrared does) | Booted without any additional steps |
 | HP Pavilion x360 14m-dh0003dx |2-in-1| Brunch r81 K4.19 | rammus | Working | None | options=rtl8821ce |
 | HP Pavilion x360 14-dh1001tu |2-in-1| Brunch r85 k4.19 | eve | Working | Fingerprint scanners, see [#455] | -Bluetooth discoverability can only be enabled manually in crosh  -Booted without any additional steps |
-|HP ProBook 650 G1| Laptop | r83 stable v4 | rammus | Working | Shutdown reboots laptop instead of shutdown. Three-Finger gestures don't work. | None |
+| HP ProBook 650 G1| Laptop | r83 stable v4 | rammus | Working | Shutdown reboots laptop instead of shutdown. Three-Finger gestures don't work. | None |
 | Intel Nuc 5th gen |Single Board Computer| Brunch r83 K4.19 | rammus | Working | None | None |
 | Intel Nuc 7th gen |Single Board Computer| Brunch r81 K4.19 | fizz | Working | None | None |
 | Lenovo E10-30 |Netbook| Brunch r83 k4.19 | rammus | Working | No bluetooth, WiFi and sound | `options=broadcom_wl,baytrail_chromebook` |
