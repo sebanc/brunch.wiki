@@ -91,6 +91,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | HP Stream 11-y010wm | Laptop | Brunch r88 k5.4 | rammus | Working | Upon waking from sleep, capslock light will be on | Boot options: `psmouse.synaptics_intertouch=1 options=acpi_power_button` Linux & Android apps run, Wifi+BT works (Tested with AirPods)
 | Lenovo IdeaPad Flex 14-API | Laptop | Brunch r88 k5.4 | zork | Working | Fingerprint non-functional due to lack of CR50. | Battery life very poor and requires acpi_power_button for power button pop up. |
 | Lenovo IdeaPad Flex5i(82HS00R9US) | 2-in-1 | Brunch r101 | volteer | Working | Detected fingerprint hardware but it is not supported by Brunch | All the hardwares/softwares excepting fingerprint work well; battery life is pretty decent - last for 8 hours with mild usage (web browsing, vscode connected to server) |
+| Lenovo Yoga 310-11IAP | 2-in-1 | Brunch r107 | rammus | Working | Camera unstable; Built-In microphone does not work, no auto-rotate | Android apps work as expected, Linux container is installable aswell. Touchscreen- and touchpad gestures work fine. Camera works but it seems to crash the system sporadically. No auto rotate despite there is an accelerometer (according to CPU Z) |
 
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
