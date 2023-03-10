@@ -1,5 +1,5 @@
 # Accessing the PWA
-The `pwa` framework option must be active to have access to the Brunch PWA. Please see the [Brunch Settings](https://github.com/sebanc/brunch/blob/master/troubleshooting-and-faqs.md#brunch-configuration-menu) section of the readme for details on framework options.
+The `pwa` framework option must be active to have access to the Brunch PWA. Please see the [Brunch Settings](https://github.com/sebanc/brunch/blob/main/troubleshooting-and-faqs.md#brunch-configuration-menu) section of the readme for details on framework options.
 After rebooting with the `pwa` option, you can access the [Brunch PWA](https://sebanc.github.io/brunch-pwa/) and [install it as a web app](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop).
 Usage is simple, see the screenshots below for an idea of what the PWA looks like and how it can be used.
 
