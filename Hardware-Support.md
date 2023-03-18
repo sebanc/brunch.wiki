@@ -34,4 +34,4 @@ When choosing a Chrome OS recovery image, you want to find one made for your gen
 | Intel Core (4th gen - 9th gen) / Atom / Celeron | rammus | Working |
 | Intel Core (10th gen - 11th gen) / Atom / Celeron | volteer | Working |
 | AMD Stoney Ridge | grunt | Working |
-| AMD Ryzen | zork | Working |
+| AMD Ryzen | zork (or guybrush for Ryzen 3000 Desktop/5000) | Working |
