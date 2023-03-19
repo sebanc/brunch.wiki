@@ -8,9 +8,9 @@ Currently, Brunch supports various newer Intel Core Processors and some AMD proc
 
 ### Intel
 
-* Intel Core (Starting from the first gen and up)
-* Intel Celeron (Recent ones only)
-* Intel Atom (Baytrail and up)
+* Intel Core (Starting from the 4th gen and up)
+* Intel Celeron (Braswell and up)
+* Intel Atom (Braswell and up)
 
 ### AMD
 Only Stoney Ridge and Ryzen models are supported 
