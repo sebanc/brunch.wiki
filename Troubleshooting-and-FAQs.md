@@ -62,26 +62,3 @@ A: Check here [Device Compatiblity](https://github.com/sebanc/brunch/wiki/Hardwa
 ## Q: Are AMD or ARM processors supported?
 
 A: Yes, AMD APUs A4/A5/A6 and with their respective GPUs are now supported by the latest Brunch release. However, ARM is still not supported.
-
-## Q: The CrOS recovery page links are down or I can't find them?
-
-A: If either of those are problems your facing here are direct downloads to them. Rammus is highly recommended as the best results. Note these are recovery confirmed to be compatible with Brunch
-
-All the links are set at the current version, which is `r94`.
-
-[Rammus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.74.0_rammus_recovery_stable-channel_mp-v2.bin.zip) (2nd Gen Intel devices and above)
-
-[Volteer](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_volteer_recovery_stable-channel_mp-v8.bin.zip) (10th Gen Intel devices and above)
-
-[Grunt](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_grunt_recovery_stable-channel_mp-v6.bin.zip) (AMD Stoney Ridge/Bristol Ridge ONLY)
-
-[Zork](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_zork_recovery_stable-channel_mp-v7.bin.zip) (Ryzen devices)
-
-### Other recovery images:
-[Eve](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_eve_recovery_stable-channel_mp-v2.bin.zip)
-
-[Nami](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_nami_recovery_stable-channel_mp-v5.bin.zip)
-
-[Nocturne](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.64.0_nocturne_recovery_stable-channel_mp.bin.zip)
-
-[Octopus](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_14150.87.0_octopus_recovery_stable-channel_mp-v31.bin.zip)
