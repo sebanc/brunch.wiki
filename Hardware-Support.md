@@ -8,18 +8,18 @@ Currently, Brunch supports various newer Intel Core Processors and some AMD proc
 
 ### Intel
 
-* Intel Core (Starting from the 4th gen and up)
+* Intel Core (Starting from 4th gen and up)
 * Intel Celeron (Braswell and up)
 * Intel Atom (Braswell and up)
 
 ### AMD
-Only Stoney Ridge and Ryzen models are supported 
+Only Ryzen models are supported 
 
 ## Firmware
 
 Your PC's firmware is very important. It helps the PC turn on and work with hardware. The reason this little paragraph is here is because it plays an important role on how Brunch will work with your PC.
 
-Brunch currently supports MBR (Legacy) and UEFI. We will mainly be talking about the UEFI firmware as this  is mainly supported by default. Here are some things you'll want to enable if you want certain features to work.
+Brunch currently supports MBR (Legacy) and UEFI. We will mainly be talking about the UEFI firmware as this is mainly supported by default. Here are some things you'll want to enable if you want certain features to work.
 
 * Virtualization - This needs to be enabled if you want to use "Linux (Beta)" feature on Chrome OS.
 
@@ -27,11 +27,12 @@ This is the only one for now until there are other options needed later down the
 
 ## Others
 
-When choosing a Chrome OS recovery image, you want to find one made for your generation of processor. Here is a list of the best and recommended combination.
+When choosing a Chrome OS recovery image, you want to find one made for your generation of processor. Here is a list of the best images for each CPU generation:
 
 | Processor |  Recovery | Status |
 | ------ | -------------- | ------- |
 | Intel Core (4th gen - 9th gen) / Atom / Celeron | rammus | Working |
 | Intel Core (10th gen - 11th gen) / Atom / Celeron | volteer | Working |
+| Intel Core (12th gen - 13th gen) / Atom / Celeron | brya | Working |
 | AMD Stoney Ridge | grunt | Working |
 | AMD Ryzen | zork (or guybrush for Ryzen 3000 Desktop/5000) | Working |
