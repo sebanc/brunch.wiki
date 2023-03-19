@@ -12,7 +12,7 @@ Fix: Check if your PC supports UEFI. If you use BIOS/MBR, make sure that "mbr_su
 
 ## Problem: I'm not receiving updates for Chrome OS
 
-Fix: Enable native updates in the `grub.cfg` file. You can find more details in the FAQs section below
+Fix: Enable native updates in the Brunch settings. You can find more details in the FAQs section below
 
 ## Problem: The Linux (Beta) option is nowhere to be seen on my Settings page
 
