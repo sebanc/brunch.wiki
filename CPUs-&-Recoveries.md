@@ -3,15 +3,16 @@ This page is not intended to replace the information on the Hardware support pag
 * https://github.com/sebanc/brunch/wiki/Hardware-Support
 
 # Cheat Sheet
-* Grunt - AMD Stoney or Bristol Ridge
 
-* Zork - AMD Ryzen (Ryzen 4000/5000 may require Kernel 5.10 to boot)
+* Zork - AMD Ryzen
 
-* Rammus - Most Intel (Gen 2 - 9) 
+* Rammus - Intel Core (Gen 4-9) and Celeron (Braswell and up)
 
-* Volteer - 10th and 11th gen Intel (Kernel 5.10 may be required to boot) 
+* Volteer - 10th and 11th gen Intel (Kernel 5.10 may be required to boot) + Jasper Lake 
 
-Core 2 Duo and older CPUs are not supported
+* Brya - 12th and 13th gen Intel (Kernel 5.15/6.1 may be required to boot)
+
+Intel CPUs older than Haswell (4th Gen) are not supported
 ARM Processors are not supported 
 
 ## Unsupported Processors
@@ -32,8 +33,6 @@ This is not an inclusive list; There may be other unsupported processors that ar
 ## AMD Processors
 Currently very few AMD processors are supported. (Stoney/Bristol Ridge and Ryzen devices) Please be aware that AMD Graphics also have very limited support. 
 
-Anyone using a supported Stoney Ridge or Bristol Ridge processor should use "Grunt" as the recovery image. 
-
 Zork is a newer board with some support for Ryzen CPUs. If you have a Ryzen device, this is the recovery you should use. 
 
 **All other AMD processors are expected to fail.** 
@@ -45,23 +44,28 @@ Whether your device works or not, please consider adding it to the compatibility
 ## Intel Processors
 Working processors are split into two groups based on their compatibility. The first group includes the first 9 generations of modern Intel processors and all of their variants, including some Pentium and Celeron. These CPUs should use "Rammus" as the recovery. If you have issues with your camera, you can try "Nocturne" instead. This includes the following microarchitectures:
 * Nehalem (Last supported in ChromeOS version 81)
-* Sandy Bridge
-* Ivy Bridge
+* Sandy Bridge (Last supported in ChromeOS version 101)
+* Ivy Bridge (Last supported in ChromeOS version 101)
 * Haswell
 * Broadwell
 * Skylake
 * Kaby Lake
-* Coffee Lake
+* Coffee Lake / Coffee Lake Refresh
 * Amber Lake
 * Whiskey Lake
 * Cannon Lake
-* Bay trail
+* Baytrail
 * Cherry Trail
 
-10th and 11th Gen processors with Intel's Iris igpu should use the Volteer recovery. This includes the following microarchitectures:
+10th and 11th Gen processors with Intel's Iris iGPU should use the Volteer recovery. This includes the following microarchitectures:
 * Comet Lake
 * Ice Lake
 * Tiger Lake
+* Rocket Lake
+
+12th and 13th Gen processors should use the Brya recovery. This includes the following microarchitectures:
+* Alder Lake
+* Raptor Lake
 
 # Determining Generations
 ## Intel Core series (i3, i5, i7 and i9)
