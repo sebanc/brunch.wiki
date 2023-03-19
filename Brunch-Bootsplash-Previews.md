@@ -14,6 +14,13 @@
 
 ![](https://github.com/sebanc/brunch/blob/r97/bootsplashes/croissant_dark/main.png)
 
+**Brunch Logo Dark**
+![](https://github.com/sebanc/brunch/blob/r109/bootsplashes/brunch-logo-dark/main.png)
+
+**Brunch Logo Light**
+![](https://github.com/sebanc/brunch/blob/r109/bootsplashes/brunch-logo-light/main.png)
+
+
 **Colorful Light**
 
 ![](https://github.com/WesBosch/brunch-bootsplash/blob/main/colorful_light/main.png)
@@ -61,12 +68,6 @@
 **Brunchbook Dark - A minimalist dark theme created by xeu100**
 
 ![](https://github.com/WesBosch/brunch-bootsplash/blob/main/brunchbook_dark/main.png)
-
-**Brunch Logo Dark**
-![](https://github.com/sebanc/brunch/blob/r109/bootsplashes/brunch-logo-dark/main.png)
-
-**Brunch Logo Light**
-![](https://github.com/sebanc/brunch/blob/r109/bootsplashes/brunch-logo-light/main.png)
 
 **Simple Dark**
 ![](https://github.com/sebanc/brunch/blob/r109/bootsplashes/simple-dark/main.png)
