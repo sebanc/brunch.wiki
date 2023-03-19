@@ -61,3 +61,6 @@
 **Brunchbook Dark - A minimalist dark theme created by xeu100**
 
 ![](https://github.com/WesBosch/brunch-bootsplash/blob/main/brunchbook_dark/main.png)
+
+** Brunch Logo Dark **
+![](https://github.com/sebanc/brunch/blob/r109/bootsplashes/brunch-logo-dark/main.png)
