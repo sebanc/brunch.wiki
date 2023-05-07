@@ -1,22 +1,26 @@
 
 Brunch users can report their devices compatibility on this wiki page.
-Note: ChromeOS can be installed on Intel CPU and GPU and certain AMD APUs (Check the Troubleshooting and FAQs page for more detailed info), if you try to install ChromeOS on any other than these platforms, you will be stuck at ChromeOS logo at boot. 
+Note: chromeOS can be installed on Intel CPU and GPU and certain AMD APUs (Check the Troubleshooting and FAQs page for more detailed info), if you try to install chromeOS on any other than these platforms, you will be stuck at chromeOS logo at boot. 
 
 IMPORTANT: Before posting your info for your PC, make sure you ACTUALLY tested it on your hardware. 
 
+Note: This page's Devices section is soon to be reordered by OEM name (A-Z) and Device type.
+
 Assess, among other things, the following on each device to test for known issues:
 1. Does the Android Subsystem (Android apps) run?
-2. Is Linux container install option available?
+2. Is Linux container (Crostini) install option available?
 3. Does Linux container install?
 4. Does Linux terminal run?
 5. Is Bluetooth working?
 6. Is WiFi working?
 7. Is the camera working?
 8. Is microphone working?
-9. Does the touchscreen (if your device has one) work
-10. Does trackpad and gestures work?
+9. Is auto rotation working?
+10. Does the touchscreen (if your device has one) work
+12. Does trackpad and gestures work?
+12. Does it BOOT?
 
-NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does not stream the video of Netflix and Google Play Movies ANDROID apps to external displays. If you are using a laptop or PC box that is connected to an external display, that external display will only play a black screen with audio when playing ANDROID apps like Netflix and Google Play Movies. This is only for the ANDROID apps, the web apps work fine.
+NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does not stream the video of Netflix and Google Play Movies ANDROID apps to external displays (This is due to DRM in some form or another). If you are using a laptop or PC box that is connected to an external display, that external display will only play a black screen with audio when playing ANDROID apps like Netflix and Google Play Movies. Note this is only for the ANDROID apps, the web apps work fine.
 
 ## Devices:
 
@@ -92,6 +96,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Lenovo IdeaPad Flex 14-API | Laptop | Brunch r88 k5.4 | zork | Working | Fingerprint non-functional due to lack of CR50. | Battery life very poor and requires acpi_power_button for power button pop up. |
 | Lenovo IdeaPad Flex5i(82HS00R9US) | 2-in-1 | Brunch r101 | volteer | Working | Detected fingerprint hardware but it is not supported by Brunch | All the hardwares/softwares excepting fingerprint work well; battery life is pretty decent - last for 8 hours with mild usage (web browsing, vscode connected to server) |
 | Lenovo Yoga 310-11IAP | 2-in-1 | Brunch r107 | rammus | Working | Camera unstable; Built-In microphone does not work | Android apps work as expected, Linux container is installable aswell. Touchscreen- and touchpad gestures work fine. Camera works but it seems to crash the system sporadically. Auto-rotate works when manually placed into tablet mode (Ctrl+Shift+Alt+T) |
+| ASUS BR1100FKA | 2-in-1 | Brunch r111 | rammus | Working | Everything works but the auto rotate, automatic touchscreen, and rear camera|
 
 ## Non-Working Devices & Failed Installs
 | Device Name | Model | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Reason for failure (If known) |
@@ -104,7 +109,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 ## Devices in Testing
 | Device Name | Type | CPU | GPU | Tested Brunch Versions | Tested Recoveries | Notes |
 | ------ | -------- | ------ | ------- | -------------- | --------- | ------ |
-| Samsung Chromebook 4+ | Chromebook | Intel Celeron N4000 | Intel UHD Graphics (Gemini Lake) | N/A | N/A | N/A |
+| Samsung Chromebook 4+ | Chromebook | Intel Celeron N4000 | Intel UHD Graphics (Gemini Lake) | N/A | N/A | Can be tested thanks to custom fw |
 | 2021 Huawei Matebook D15 | Laptop | Intel Core i5 11th gen. | Intel Iris Xe | Brunch 93 | Volteer_91(Android_9_P); 93(Android_11_R); 94(Android_11_R)| Camera now tested; we won't advise running Brunch-ChromeOS off a USB flash disk drive
 
 
@@ -130,3 +135,4 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | Intel Core i5 2467M | 2rd Gen | Intel HD Graphics 3000 | Any modern hardrive or SSD | Working | None | None |
 | Intel Celeron G550 | 2nd Gen | Intel HD Graphics (Sandy Bridge) | Seagate 500GB HDD | Working | None | None |
 | Intel Celeron 847 | 2nd Gen | Intel HD Graphics (Sandy Bridge) | 7mm M.2 hardrive or SSD | Working | None | None |
+| Intel Pentium Silver N6000 | 11th Gen | Intel UHD Graphics (Jasper Lake) | EMMC Chip | Working | the volteer recovery wont work with this processor for some reason, use rammus instead | Use Kernel versions 5.10, 5.15 or 6.1 ONLY |
