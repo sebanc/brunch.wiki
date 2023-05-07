@@ -2,7 +2,7 @@
 This page of the wiki is where you can find answers to problems you may face when or while you setup Brunch
 
 # ![](https://github.com/WindowsXP95/brunch/blob/master/trouble.png) #Troubleshooting
-## Problem: I'm left with a black screen after I boot my Brunch image
+## Problem: I'm left with a black screen or reboots after I boot my Brunch image
 
 Fix: Make sure you used the right recovery image for your PC
 
@@ -14,7 +14,7 @@ Fix: Check if your PC supports UEFI. If you use BIOS/MBR, make sure that "mbr_su
 
 Fix: Enable native updates in the Brunch settings. You can find more details in the FAQs section below
 
-## Problem: The Linux (Beta) option is nowhere to be seen on my Settings page
+## Problem: The Linux option is nowhere to be seen on my Settings page
 
 Fix: You will have to enable Virtualization in the BIOS
 
@@ -62,3 +62,7 @@ A: Check here [Device Compatiblity](https://github.com/sebanc/brunch/wiki/Hardwa
 ## Q: Are AMD or ARM processors supported?
 
 A: Yes, AMD APUs A4/A5/A6 and with their respective GPUs are now supported by the latest Brunch release. However, ARM is still not supported.
+
+## Q: Auto rotate and auto tablet mode
+
+A: This depends on your device
