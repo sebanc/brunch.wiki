@@ -33,7 +33,9 @@ When choosing a Chrome OS recovery image, you want to find one made for your gen
 | Processor |  Recovery | Status |
 | ------ | -------------- | ------- |
 | Intel Core (4th gen - 9th gen) / Atom / Celeron / Pentium | rammus | Working |
-| Intel Core (10th gen - 11th gen) / Atom / Celeron / Pentium | volteer (recommended) or rammus | Working |
+| Intel Core (10th gen - 11th gen) / Atom / Celeron / Pentium | volteer (recommended) or rammus* | Working |
 | Intel Core (12th gen - 13th gen) / Atom / Celeron / Pentium | brya | Working |
 | AMD Stoney Ridge | grunt | Working |
 | AMD Ryzen | zork (or guybrush for Ryzen 3000 Desktop/5000) | Working |
+
+* You must use kernel versions 5.10 and above to use rammus with a 10th or 11th gen PC or laptop.
