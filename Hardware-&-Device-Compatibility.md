@@ -112,7 +112,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | ------ | -------- | ------ | ------- | -------------- | --------- | ------ |
 | Samsung Chromebook 4+ | Chromebook | Intel Celeron N4000 | Intel UHD Graphics (Gemini Lake) | N/A | N/A | Can be tested thanks to custom fw |
 | 2021 Huawei Matebook D15 | Laptop | Intel Core i5 11th gen. | Intel Iris Xe | Brunch 93 | Volteer_91(Android_9_P); 93(Android_11_R); 94(Android_11_R)| Camera now tested; we won't advise running Brunch-ChromeOS off a USB flash disk drive
-
+| Huawei Matebook D14 2021 | Laptop | Intel Core i5-1135G7 | Intel Iris Xe Graphics | Brunch r111 | Volteer_112(Android_11_R); 113(Android_11_R) | Speakers, headphone jack and microphone not working; workarounds are USB headphones with a built-in microphone, Bluetooth speakers + USB microphone and connecting to an external display with speakers such as a TV or a monitor with built-in speakers + USB microphone. |
 
 ## Hardware configurations
 
