@@ -22,7 +22,7 @@
 2. Download the latest Brunch release from: [Brunch Releases](https://github.com/sebanc/brunch/releases) (e.g., r113).
 3. Download the ChromeOS recovery file from: [ChromeOS Recovery Images](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_15117.112.0_reven_recovery_stable-channel_mp-v2.bin.zip).
 4. Extract both files in the same folder.
-5. Identify the device name for the USB key that will be overwritten.
+5. Identify the device name for the USB key that will be overwritten. You can use `lsblk -e7` to find the device with the right size.
 6. Run the following command: `sudo ./chromeos-install.sh -src chromeos_15117.112.0_reven_recovery_stable-channel_mp-v2.bin -dst /dev/sdX` (replace `/dev/sdX` with the device name from step 5).
 7. Your bootable live Brunch USB is now ready.
 
