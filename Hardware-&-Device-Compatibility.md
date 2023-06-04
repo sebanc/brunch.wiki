@@ -36,7 +36,7 @@ NOTE THE FOLLOWING CHROMEOS LIMITATION (NOT A BRUNCH LIMITATION): Chrome OS does
 | MacBook Air mid 2013 | Laptop | Brunch r87 k5.4 | rammus | Working | In-built camera does not work. | Used options: psmouse.synaptics_intertouch=1 options=broadcom_wl,enable_updates,acpi_power_button enforce_hyperthreading=1 |
 | Acer Aspire S3-951 | Laptop | Brunch r87 K5.4 | samus | Working | Power button does not turn off screen<br/>Camera not working | <p>Wi-Fi and Bluetooth have not been tested, because the module was replaced with Intel Wireless AC7260</p>Add `options=acpi_power_button` to enable Power menu |
 | Acer Aspire 5742G | Netbook| Brunch r81 K4.19 | samus | Working | None | Requires modified UEFI BIOS (seems it will work on all P5WE0 boards) |
-| Acer Chromebook 11 C740-C8F6-CA | Netbook | Brunch r113 k6.1 | rammus | Working | None | Didn't test Linux, not enough space. [Installation guide available.](Installing Brunch and ChromeOS Flex on Acer Chromebook C740) |
+| Acer Chromebook 11 C740-C8F6-CA | Netbook | Brunch r113 k6.1 | rammus | Working | None | Didn't test Linux, not enough space. [Installation guide available.](https://github.com/sebanc/brunch/wiki/Installing-Brunch-and-ChromeOS-Flex-on-Acer-Chromebook-C740) |
 | Acer Spin 5 SP513-54N (2020) | Laptop| Brunch r86 k5.4 | rammus | Working | A little power-hungry | Add "i8042.nopnp=1 pci=nocrs" to enable Touchpad/Touch screeen/Stylus |
 | ASUS C302 | Chromebook | Brunch r80 k4.19 | rammus | Working | None | <p>- Needs MrChromebox UEFI firmware</p><p>- Add "options=asus_c302" to the kernel command line</p> |
 | ASUS s400ca | Netbook | Brunch r80 k4.19 | rammus | Working | None | None |
