@@ -1,4 +1,6 @@
-## Data Wiping Guide for Chromebook C740
+## Updated guide for Acer Chromebook C740
+
+This guide will allow you to refresh your Acer C740 from EOL version 90 of ChromeOS to version 107 then 113 of ChromeOS Flex (no play store support).
 
 **Disclaimer: This guide will wipe your data multiple times. Proceed with caution.**
 
@@ -17,7 +19,7 @@
 3. Insert the USB key to be wiped, select it, and continue.
 4. Once completed, this USB key can be used to restore your Chromebook to its factory default combined with the backup firmware.
 
-### Preparing the Bootable Brunch USB
+### Preparing the bootable Brunch USB
 1. In a Linux environment:
 2. Download the latest Brunch release from: [Brunch Releases](https://github.com/sebanc/brunch/releases) (e.g., r113).
 3. Download the ChromeOS recovery file from: [ChromeOS Recovery Images](https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_15117.112.0_reven_recovery_stable-channel_mp-v2.bin.zip).
@@ -26,18 +28,18 @@
 6. Run the following command: `sudo ./chromeos-install.sh -src chromeos_15117.112.0_reven_recovery_stable-channel_mp-v2.bin -dst /dev/sdX` (replace `/dev/sdX` with the device name from step 5).
 7. Your bootable live Brunch USB is now ready.
 
-### Removing the Write-Protect Screw
+### Removing the write-protect screw
 1. Follow the guide at: [Acer Chromebook C740 Battery Replacement](https://www.ifixit.com/Guide/Acer+Chromebook+C740+Battery+Replacement/89063).
-2. At step 4, locate the black screw on the right side of the square.
-3. Remove the screw and place it in the copper hole near the fan, with a white arrow pointing to the left, for future use.
+2. At step 4 of iFixit's guide, locate the black screw on the right side of the red square. Once unscrewed, you should see some solder petals under the screw if it is the right one.
+3. You can place the removed screw it in the copper hole near the fan, with a white arrow pointing to the left, for future use.
 
-### Enabling Developer Mode
+### Enabling developer mode
 1. With the Chromebook powered on or off, hold the ESC and 🔃 (refresh/F3) keys, then press the power button once. Keep holding the 2 keys until you enter the recovery prompt.
 2. Press CTRL+D (there won't be any prompt to press these keys).
 3. Accept all warnings and data wiping prompts. This process may take about 10 minutes.
 4. Once the device reboots, it will indicate that it is in developer mode and prompt you to press SPACE to revert. You can press CTRL+D to skip this quickly.
 
-### Installing a New UEFI-Compatible Firmware
+### Installing a new UEFI-Compatible firmware
 1. Connect to Wi-Fi and log in as a guest.
 2. Navigate to [MrChromebox Firmware Utility](https://mrchromebox.tech/#fwscript) and read the page for more information.
 3. Open Chrome, press Ctrl+Alt+T to open a terminal, and type `shell` to get a Linux command prompt.
