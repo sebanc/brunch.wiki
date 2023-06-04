@@ -1,4 +1,4 @@
-This guide will allow you to refresh your Acer C740 from EOL version 90 of ChromeOS to version 107 then 113 of ChromeOS Flex (no play store support).
+This guide has been tested on the Acer Chromebook 11 C740-C8F6-CA and will refresh your EOL'd ChromeOS version 90 to version 107 then 113 of ChromeOS Flex (no Play Store support).  The device will take a bit longer to boot and about 1 second more to resume from standby otherwise, the hardware and speed of the device works just as well.
 
 **Disclaimer: This guide will wipe your data multiple times. Proceed with caution.**
 
