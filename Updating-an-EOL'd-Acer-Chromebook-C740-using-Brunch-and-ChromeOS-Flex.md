@@ -1,5 +1,3 @@
-## Updated guide for Acer Chromebook C740
-
 This guide will allow you to refresh your Acer C740 from EOL version 90 of ChromeOS to version 107 then 113 of ChromeOS Flex (no play store support).
 
 **Disclaimer: This guide will wipe your data multiple times. Proceed with caution.**
