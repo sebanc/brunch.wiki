@@ -71,6 +71,7 @@ and reboot.
 
 ### DualBoot
 Yow can activate dual boot by following this procedure [[Dual-Boot-on-Mac]]
+
 ###iSight/Facetime
 The camera is not working since ChromeOS only adopts USB connected ones.
 
