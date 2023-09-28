@@ -6,12 +6,12 @@ There are some pitfalls which might prevent you from having success having MacOS
 The following procedure should work:  
 - Make an up to date backup of your current MacOS with Time Machine
 - Install Brunch/ChromeOS on USB-Stick. If you are satisfied with the experience of using Brunch off a USB stick, continue with wiping your hard disk:
-- Install ChromeOS on your Mac by entering VT2(Ctrl+Alt+F3) and using the command "chromeos-install -dst /dev/sda" for 2012 and older and "chromeos-install -dst /dev/nvme0n1" for 2012 and 2013 or newer
+- Install ChromeOS on your Mac by entering VT2(Ctrl+Alt+F3) and using the command "chromeos-install -dst /dev/sda" for 2012 and older and "chromeos-install -dst /dev/nvme0n1" for 2013 or newer
 - Boot into a GParted Live installation and resize the STATE partition so that about half of your disk is free
 - Create an EFI partition of about 400MB on your new partition
 - now you can boot macOS from a USB installer
 - Open Disk Utility and format the last partition as APFS
-- Now recover from your Time MAchine backup onto the APFS partition
+- Now recover from your Time Machine backup onto the APFS partition
 - Now run chromeos-install.mypatch  -dst /dev/nvme0n1 (2013>) or chromeos-install.mypatch  -dst /dev/sda (2012<)
 - the patch means you have to comment the execution of  write_base_table().
 - now you can boot into ChromeOS as well as into MacOS by requesting the Boot Menu after the chime sound (press left Alt/option key)
@@ -56,7 +56,7 @@ If your WiFi works great. If it doesn't work, look below
 
 On some Macs, this blacklist might be needed - type the below and copy/paste:
 
-Type this in terminal: sudo nano -D /ets/modprobe.d/broadcom-wl.conf
+Type this in terminal: sudo nano -D /etc/modprobe.d/broadcom-wl.conf
 
 ```
 blacklist b43
@@ -72,7 +72,7 @@ and reboot.
 ### DualBoot
 Yow can activate dual boot by following this procedure [[Dual-Boot-on-Mac]]
 ###iSight/Facetime
-Since the camera is not working since ChromeOs only adopt USB bus connected ones.
+The camera is not working since ChromeOS only adopts USB connected ones.
 
 By the way: lspci -v shows that the Kernel driver in use is bdc-pci which is wrong and needs to be blocked
 The right driver would be https://github.com/patjak/bcwc_pcie/wiki which is not installed with brunch currently. 
