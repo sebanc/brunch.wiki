@@ -72,7 +72,7 @@ and reboot.
 ### DualBoot
 Yow can activate dual boot by following this procedure [[Dual-Boot-on-Mac]]
 
-###iSight/Facetime
+### iSight/Facetime
 The camera is not working since ChromeOS only adopts USB connected ones.
 
 By the way: lspci -v shows that the Kernel driver in use is bdc-pci which is wrong and needs to be blocked
